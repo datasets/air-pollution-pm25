@@ -226,7 +226,6 @@
           {
             "mark": {
               "type": "line",
-              "point": true,
               "strokeWidth": 2.5
             },
             "encoding": {
@@ -264,7 +263,7 @@
                     "United States"
                   ],
                   "range": [
-                    "#b45309",
+                    "#8b929d",
                     "#111827",
                     "#2563eb"
                   ]
@@ -311,7 +310,7 @@
               "type": "text",
               "align": "left",
               "dx": 4,
-              "dy": -8,
+              "dy": 14,
               "color": "#6b7280",
               "text": "WHO guideline: 5"
             },
