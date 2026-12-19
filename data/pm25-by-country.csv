@@ -1,0 +1,3179 @@
+country,iso3,who_region,year,pm25,pm25_low,pm25_high
+Afghanistan,AFG,Eastern Mediterranean,2010,76.08,55.59,104.77
+Afghanistan,AFG,Eastern Mediterranean,2011,69.96,51.36,98.78
+Afghanistan,AFG,Eastern Mediterranean,2012,69.07,50.29,97.76
+Afghanistan,AFG,Eastern Mediterranean,2013,73.84,54.26,103.69
+Afghanistan,AFG,Eastern Mediterranean,2014,71.2,52.03,99.98
+Afghanistan,AFG,Eastern Mediterranean,2015,71.53,52.2,99.95
+Afghanistan,AFG,Eastern Mediterranean,2016,75.13,54.5,105.06
+Afghanistan,AFG,Eastern Mediterranean,2017,72.07,52.61,100.18
+Afghanistan,AFG,Eastern Mediterranean,2018,71.07,52.5,97.16
+Afghanistan,AFG,Eastern Mediterranean,2019,60.08,44.15,83.46
+Afghanistan,AFG,Eastern Mediterranean,2020,51.6,37.62,71.73
+Afghanistan,AFG,Eastern Mediterranean,2021,55.66,41.14,77.8
+Afghanistan,AFG,Eastern Mediterranean,2022,54.17,39.87,75.5
+Afghanistan,AFG,Eastern Mediterranean,2023,49.35,36.3,69.46
+Albania,ALB,Europe,2010,20.05,17.14,22.64
+Albania,ALB,Europe,2011,21.52,18.14,24.48
+Albania,ALB,Europe,2012,22.34,18.99,26.32
+Albania,ALB,Europe,2013,17.89,15.37,20.43
+Albania,ALB,Europe,2014,16.78,14.39,19.11
+Albania,ALB,Europe,2015,17.12,14.64,19.56
+Albania,ALB,Europe,2016,16.8,14.34,19.38
+Albania,ALB,Europe,2017,18.57,16.05,21.44
+Albania,ALB,Europe,2018,18.22,15.68,21.07
+Albania,ALB,Europe,2019,15.48,13.44,17.9
+Albania,ALB,Europe,2020,13.78,11.93,15.96
+Albania,ALB,Europe,2021,15.48,13.38,18.07
+Albania,ALB,Europe,2022,14.28,12.42,16.66
+Albania,ALB,Europe,2023,13.16,11.4,15.36
+Algeria,DZA,Africa,2010,17.31,12.01,24.47
+Algeria,DZA,Africa,2011,17.38,12.06,24.36
+Algeria,DZA,Africa,2012,18.79,13.13,26.16
+Algeria,DZA,Africa,2013,16.63,11.56,23.49
+Algeria,DZA,Africa,2014,18.29,12.86,25.81
+Algeria,DZA,Africa,2015,17.89,12.55,24.89
+Algeria,DZA,Africa,2016,18.15,12.79,25.37
+Algeria,DZA,Africa,2017,18.49,12.96,25.92
+Algeria,DZA,Africa,2018,17.81,12.53,24.77
+Algeria,DZA,Africa,2019,18.1,12.79,25.15
+Algeria,DZA,Africa,2020,19.14,13.4,26.77
+Algeria,DZA,Africa,2021,20.24,14.0,28.56
+Algeria,DZA,Africa,2022,20.48,13.82,28.73
+Algeria,DZA,Africa,2023,18.58,13.04,25.69
+American Samoa,ASM,Western Pacific,2010,6.58,2.64,16.85
+American Samoa,ASM,Western Pacific,2011,6.55,2.62,16.35
+American Samoa,ASM,Western Pacific,2012,6.84,2.77,17.67
+American Samoa,ASM,Western Pacific,2013,6.92,2.94,17.37
+American Samoa,ASM,Western Pacific,2014,6.79,2.67,16.57
+American Samoa,ASM,Western Pacific,2015,6.91,2.9,17.85
+American Samoa,ASM,Western Pacific,2016,6.68,2.92,17.04
+American Samoa,ASM,Western Pacific,2017,6.58,2.77,17.43
+American Samoa,ASM,Western Pacific,2018,6.63,3.0,16.97
+American Samoa,ASM,Western Pacific,2019,6.68,3.06,18.24
+American Samoa,ASM,Western Pacific,2020,6.69,2.89,20.34
+American Samoa,ASM,Western Pacific,2021,6.5,2.73,18.8
+American Samoa,ASM,Western Pacific,2022,7.17,3.1,20.61
+American Samoa,ASM,Western Pacific,2023,6.32,2.71,19.16
+Andorra,AND,Europe,2010,13.11,11.95,14.72
+Andorra,AND,Europe,2011,13.56,12.27,15.16
+Andorra,AND,Europe,2012,12.91,11.71,14.52
+Andorra,AND,Europe,2013,11.44,10.4,12.82
+Andorra,AND,Europe,2014,11.18,10.16,12.55
+Andorra,AND,Europe,2015,11.71,10.68,13.23
+Andorra,AND,Europe,2016,10.63,9.66,11.95
+Andorra,AND,Europe,2017,11.23,10.25,12.72
+Andorra,AND,Europe,2018,10.72,9.71,12.04
+Andorra,AND,Europe,2019,10.45,9.53,11.77
+Andorra,AND,Europe,2020,9.73,8.82,11.0
+Andorra,AND,Europe,2021,10.66,9.68,12.02
+Andorra,AND,Europe,2022,11.2,10.11,12.58
+Andorra,AND,Europe,2023,8.65,7.86,9.72
+Angola,AGO,Africa,2010,18.8,7.08,44.64
+Angola,AGO,Africa,2011,19.25,7.18,45.98
+Angola,AGO,Africa,2012,19.0,7.18,45.95
+Angola,AGO,Africa,2013,19.25,7.26,46.74
+Angola,AGO,Africa,2014,18.37,7.03,44.21
+Angola,AGO,Africa,2015,19.28,7.29,46.98
+Angola,AGO,Africa,2016,19.82,7.36,48.67
+Angola,AGO,Africa,2017,19.14,7.17,46.35
+Angola,AGO,Africa,2018,19.02,7.13,46.75
+Angola,AGO,Africa,2019,20.15,7.43,49.98
+Angola,AGO,Africa,2020,19.33,7.11,48.29
+Angola,AGO,Africa,2021,19.39,7.08,48.34
+Angola,AGO,Africa,2022,19.73,7.29,48.83
+Angola,AGO,Africa,2023,21.22,7.66,53.02
+Anguilla,AIA,Americas,2010,10.94,8.11,14.18
+Anguilla,AIA,Americas,2011,10.08,7.46,13.41
+Anguilla,AIA,Americas,2012,10.32,7.54,14.23
+Anguilla,AIA,Americas,2013,9.88,7.31,13.64
+Anguilla,AIA,Americas,2014,9.46,6.97,13.04
+Anguilla,AIA,Americas,2015,10.48,7.81,14.28
+Anguilla,AIA,Americas,2016,9.19,6.76,12.57
+Anguilla,AIA,Americas,2017,9.45,7.13,12.73
+Anguilla,AIA,Americas,2018,8.99,6.67,12.04
+Anguilla,AIA,Americas,2019,8.6,6.38,11.63
+Anguilla,AIA,Americas,2020,9.17,6.72,12.44
+Anguilla,AIA,Americas,2021,9.34,6.97,12.54
+Anguilla,AIA,Americas,2022,7.72,5.81,10.44
+Anguilla,AIA,Americas,2023,7.72,5.69,10.22
+Antigua and Barbuda,ATG,Americas,2010,12.35,9.33,17.39
+Antigua and Barbuda,ATG,Americas,2011,11.35,9.36,16.41
+Antigua and Barbuda,ATG,Americas,2012,11.47,9.4,16.57
+Antigua and Barbuda,ATG,Americas,2013,11.13,8.88,15.98
+Antigua and Barbuda,ATG,Americas,2014,10.52,8.1,15.1
+Antigua and Barbuda,ATG,Americas,2015,11.97,8.97,16.69
+Antigua and Barbuda,ATG,Americas,2016,10.31,7.99,14.72
+Antigua and Barbuda,ATG,Americas,2017,10.63,8.49,14.89
+Antigua and Barbuda,ATG,Americas,2018,10.09,8.02,14.23
+Antigua and Barbuda,ATG,Americas,2019,9.48,7.49,13.06
+Antigua and Barbuda,ATG,Americas,2020,10.14,7.92,14.27
+Antigua and Barbuda,ATG,Americas,2021,10.45,8.17,14.49
+Antigua and Barbuda,ATG,Americas,2022,8.66,6.82,11.68
+Antigua and Barbuda,ATG,Americas,2023,8.61,7.1,11.96
+Argentina,ARG,Americas,2010,14.11,12.01,16.72
+Argentina,ARG,Americas,2011,14.57,12.46,17.51
+Argentina,ARG,Americas,2012,14.13,12.25,16.68
+Argentina,ARG,Americas,2013,15.29,13.44,18.38
+Argentina,ARG,Americas,2014,14.7,12.9,17.51
+Argentina,ARG,Americas,2015,15.26,13.54,18.1
+Argentina,ARG,Americas,2016,15.3,13.39,18.14
+Argentina,ARG,Americas,2017,14.36,12.29,17.1
+Argentina,ARG,Americas,2018,13.2,11.65,16.48
+Argentina,ARG,Americas,2019,12.72,11.25,14.9
+Argentina,ARG,Americas,2020,13.39,11.35,16.38
+Argentina,ARG,Americas,2021,12.46,10.53,15.31
+Argentina,ARG,Americas,2022,12.81,10.26,16.55
+Argentina,ARG,Americas,2023,12.48,9.27,15.56
+Armenia,ARM,Europe,2010,52.92,40.69,80.43
+Armenia,ARM,Europe,2011,56.66,42.02,85.02
+Armenia,ARM,Europe,2012,52.87,39.55,76.53
+Armenia,ARM,Europe,2013,47.44,36.7,67.77
+Armenia,ARM,Europe,2014,42.96,34.96,62.29
+Armenia,ARM,Europe,2015,47.51,37.52,68.7
+Armenia,ARM,Europe,2016,41.97,32.75,60.26
+Armenia,ARM,Europe,2017,39.13,31.06,55.44
+Armenia,ARM,Europe,2018,38.47,29.94,56.74
+Armenia,ARM,Europe,2019,40.66,31.84,58.08
+Armenia,ARM,Europe,2020,35.25,27.62,50.33
+Armenia,ARM,Europe,2021,37.39,30.28,52.82
+Armenia,ARM,Europe,2022,34.04,27.17,48.0
+Armenia,ARM,Europe,2023,30.11,23.57,43.03
+Aruba,ABW,Americas,2010,18.46,8.78,39.54
+Aruba,ABW,Americas,2011,16.76,8.38,37.17
+Aruba,ABW,Americas,2012,18.0,8.78,38.99
+Aruba,ABW,Americas,2013,17.45,8.85,37.29
+Aruba,ABW,Americas,2014,17.75,8.37,37.42
+Aruba,ABW,Americas,2015,20.04,9.55,42.54
+Aruba,ABW,Americas,2016,17.17,8.39,34.6
+Aruba,ABW,Americas,2017,17.19,8.17,34.46
+Aruba,ABW,Americas,2018,15.72,7.53,32.09
+Aruba,ABW,Americas,2019,15.49,7.51,32.29
+Aruba,ABW,Americas,2020,15.78,7.66,33.37
+Aruba,ABW,Americas,2021,15.54,7.44,32.44
+Aruba,ABW,Americas,2022,13.0,6.28,26.93
+Aruba,ABW,Americas,2023,13.92,6.29,28.57
+Australia,AUS,Western Pacific,2010,6.13,5.6,6.54
+Australia,AUS,Western Pacific,2011,6.23,5.78,6.75
+Australia,AUS,Western Pacific,2012,6.89,6.35,7.38
+Australia,AUS,Western Pacific,2013,6.94,6.36,7.58
+Australia,AUS,Western Pacific,2014,7.04,6.49,7.5
+Australia,AUS,Western Pacific,2015,6.69,6.12,7.14
+Australia,AUS,Western Pacific,2016,6.88,6.3,7.31
+Australia,AUS,Western Pacific,2017,7.06,6.53,7.48
+Australia,AUS,Western Pacific,2018,7.08,6.57,7.45
+Australia,AUS,Western Pacific,2019,8.15,7.37,9.3
+Australia,AUS,Western Pacific,2020,6.94,6.28,7.49
+Australia,AUS,Western Pacific,2021,6.02,5.55,6.43
+Australia,AUS,Western Pacific,2022,5.41,5.04,5.78
+Australia,AUS,Western Pacific,2023,6.23,5.82,6.71
+Austria,AUT,Europe,2010,15.25,14.84,15.61
+Austria,AUT,Europe,2011,15.51,15.09,15.91
+Austria,AUT,Europe,2012,13.63,13.2,14.05
+Austria,AUT,Europe,2013,13.42,13.03,13.78
+Austria,AUT,Europe,2014,12.78,12.4,13.14
+Austria,AUT,Europe,2015,12.91,12.5,13.3
+Austria,AUT,Europe,2016,11.72,11.39,12.01
+Austria,AUT,Europe,2017,11.62,11.27,11.94
+Austria,AUT,Europe,2018,12.46,12.07,12.8
+Austria,AUT,Europe,2019,11.06,10.68,11.33
+Austria,AUT,Europe,2020,10.09,9.76,10.38
+Austria,AUT,Europe,2021,10.4,10.07,10.71
+Austria,AUT,Europe,2022,10.62,10.29,10.91
+Austria,AUT,Europe,2023,9.53,9.22,9.81
+Azerbaijan,AZE,Europe,2010,40.23,30.2,52.4
+Azerbaijan,AZE,Europe,2011,43.04,31.72,56.77
+Azerbaijan,AZE,Europe,2012,40.14,30.69,53.1
+Azerbaijan,AZE,Europe,2013,36.08,28.71,46.76
+Azerbaijan,AZE,Europe,2014,32.38,26.35,42.21
+Azerbaijan,AZE,Europe,2015,36.28,29.99,47.21
+Azerbaijan,AZE,Europe,2016,32.53,25.97,40.88
+Azerbaijan,AZE,Europe,2017,30.1,24.17,38.34
+Azerbaijan,AZE,Europe,2018,29.47,23.94,38.29
+Azerbaijan,AZE,Europe,2019,31.76,25.16,40.5
+Azerbaijan,AZE,Europe,2020,27.1,21.94,35.61
+Azerbaijan,AZE,Europe,2021,28.95,23.33,37.26
+Azerbaijan,AZE,Europe,2022,26.47,21.5,33.71
+Azerbaijan,AZE,Europe,2023,23.56,18.61,30.57
+Bahamas,BHS,Americas,2010,10.73,7.14,23.85
+Bahamas,BHS,Americas,2011,10.81,7.22,24.17
+Bahamas,BHS,Americas,2012,11.51,7.57,25.26
+Bahamas,BHS,Americas,2013,10.48,6.81,22.8
+Bahamas,BHS,Americas,2014,10.15,6.64,21.89
+Bahamas,BHS,Americas,2015,10.43,6.64,21.71
+Bahamas,BHS,Americas,2016,9.78,6.42,20.43
+Bahamas,BHS,Americas,2017,10.39,6.7,22.5
+Bahamas,BHS,Americas,2018,9.72,6.32,21.18
+Bahamas,BHS,Americas,2019,8.98,5.75,19.16
+Bahamas,BHS,Americas,2020,9.49,6.12,19.83
+Bahamas,BHS,Americas,2021,9.89,6.3,20.7
+Bahamas,BHS,Americas,2022,7.7,4.91,16.81
+Bahamas,BHS,Americas,2023,8.07,5.06,16.67
+Bahrain,BHR,Eastern Mediterranean,2010,48.76,41.64,58.52
+Bahrain,BHR,Eastern Mediterranean,2011,49.3,41.75,59.26
+Bahrain,BHR,Eastern Mediterranean,2012,49.75,42.25,60.02
+Bahrain,BHR,Eastern Mediterranean,2013,47.55,39.74,57.62
+Bahrain,BHR,Eastern Mediterranean,2014,43.57,36.78,52.77
+Bahrain,BHR,Eastern Mediterranean,2015,51.11,42.72,62.57
+Bahrain,BHR,Eastern Mediterranean,2016,46.11,39.18,56.2
+Bahrain,BHR,Eastern Mediterranean,2017,47.4,40.23,57.82
+Bahrain,BHR,Eastern Mediterranean,2018,49.38,41.89,60.4
+Bahrain,BHR,Eastern Mediterranean,2019,45.09,38.72,55.11
+Bahrain,BHR,Eastern Mediterranean,2020,43.0,36.97,52.48
+Bahrain,BHR,Eastern Mediterranean,2021,46.28,39.69,56.69
+Bahrain,BHR,Eastern Mediterranean,2022,48.4,41.64,59.79
+Bahrain,BHR,Eastern Mediterranean,2023,46.05,39.74,56.47
+Bangladesh,BGD,South-East Asia,2010,56.06,48.69,64.35
+Bangladesh,BGD,South-East Asia,2011,54.17,48.48,60.83
+Bangladesh,BGD,South-East Asia,2012,56.23,50.16,64.06
+Bangladesh,BGD,South-East Asia,2013,56.97,51.08,64.51
+Bangladesh,BGD,South-East Asia,2014,56.01,50.19,63.02
+Bangladesh,BGD,South-East Asia,2015,55.42,49.88,62.22
+Bangladesh,BGD,South-East Asia,2016,57.58,51.37,65.29
+Bangladesh,BGD,South-East Asia,2017,52.21,46.69,59.01
+Bangladesh,BGD,South-East Asia,2018,52.92,47.48,60.25
+Bangladesh,BGD,South-East Asia,2019,46.3,41.35,51.86
+Bangladesh,BGD,South-East Asia,2020,42.54,37.87,47.3
+Bangladesh,BGD,South-East Asia,2021,44.6,40.03,49.32
+Bangladesh,BGD,South-East Asia,2022,41.38,37.04,46.54
+Bangladesh,BGD,South-East Asia,2023,43.85,39.11,48.93
+Barbados,BRB,Americas,2010,13.37,9.51,17.99
+Barbados,BRB,Americas,2011,12.46,8.86,17.51
+Barbados,BRB,Americas,2012,12.8,9.16,17.86
+Barbados,BRB,Americas,2013,12.28,8.66,17.25
+Barbados,BRB,Americas,2014,12.31,8.61,16.46
+Barbados,BRB,Americas,2015,14.05,10.12,19.44
+Barbados,BRB,Americas,2016,11.47,8.09,15.32
+Barbados,BRB,Americas,2017,11.91,8.72,16.38
+Barbados,BRB,Americas,2018,11.35,8.43,15.16
+Barbados,BRB,Americas,2019,10.82,7.61,15.12
+Barbados,BRB,Americas,2020,11.49,8.14,15.19
+Barbados,BRB,Americas,2021,12.04,8.65,16.29
+Barbados,BRB,Americas,2022,9.61,6.95,13.28
+Barbados,BRB,Americas,2023,9.77,7.05,13.31
+Belarus,BLR,Europe,2010,15.11,13.28,16.98
+Belarus,BLR,Europe,2011,13.12,11.51,14.68
+Belarus,BLR,Europe,2012,13.08,11.55,14.68
+Belarus,BLR,Europe,2013,14.12,12.28,15.77
+Belarus,BLR,Europe,2014,14.2,12.18,15.77
+Belarus,BLR,Europe,2015,12.18,10.58,13.48
+Belarus,BLR,Europe,2016,10.76,9.41,11.97
+Belarus,BLR,Europe,2017,10.38,9.08,11.55
+Belarus,BLR,Europe,2018,12.34,10.57,13.75
+Belarus,BLR,Europe,2019,11.74,10.1,13.3
+Belarus,BLR,Europe,2020,10.89,9.4,12.15
+Belarus,BLR,Europe,2021,10.78,9.28,12.04
+Belarus,BLR,Europe,2022,9.3,8.1,10.36
+Belarus,BLR,Europe,2023,9.32,8.1,10.41
+Belgium,BEL,Europe,2010,15.84,15.04,16.57
+Belgium,BEL,Europe,2011,16.17,15.39,16.93
+Belgium,BEL,Europe,2012,14.52,13.84,15.18
+Belgium,BEL,Europe,2013,14.39,13.69,15.05
+Belgium,BEL,Europe,2014,13.17,12.56,13.74
+Belgium,BEL,Europe,2015,13.02,12.38,13.62
+Belgium,BEL,Europe,2016,12.16,11.59,12.67
+Belgium,BEL,Europe,2017,12.04,11.49,12.52
+Belgium,BEL,Europe,2018,12.0,11.44,12.58
+Belgium,BEL,Europe,2019,11.07,10.5,11.64
+Belgium,BEL,Europe,2020,10.02,9.52,10.47
+Belgium,BEL,Europe,2021,10.32,9.84,10.79
+Belgium,BEL,Europe,2022,10.43,9.99,10.89
+Belgium,BEL,Europe,2023,9.56,9.08,10.04
+Belize,BLZ,Americas,2010,14.13,7.21,26.2
+Belize,BLZ,Americas,2011,14.52,7.22,28.26
+Belize,BLZ,Americas,2012,13.5,6.77,26.22
+Belize,BLZ,Americas,2013,14.38,6.89,27.96
+Belize,BLZ,Americas,2014,13.35,6.54,25.44
+Belize,BLZ,Americas,2015,14.03,7.05,27.28
+Belize,BLZ,Americas,2016,12.49,6.41,24.75
+Belize,BLZ,Americas,2017,12.88,6.89,24.34
+Belize,BLZ,Americas,2018,12.54,6.61,23.83
+Belize,BLZ,Americas,2019,12.44,6.33,23.15
+Belize,BLZ,Americas,2020,12.96,6.56,24.89
+Belize,BLZ,Americas,2021,11.76,6.18,21.41
+Belize,BLZ,Americas,2022,10.11,5.22,18.07
+Belize,BLZ,Americas,2023,11.37,5.82,21.59
+Benin,BEN,Africa,2010,23.4,16.42,31.99
+Benin,BEN,Africa,2011,25.9,18.35,35.81
+Benin,BEN,Africa,2012,25.8,18.14,35.59
+Benin,BEN,Africa,2013,23.96,17.07,33.17
+Benin,BEN,Africa,2014,23.55,16.55,32.42
+Benin,BEN,Africa,2015,31.09,21.55,44.77
+Benin,BEN,Africa,2016,28.86,20.23,40.57
+Benin,BEN,Africa,2017,27.51,19.39,37.97
+Benin,BEN,Africa,2018,27.25,19.31,37.84
+Benin,BEN,Africa,2019,24.36,17.44,33.82
+Benin,BEN,Africa,2020,28.69,20.15,40.23
+Benin,BEN,Africa,2021,27.57,19.37,38.02
+Benin,BEN,Africa,2022,28.13,19.71,38.85
+Benin,BEN,Africa,2023,28.6,20.14,40.14
+Bermuda,BMU,Americas,2010,6.83,5.17,9.97
+Bermuda,BMU,Americas,2011,6.61,5.03,9.66
+Bermuda,BMU,Americas,2012,6.37,4.84,9.33
+Bermuda,BMU,Americas,2013,6.1,4.61,8.93
+Bermuda,BMU,Americas,2014,6.29,4.78,9.19
+Bermuda,BMU,Americas,2015,6.23,4.7,9.11
+Bermuda,BMU,Americas,2016,5.85,4.44,8.55
+Bermuda,BMU,Americas,2017,5.8,4.41,8.5
+Bermuda,BMU,Americas,2018,6.01,4.52,8.75
+Bermuda,BMU,Americas,2019,5.55,4.21,8.11
+Bermuda,BMU,Americas,2020,5.78,4.35,8.43
+Bermuda,BMU,Americas,2021,6.18,4.69,9.02
+Bermuda,BMU,Americas,2022,5.89,4.37,8.61
+Bermuda,BMU,Americas,2023,7.28,5.5,10.52
+Bhutan,BTN,South-East Asia,2010,34.65,29.08,38.89
+Bhutan,BTN,South-East Asia,2011,31.78,27.77,35.34
+Bhutan,BTN,South-East Asia,2012,34.22,29.79,38.19
+Bhutan,BTN,South-East Asia,2013,33.78,29.27,37.81
+Bhutan,BTN,South-East Asia,2014,33.25,28.97,37.17
+Bhutan,BTN,South-East Asia,2015,32.39,28.04,35.87
+Bhutan,BTN,South-East Asia,2016,33.62,29.31,37.9
+Bhutan,BTN,South-East Asia,2017,30.64,26.93,34.33
+Bhutan,BTN,South-East Asia,2018,30.66,26.64,34.3
+Bhutan,BTN,South-East Asia,2019,26.74,23.45,29.85
+Bhutan,BTN,South-East Asia,2020,24.25,21.05,26.98
+Bhutan,BTN,South-East Asia,2021,25.77,22.59,28.47
+Bhutan,BTN,South-East Asia,2022,24.05,20.74,26.75
+Bhutan,BTN,South-East Asia,2023,24.12,21.15,27.02
+Bolivia (Plurinational State of),BOL,Americas,2010,20.35,14.52,26.03
+Bolivia (Plurinational State of),BOL,Americas,2011,19.42,14.44,24.79
+Bolivia (Plurinational State of),BOL,Americas,2012,19.76,15.19,25.51
+Bolivia (Plurinational State of),BOL,Americas,2013,19.26,14.86,25.42
+Bolivia (Plurinational State of),BOL,Americas,2014,17.22,13.17,22.69
+Bolivia (Plurinational State of),BOL,Americas,2015,17.07,13.11,22.07
+Bolivia (Plurinational State of),BOL,Americas,2016,18.68,13.88,24.29
+Bolivia (Plurinational State of),BOL,Americas,2017,18.66,14.35,24.11
+Bolivia (Plurinational State of),BOL,Americas,2018,19.43,14.71,25.4
+Bolivia (Plurinational State of),BOL,Americas,2019,18.05,13.16,23.27
+Bolivia (Plurinational State of),BOL,Americas,2020,16.94,12.5,22.52
+Bolivia (Plurinational State of),BOL,Americas,2021,16.94,12.71,21.9
+Bolivia (Plurinational State of),BOL,Americas,2022,18.13,12.88,23.61
+Bolivia (Plurinational State of),BOL,Americas,2023,15.41,11.23,20.12
+"Bonaire, Saint Eustatius and Saba",BES,Americas,2010,14.57,7.42,33.6
+"Bonaire, Saint Eustatius and Saba",BES,Americas,2011,12.88,6.64,28.39
+"Bonaire, Saint Eustatius and Saba",BES,Americas,2012,13.63,7.31,30.2
+"Bonaire, Saint Eustatius and Saba",BES,Americas,2013,13.45,6.94,32.09
+"Bonaire, Saint Eustatius and Saba",BES,Americas,2014,13.3,6.93,33.77
+"Bonaire, Saint Eustatius and Saba",BES,Americas,2015,15.09,8.1,37.02
+"Bonaire, Saint Eustatius and Saba",BES,Americas,2016,12.84,6.51,31.36
+"Bonaire, Saint Eustatius and Saba",BES,Americas,2017,13.07,6.62,31.69
+"Bonaire, Saint Eustatius and Saba",BES,Americas,2018,12.18,6.05,29.05
+"Bonaire, Saint Eustatius and Saba",BES,Americas,2019,11.78,6.25,27.74
+"Bonaire, Saint Eustatius and Saba",BES,Americas,2020,12.29,6.24,27.88
+"Bonaire, Saint Eustatius and Saba",BES,Americas,2021,12.12,6.36,29.32
+"Bonaire, Saint Eustatius and Saba",BES,Americas,2022,10.13,5.2,23.72
+"Bonaire, Saint Eustatius and Saba",BES,Americas,2023,10.51,5.36,24.65
+Bosnia and Herzegovina,BIH,Europe,2010,35.92,33.08,39.35
+Bosnia and Herzegovina,BIH,Europe,2011,40.06,37.22,43.32
+Bosnia and Herzegovina,BIH,Europe,2012,38.13,35.02,41.58
+Bosnia and Herzegovina,BIH,Europe,2013,33.02,30.44,35.53
+Bosnia and Herzegovina,BIH,Europe,2014,33.55,30.77,36.59
+Bosnia and Herzegovina,BIH,Europe,2015,32.76,30.17,35.91
+Bosnia and Herzegovina,BIH,Europe,2016,31.65,29.14,34.64
+Bosnia and Herzegovina,BIH,Europe,2017,33.57,30.72,37.06
+Bosnia and Herzegovina,BIH,Europe,2018,34.02,31.37,37.16
+Bosnia and Herzegovina,BIH,Europe,2019,28.68,26.36,31.31
+Bosnia and Herzegovina,BIH,Europe,2020,26.7,24.52,29.28
+Bosnia and Herzegovina,BIH,Europe,2021,27.11,25.06,29.71
+Bosnia and Herzegovina,BIH,Europe,2022,26.29,24.07,28.9
+Bosnia and Herzegovina,BIH,Europe,2023,23.0,21.03,24.89
+Botswana,BWA,Africa,2010,14.15,10.87,18.9
+Botswana,BWA,Africa,2011,13.77,10.63,18.57
+Botswana,BWA,Africa,2012,13.21,10.2,18.04
+Botswana,BWA,Africa,2013,12.87,9.86,17.7
+Botswana,BWA,Africa,2014,12.58,9.59,17.57
+Botswana,BWA,Africa,2015,13.25,10.11,18.54
+Botswana,BWA,Africa,2016,12.82,9.79,17.93
+Botswana,BWA,Africa,2017,13.24,10.31,18.05
+Botswana,BWA,Africa,2018,12.92,9.93,18.01
+Botswana,BWA,Africa,2019,12.84,9.81,17.81
+Botswana,BWA,Africa,2020,12.75,9.79,17.61
+Botswana,BWA,Africa,2021,13.56,10.44,18.96
+Botswana,BWA,Africa,2022,13.66,10.57,18.75
+Botswana,BWA,Africa,2023,14.24,10.93,19.61
+Brazil,BRA,Americas,2010,29.91,27.0,33.05
+Brazil,BRA,Americas,2011,30.29,27.96,32.83
+Brazil,BRA,Americas,2012,29.41,26.61,32.52
+Brazil,BRA,Americas,2013,27.14,24.67,29.9
+Brazil,BRA,Americas,2014,29.37,27.26,32.05
+Brazil,BRA,Americas,2015,27.35,24.88,29.94
+Brazil,BRA,Americas,2016,25.95,23.79,28.25
+Brazil,BRA,Americas,2017,25.0,23.07,26.89
+Brazil,BRA,Americas,2018,23.19,21.59,25.35
+Brazil,BRA,Americas,2019,23.49,21.59,25.41
+Brazil,BRA,Americas,2020,22.8,21.01,24.8
+Brazil,BRA,Americas,2021,23.52,21.76,25.49
+Brazil,BRA,Americas,2022,20.95,19.38,22.52
+Brazil,BRA,Americas,2023,20.44,18.94,22.26
+British Virgin Islands,VGB,Americas,2010,11.06,7.54,15.09
+British Virgin Islands,VGB,Americas,2011,10.09,6.77,13.95
+British Virgin Islands,VGB,Americas,2012,10.54,7.06,14.54
+British Virgin Islands,VGB,Americas,2013,9.96,6.31,13.9
+British Virgin Islands,VGB,Americas,2014,9.58,6.21,13.06
+British Virgin Islands,VGB,Americas,2015,10.46,6.61,14.06
+British Virgin Islands,VGB,Americas,2016,9.26,5.97,12.55
+British Virgin Islands,VGB,Americas,2017,9.68,6.25,13.0
+British Virgin Islands,VGB,Americas,2018,9.39,6.07,12.39
+British Virgin Islands,VGB,Americas,2019,8.77,5.63,12.03
+British Virgin Islands,VGB,Americas,2020,9.27,6.12,12.89
+British Virgin Islands,VGB,Americas,2021,9.43,6.07,13.22
+British Virgin Islands,VGB,Americas,2022,7.74,5.1,10.83
+British Virgin Islands,VGB,Americas,2023,7.87,5.1,10.52
+Brunei Darussalam,BRN,Western Pacific,2010,8.47,7.22,10.21
+Brunei Darussalam,BRN,Western Pacific,2011,8.94,7.66,10.56
+Brunei Darussalam,BRN,Western Pacific,2012,8.77,7.62,10.46
+Brunei Darussalam,BRN,Western Pacific,2013,8.39,7.27,9.94
+Brunei Darussalam,BRN,Western Pacific,2014,8.1,6.97,9.53
+Brunei Darussalam,BRN,Western Pacific,2015,9.45,8.14,11.28
+Brunei Darussalam,BRN,Western Pacific,2016,8.82,7.52,10.68
+Brunei Darussalam,BRN,Western Pacific,2017,6.77,5.69,7.98
+Brunei Darussalam,BRN,Western Pacific,2018,7.33,6.32,8.77
+Brunei Darussalam,BRN,Western Pacific,2019,8.17,6.96,9.75
+Brunei Darussalam,BRN,Western Pacific,2020,5.58,4.79,6.65
+Brunei Darussalam,BRN,Western Pacific,2021,5.26,4.48,6.22
+Brunei Darussalam,BRN,Western Pacific,2022,5.05,4.33,5.96
+Brunei Darussalam,BRN,Western Pacific,2023,4.77,4.04,5.7
+Bulgaria,BGR,Europe,2010,21.73,20.62,22.8
+Bulgaria,BGR,Europe,2011,22.46,21.23,23.71
+Bulgaria,BGR,Europe,2012,20.58,19.44,21.65
+Bulgaria,BGR,Europe,2013,18.84,17.82,19.83
+Bulgaria,BGR,Europe,2014,18.94,17.87,19.96
+Bulgaria,BGR,Europe,2015,17.99,17.07,18.93
+Bulgaria,BGR,Europe,2016,17.85,16.89,18.79
+Bulgaria,BGR,Europe,2017,18.5,17.35,19.51
+Bulgaria,BGR,Europe,2018,17.95,16.77,18.88
+Bulgaria,BGR,Europe,2019,16.04,15.08,16.9
+Bulgaria,BGR,Europe,2020,14.48,13.72,15.25
+Bulgaria,BGR,Europe,2021,14.83,13.93,15.68
+Bulgaria,BGR,Europe,2022,14.12,13.27,14.98
+Bulgaria,BGR,Europe,2023,12.57,11.87,13.2
+Burkina Faso,BFA,Africa,2010,34.12,18.48,63.81
+Burkina Faso,BFA,Africa,2011,35.02,18.83,65.73
+Burkina Faso,BFA,Africa,2012,34.91,18.75,65.09
+Burkina Faso,BFA,Africa,2013,31.14,17.34,56.81
+Burkina Faso,BFA,Africa,2014,32.21,17.77,59.12
+Burkina Faso,BFA,Africa,2015,38.81,20.34,74.47
+Burkina Faso,BFA,Africa,2016,37.75,19.92,71.63
+Burkina Faso,BFA,Africa,2017,36.42,19.45,68.27
+Burkina Faso,BFA,Africa,2018,35.12,18.96,65.13
+Burkina Faso,BFA,Africa,2019,32.64,18.07,59.37
+Burkina Faso,BFA,Africa,2020,37.01,19.69,68.94
+Burkina Faso,BFA,Africa,2021,35.86,19.3,65.9
+Burkina Faso,BFA,Africa,2022,38.62,20.42,73.29
+Burkina Faso,BFA,Africa,2023,36.21,19.51,66.65
+Burundi,BDI,Africa,2010,23.64,11.87,51.83
+Burundi,BDI,Africa,2011,23.94,12.04,52.51
+Burundi,BDI,Africa,2012,24.69,12.37,54.78
+Burundi,BDI,Africa,2013,24.08,12.12,53.13
+Burundi,BDI,Africa,2014,23.76,12.01,52.46
+Burundi,BDI,Africa,2015,24.28,12.22,53.36
+Burundi,BDI,Africa,2016,24.07,12.12,53.13
+Burundi,BDI,Africa,2017,23.16,11.79,50.25
+Burundi,BDI,Africa,2018,22.99,11.72,49.67
+Burundi,BDI,Africa,2019,23.58,11.97,51.27
+Burundi,BDI,Africa,2020,24.09,12.17,53.17
+Burundi,BDI,Africa,2021,24.58,12.37,54.18
+Burundi,BDI,Africa,2022,24.4,12.32,53.72
+Burundi,BDI,Africa,2023,23.57,11.99,51.43
+Cabo Verde,CPV,Africa,2010,23.47,12.97,43.5
+Cabo Verde,CPV,Africa,2011,27.02,14.1,52.05
+Cabo Verde,CPV,Africa,2012,29.66,15.05,58.76
+Cabo Verde,CPV,Africa,2013,27.1,14.15,52.24
+Cabo Verde,CPV,Africa,2014,26.1,13.84,50.06
+Cabo Verde,CPV,Africa,2015,31.15,15.46,61.83
+Cabo Verde,CPV,Africa,2016,28.92,14.85,56.96
+Cabo Verde,CPV,Africa,2017,29.89,15.18,59.24
+Cabo Verde,CPV,Africa,2018,28.04,14.63,55.27
+Cabo Verde,CPV,Africa,2019,28.16,14.62,55.13
+Cabo Verde,CPV,Africa,2020,30.42,15.35,60.18
+Cabo Verde,CPV,Africa,2021,28.2,14.66,55.09
+Cabo Verde,CPV,Africa,2022,27.23,14.4,49.34
+Cabo Verde,CPV,Africa,2023,28.28,14.61,52.51
+Cambodia,KHM,Western Pacific,2010,27.03,22.62,32.48
+Cambodia,KHM,Western Pacific,2011,24.35,20.5,27.86
+Cambodia,KHM,Western Pacific,2012,24.3,21.28,27.43
+Cambodia,KHM,Western Pacific,2013,25.65,22.73,28.57
+Cambodia,KHM,Western Pacific,2014,21.99,19.32,24.37
+Cambodia,KHM,Western Pacific,2015,24.2,21.48,26.79
+Cambodia,KHM,Western Pacific,2016,22.68,20.16,25.81
+Cambodia,KHM,Western Pacific,2017,20.9,18.12,23.45
+Cambodia,KHM,Western Pacific,2018,21.99,19.84,24.53
+Cambodia,KHM,Western Pacific,2019,21.05,18.69,23.49
+Cambodia,KHM,Western Pacific,2020,17.77,15.98,20.05
+Cambodia,KHM,Western Pacific,2021,18.35,16.54,20.28
+Cambodia,KHM,Western Pacific,2022,17.6,15.42,19.61
+Cambodia,KHM,Western Pacific,2023,20.85,18.64,23.17
+Cameroon,CMR,Africa,2010,46.99,31.36,71.23
+Cameroon,CMR,Africa,2011,48.25,32.01,72.58
+Cameroon,CMR,Africa,2012,50.32,33.34,75.78
+Cameroon,CMR,Africa,2013,45.91,30.6,67.94
+Cameroon,CMR,Africa,2014,46.73,31.0,69.49
+Cameroon,CMR,Africa,2015,56.7,37.31,87.55
+Cameroon,CMR,Africa,2016,55.51,36.5,85.43
+Cameroon,CMR,Africa,2017,55.04,36.21,84.81
+Cameroon,CMR,Africa,2018,51.58,34.12,78.26
+Cameroon,CMR,Africa,2019,49.71,33.12,75.67
+Cameroon,CMR,Africa,2020,53.57,35.82,82.59
+Cameroon,CMR,Africa,2021,53.4,35.93,82.59
+Cameroon,CMR,Africa,2022,54.32,36.31,83.46
+Cameroon,CMR,Africa,2023,52.97,35.42,81.06
+Canada,CAN,Americas,2010,7.46,7.22,7.78
+Canada,CAN,Americas,2011,7.34,7.07,7.59
+Canada,CAN,Americas,2012,7.26,7.01,7.53
+Canada,CAN,Americas,2013,7.14,6.89,7.39
+Canada,CAN,Americas,2014,7.19,6.97,7.42
+Canada,CAN,Americas,2015,7.03,6.81,7.27
+Canada,CAN,Americas,2016,6.15,5.93,6.38
+Canada,CAN,Americas,2017,6.69,6.49,6.93
+Canada,CAN,Americas,2018,6.87,6.71,7.12
+Canada,CAN,Americas,2019,6.2,6.01,6.4
+Canada,CAN,Americas,2020,6.19,6.02,6.38
+Canada,CAN,Americas,2021,6.95,6.71,7.24
+Canada,CAN,Americas,2022,6.6,6.36,6.84
+Canada,CAN,Americas,2023,8.83,8.5,9.14
+Cayman Islands,CYM,Americas,2010,13.63,6.31,30.69
+Cayman Islands,CYM,Americas,2011,12.49,6.02,26.86
+Cayman Islands,CYM,Americas,2012,13.88,6.56,30.33
+Cayman Islands,CYM,Americas,2013,13.0,6.19,28.72
+Cayman Islands,CYM,Americas,2014,12.44,5.92,27.66
+Cayman Islands,CYM,Americas,2015,13.46,6.51,30.1
+Cayman Islands,CYM,Americas,2016,11.86,5.86,25.77
+Cayman Islands,CYM,Americas,2017,12.49,6.09,26.4
+Cayman Islands,CYM,Americas,2018,12.34,5.96,26.35
+Cayman Islands,CYM,Americas,2019,10.86,5.23,23.72
+Cayman Islands,CYM,Americas,2020,11.87,5.6,26.05
+Cayman Islands,CYM,Americas,2021,12.1,5.69,26.33
+Cayman Islands,CYM,Americas,2022,10.0,4.81,21.68
+Cayman Islands,CYM,Americas,2023,9.97,4.73,21.55
+Central African Republic,CAF,Africa,2010,25.76,9.27,61.42
+Central African Republic,CAF,Africa,2011,27.15,9.45,63.53
+Central African Republic,CAF,Africa,2012,27.03,9.53,64.4
+Central African Republic,CAF,Africa,2013,25.18,9.19,59.37
+Central African Republic,CAF,Africa,2014,25.09,9.21,59.58
+Central African Republic,CAF,Africa,2015,28.11,9.75,68.01
+Central African Republic,CAF,Africa,2016,28.16,9.77,67.69
+Central African Republic,CAF,Africa,2017,28.26,9.82,68.58
+Central African Republic,CAF,Africa,2018,28.31,9.8,67.82
+Central African Republic,CAF,Africa,2019,27.93,9.68,66.92
+Central African Republic,CAF,Africa,2020,28.44,9.74,67.48
+Central African Republic,CAF,Africa,2021,28.21,9.73,67.11
+Central African Republic,CAF,Africa,2022,28.19,9.75,67.52
+Central African Republic,CAF,Africa,2023,25.0,9.13,59.38
+Chad,TCD,Africa,2010,45.66,20.81,83.49
+Chad,TCD,Africa,2011,47.35,21.6,87.23
+Chad,TCD,Africa,2012,48.42,22.19,89.32
+Chad,TCD,Africa,2013,44.0,20.04,79.51
+Chad,TCD,Africa,2014,45.02,20.5,81.74
+Chad,TCD,Africa,2015,55.55,25.0,105.39
+Chad,TCD,Africa,2016,52.74,23.74,98.94
+Chad,TCD,Africa,2017,52.65,23.58,97.83
+Chad,TCD,Africa,2018,48.82,22.03,89.22
+Chad,TCD,Africa,2019,47.11,21.52,85.97
+Chad,TCD,Africa,2020,47.12,21.37,86.94
+Chad,TCD,Africa,2021,48.46,22.1,88.38
+Chad,TCD,Africa,2022,49.68,22.38,91.17
+Chad,TCD,Africa,2023,47.98,21.49,86.78
+Chile,CHL,Americas,2010,23.77,22.07,26.19
+Chile,CHL,Americas,2011,24.53,22.66,26.6
+Chile,CHL,Americas,2012,23.77,21.84,25.65
+Chile,CHL,Americas,2013,25.97,24.35,28.05
+Chile,CHL,Americas,2014,25.35,23.66,27.5
+Chile,CHL,Americas,2015,26.1,24.0,28.07
+Chile,CHL,Americas,2016,25.84,23.76,27.46
+Chile,CHL,Americas,2017,24.37,21.75,27.32
+Chile,CHL,Americas,2018,21.65,19.8,25.39
+Chile,CHL,Americas,2019,20.88,19.15,22.81
+Chile,CHL,Americas,2020,21.17,18.88,25.06
+Chile,CHL,Americas,2021,20.29,17.44,24.96
+Chile,CHL,Americas,2022,20.67,17.04,26.24
+Chile,CHL,Americas,2023,21.47,17.12,28.16
+China,CHN,Western Pacific,2010,59.71,49.31,74.08
+China,CHN,Western Pacific,2011,60.43,53.23,70.47
+China,CHN,Western Pacific,2012,57.32,50.55,63.63
+China,CHN,Western Pacific,2013,62.86,61.01,65.01
+China,CHN,Western Pacific,2014,54.0,52.72,55.09
+China,CHN,Western Pacific,2015,49.8,48.86,50.91
+China,CHN,Western Pacific,2016,45.33,44.52,46.17
+China,CHN,Western Pacific,2017,44.87,44.01,45.74
+China,CHN,Western Pacific,2018,38.86,38.03,39.59
+China,CHN,Western Pacific,2019,36.35,35.63,37.14
+China,CHN,Western Pacific,2020,32.82,32.21,33.43
+China,CHN,Western Pacific,2021,31.26,30.52,31.9
+China,CHN,Western Pacific,2022,29.29,28.71,29.88
+China,CHN,Western Pacific,2023,31.57,31.03,32.14
+Colombia,COL,Americas,2010,17.47,16.51,18.55
+Colombia,COL,Americas,2011,16.88,15.99,17.91
+Colombia,COL,Americas,2012,17.14,16.37,18.04
+Colombia,COL,Americas,2013,18.12,17.3,19.0
+Colombia,COL,Americas,2014,18.45,17.63,19.53
+Colombia,COL,Americas,2015,18.13,17.16,18.99
+Colombia,COL,Americas,2016,17.56,16.79,18.42
+Colombia,COL,Americas,2017,16.16,15.28,16.81
+Colombia,COL,Americas,2018,14.82,14.2,15.62
+Colombia,COL,Americas,2019,15.28,14.58,15.97
+Colombia,COL,Americas,2020,14.77,14.04,15.68
+Colombia,COL,Americas,2021,13.42,12.82,14.15
+Colombia,COL,Americas,2022,14.55,13.88,15.28
+Colombia,COL,Americas,2023,14.56,13.53,15.62
+Comoros,COM,Africa,2010,11.35,5.63,18.47
+Comoros,COM,Africa,2011,11.51,5.7,18.72
+Comoros,COM,Africa,2012,11.84,5.86,19.29
+Comoros,COM,Africa,2013,11.68,5.78,19.04
+Comoros,COM,Africa,2014,11.86,5.86,19.34
+Comoros,COM,Africa,2015,12.5,6.15,20.33
+Comoros,COM,Africa,2016,11.62,5.75,19.44
+Comoros,COM,Africa,2017,11.87,5.85,19.86
+Comoros,COM,Africa,2018,12.14,5.97,20.31
+Comoros,COM,Africa,2019,11.9,5.88,20.0
+Comoros,COM,Africa,2020,11.78,5.82,19.75
+Comoros,COM,Africa,2021,11.82,5.84,19.81
+Comoros,COM,Africa,2022,12.14,5.99,20.39
+Comoros,COM,Africa,2023,11.47,5.71,19.19
+Congo,COG,Africa,2010,22.13,7.67,63.96
+Congo,COG,Africa,2011,22.59,7.88,64.44
+Congo,COG,Africa,2012,22.56,7.85,63.4
+Congo,COG,Africa,2013,22.88,7.93,64.82
+Congo,COG,Africa,2014,21.44,7.79,62.3
+Congo,COG,Africa,2015,22.87,8.04,70.04
+Congo,COG,Africa,2016,24.02,8.54,78.18
+Congo,COG,Africa,2017,23.35,8.5,75.53
+Congo,COG,Africa,2018,24.06,8.88,82.2
+Congo,COG,Africa,2019,24.35,8.94,99.16
+Congo,COG,Africa,2020,24.86,8.98,105.08
+Congo,COG,Africa,2021,25.28,9.13,103.49
+Congo,COG,Africa,2022,25.79,9.08,106.21
+Congo,COG,Africa,2023,25.79,9.37,107.12
+Cook Islands,COK,Western Pacific,2010,6.32,2.49,17.78
+Cook Islands,COK,Western Pacific,2011,6.26,2.44,15.34
+Cook Islands,COK,Western Pacific,2012,6.4,2.57,15.39
+Cook Islands,COK,Western Pacific,2013,6.33,2.68,14.61
+Cook Islands,COK,Western Pacific,2014,6.18,2.43,14.4
+Cook Islands,COK,Western Pacific,2015,6.05,2.33,15.58
+Cook Islands,COK,Western Pacific,2016,5.86,2.37,16.03
+Cook Islands,COK,Western Pacific,2017,5.75,2.44,15.85
+Cook Islands,COK,Western Pacific,2018,5.81,2.44,16.12
+Cook Islands,COK,Western Pacific,2019,5.85,2.7,16.74
+Cook Islands,COK,Western Pacific,2020,5.91,2.55,17.23
+Cook Islands,COK,Western Pacific,2021,5.79,2.3,15.93
+Cook Islands,COK,Western Pacific,2022,6.3,2.68,17.72
+Cook Islands,COK,Western Pacific,2023,5.62,2.33,15.28
+Costa Rica,CRI,Americas,2010,19.44,17.38,21.46
+Costa Rica,CRI,Americas,2011,20.07,17.82,21.95
+Costa Rica,CRI,Americas,2012,20.03,17.73,22.31
+Costa Rica,CRI,Americas,2013,20.11,17.77,22.0
+Costa Rica,CRI,Americas,2014,19.67,17.38,21.5
+Costa Rica,CRI,Americas,2015,20.15,17.68,22.02
+Costa Rica,CRI,Americas,2016,19.28,17.22,21.35
+Costa Rica,CRI,Americas,2017,18.63,16.48,20.48
+Costa Rica,CRI,Americas,2018,16.88,14.81,18.53
+Costa Rica,CRI,Americas,2019,16.42,14.51,18.09
+Costa Rica,CRI,Americas,2020,15.81,13.9,17.46
+Costa Rica,CRI,Americas,2021,14.93,13.06,16.64
+Costa Rica,CRI,Americas,2022,15.72,14.08,17.39
+Costa Rica,CRI,Americas,2023,15.48,13.47,17.25
+Cote d'Ivoire,CIV,Africa,2010,27.07,17.97,47.77
+Cote d'Ivoire,CIV,Africa,2011,30.1,19.59,53.92
+Cote d'Ivoire,CIV,Africa,2012,29.83,19.44,53.19
+Cote d'Ivoire,CIV,Africa,2013,27.44,18.39,48.18
+Cote d'Ivoire,CIV,Africa,2014,26.94,17.92,47.41
+Cote d'Ivoire,CIV,Africa,2015,34.13,21.37,61.97
+Cote d'Ivoire,CIV,Africa,2016,31.84,20.49,57.5
+Cote d'Ivoire,CIV,Africa,2017,29.92,19.62,53.57
+Cote d'Ivoire,CIV,Africa,2018,30.1,19.86,53.46
+Cote d'Ivoire,CIV,Africa,2019,27.85,18.77,49.02
+Cote d'Ivoire,CIV,Africa,2020,31.18,20.32,55.87
+Cote d'Ivoire,CIV,Africa,2021,29.65,19.58,53.01
+Cote d'Ivoire,CIV,Africa,2022,30.79,20.15,55.22
+Cote d'Ivoire,CIV,Africa,2023,31.0,20.23,54.88
+Croatia,HRV,Europe,2010,20.99,18.75,23.4
+Croatia,HRV,Europe,2011,23.15,20.84,25.68
+Croatia,HRV,Europe,2012,20.79,18.52,23.07
+Croatia,HRV,Europe,2013,19.23,17.24,21.27
+Croatia,HRV,Europe,2014,19.45,17.39,21.72
+Croatia,HRV,Europe,2015,19.22,17.25,21.19
+Croatia,HRV,Europe,2016,18.26,16.26,20.16
+Croatia,HRV,Europe,2017,18.82,16.93,20.77
+Croatia,HRV,Europe,2018,19.7,17.6,21.68
+Croatia,HRV,Europe,2019,16.0,14.37,17.58
+Croatia,HRV,Europe,2020,14.78,13.11,16.35
+Croatia,HRV,Europe,2021,15.5,13.9,17.07
+Croatia,HRV,Europe,2022,14.87,13.43,16.47
+Croatia,HRV,Europe,2023,13.29,11.94,14.73
+Cuba,CUB,Americas,2010,17.09,11.33,24.37
+Cuba,CUB,Americas,2011,16.24,10.7,23.48
+Cuba,CUB,Americas,2012,17.14,11.74,24.79
+Cuba,CUB,Americas,2013,16.04,10.67,22.97
+Cuba,CUB,Americas,2014,15.08,10.18,22.35
+Cuba,CUB,Americas,2015,16.22,11.0,24.15
+Cuba,CUB,Americas,2016,14.5,9.82,22.28
+Cuba,CUB,Americas,2017,14.93,9.87,22.19
+Cuba,CUB,Americas,2018,14.58,9.83,21.11
+Cuba,CUB,Americas,2019,13.36,9.06,19.13
+Cuba,CUB,Americas,2020,14.41,9.79,19.95
+Cuba,CUB,Americas,2021,14.64,9.76,21.01
+Cuba,CUB,Americas,2022,11.87,8.05,16.9
+Cuba,CUB,Americas,2023,12.16,8.01,17.27
+Curaçao,CUW,Americas,2010,19.12,9.4,34.37
+Curaçao,CUW,Americas,2011,17.23,8.23,31.34
+Curaçao,CUW,Americas,2012,17.79,9.55,33.29
+Curaçao,CUW,Americas,2013,17.75,9.01,34.33
+Curaçao,CUW,Americas,2014,17.8,9.03,33.67
+Curaçao,CUW,Americas,2015,20.32,10.48,36.26
+Curaçao,CUW,Americas,2016,17.33,8.7,32.14
+Curaçao,CUW,Americas,2017,16.96,8.5,31.49
+Curaçao,CUW,Americas,2018,16.05,7.53,29.92
+Curaçao,CUW,Americas,2019,15.92,7.97,29.55
+Curaçao,CUW,Americas,2020,16.15,7.86,30.64
+Curaçao,CUW,Americas,2021,15.92,7.84,30.34
+Curaçao,CUW,Americas,2022,13.38,6.55,25.94
+Curaçao,CUW,Americas,2023,14.19,6.59,26.54
+Cyprus,CYP,Europe,2010,21.24,19.21,23.96
+Cyprus,CYP,Europe,2011,18.52,16.59,20.79
+Cyprus,CYP,Europe,2012,17.57,15.79,19.75
+Cyprus,CYP,Europe,2013,17.83,16.04,20.11
+Cyprus,CYP,Europe,2014,16.81,15.15,18.94
+Cyprus,CYP,Europe,2015,16.29,14.75,18.27
+Cyprus,CYP,Europe,2016,14.89,13.44,16.64
+Cyprus,CYP,Europe,2017,15.94,14.52,18.01
+Cyprus,CYP,Europe,2018,17.57,15.86,19.51
+Cyprus,CYP,Europe,2019,16.35,14.85,18.3
+Cyprus,CYP,Europe,2020,14.46,13.16,16.22
+Cyprus,CYP,Europe,2021,14.5,12.95,15.97
+Cyprus,CYP,Europe,2022,14.78,13.36,16.53
+Cyprus,CYP,Europe,2023,14.23,12.81,15.88
+Czechia,CZE,Europe,2010,19.22,18.63,19.84
+Czechia,CZE,Europe,2011,19.58,19.03,20.21
+Czechia,CZE,Europe,2012,17.46,16.93,18.15
+Czechia,CZE,Europe,2013,17.18,16.63,17.8
+Czechia,CZE,Europe,2014,17.41,16.88,18.0
+Czechia,CZE,Europe,2015,16.54,16.05,17.06
+Czechia,CZE,Europe,2016,15.88,15.33,16.4
+Czechia,CZE,Europe,2017,15.94,15.42,16.43
+Czechia,CZE,Europe,2018,16.65,16.06,17.17
+Czechia,CZE,Europe,2019,13.41,12.99,13.85
+Czechia,CZE,Europe,2020,12.48,12.05,12.9
+Czechia,CZE,Europe,2021,13.72,13.27,14.21
+Czechia,CZE,Europe,2022,12.75,12.39,13.14
+Czechia,CZE,Europe,2023,10.97,10.62,11.33
+Democratic People's Republic of Korea,PRK,South-East Asia,2010,47.1,34.15,65.61
+Democratic People's Republic of Korea,PRK,South-East Asia,2011,47.9,34.39,65.46
+Democratic People's Republic of Korea,PRK,South-East Asia,2012,44.8,33.99,62.17
+Democratic People's Republic of Korea,PRK,South-East Asia,2013,49.68,38.38,64.95
+Democratic People's Republic of Korea,PRK,South-East Asia,2014,44.85,34.65,59.6
+Democratic People's Republic of Korea,PRK,South-East Asia,2015,40.87,31.64,53.31
+Democratic People's Republic of Korea,PRK,South-East Asia,2016,37.11,28.69,48.61
+Democratic People's Republic of Korea,PRK,South-East Asia,2017,36.0,27.75,47.54
+Democratic People's Republic of Korea,PRK,South-East Asia,2018,30.74,23.95,40.32
+Democratic People's Republic of Korea,PRK,South-East Asia,2019,29.28,22.8,38.22
+Democratic People's Republic of Korea,PRK,South-East Asia,2020,26.36,20.6,34.35
+Democratic People's Republic of Korea,PRK,South-East Asia,2021,25.49,20.0,33.35
+Democratic People's Republic of Korea,PRK,South-East Asia,2022,23.59,18.54,30.81
+Democratic People's Republic of Korea,PRK,South-East Asia,2023,24.74,19.29,32.21
+Democratic Republic of the Congo,COD,Africa,2010,25.43,9.32,64.98
+Democratic Republic of the Congo,COD,Africa,2011,26.32,9.53,68.59
+Democratic Republic of the Congo,COD,Africa,2012,27.04,9.72,71.18
+Democratic Republic of the Congo,COD,Africa,2013,26.58,9.62,69.26
+Democratic Republic of the Congo,COD,Africa,2014,25.26,9.25,64.13
+Democratic Republic of the Congo,COD,Africa,2015,26.96,9.7,71.07
+Democratic Republic of the Congo,COD,Africa,2016,27.59,9.77,73.69
+Democratic Republic of the Congo,COD,Africa,2017,26.82,9.56,70.99
+Democratic Republic of the Congo,COD,Africa,2018,26.59,9.62,69.99
+Democratic Republic of the Congo,COD,Africa,2019,27.11,9.67,72.25
+Democratic Republic of the Congo,COD,Africa,2020,27.78,9.79,75.19
+Democratic Republic of the Congo,COD,Africa,2021,28.09,9.82,75.79
+Democratic Republic of the Congo,COD,Africa,2022,27.96,9.76,74.69
+Democratic Republic of the Congo,COD,Africa,2023,27.49,9.63,72.48
+Denmark,DNK,Europe,2010,11.69,10.87,12.57
+Denmark,DNK,Europe,2011,12.8,11.9,13.8
+Denmark,DNK,Europe,2012,10.97,10.15,11.82
+Denmark,DNK,Europe,2013,10.41,9.62,11.21
+Denmark,DNK,Europe,2014,10.39,9.61,11.23
+Denmark,DNK,Europe,2015,10.45,9.71,11.24
+Denmark,DNK,Europe,2016,9.37,8.69,10.12
+Denmark,DNK,Europe,2017,9.43,8.77,10.19
+Denmark,DNK,Europe,2018,9.63,8.91,10.36
+Denmark,DNK,Europe,2019,9.31,8.65,10.04
+Denmark,DNK,Europe,2020,8.2,7.61,8.85
+Denmark,DNK,Europe,2021,8.1,7.5,8.73
+Denmark,DNK,Europe,2022,8.29,7.66,8.94
+Denmark,DNK,Europe,2023,7.71,7.13,8.33
+Djibouti,DJI,Eastern Mediterranean,2010,28.42,12.87,61.92
+Djibouti,DJI,Eastern Mediterranean,2011,29.22,13.2,63.76
+Djibouti,DJI,Eastern Mediterranean,2012,30.52,13.81,67.58
+Djibouti,DJI,Eastern Mediterranean,2013,28.81,13.02,62.85
+Djibouti,DJI,Eastern Mediterranean,2014,28.81,12.89,62.35
+Djibouti,DJI,Eastern Mediterranean,2015,30.39,13.67,66.75
+Djibouti,DJI,Eastern Mediterranean,2016,30.0,13.5,66.1
+Djibouti,DJI,Eastern Mediterranean,2017,30.19,13.77,67.15
+Djibouti,DJI,Eastern Mediterranean,2018,29.46,13.34,65.28
+Djibouti,DJI,Eastern Mediterranean,2019,28.19,12.77,62.41
+Djibouti,DJI,Eastern Mediterranean,2020,27.27,12.36,60.9
+Djibouti,DJI,Eastern Mediterranean,2021,27.71,12.55,61.92
+Djibouti,DJI,Eastern Mediterranean,2022,28.7,12.98,64.12
+Djibouti,DJI,Eastern Mediterranean,2023,27.63,12.64,62.45
+Dominica,DMA,Americas,2010,10.6,8.95,13.23
+Dominica,DMA,Americas,2011,10.14,8.42,12.65
+Dominica,DMA,Americas,2012,10.32,8.54,12.8
+Dominica,DMA,Americas,2013,9.84,8.18,12.11
+Dominica,DMA,Americas,2014,9.56,7.92,11.59
+Dominica,DMA,Americas,2015,10.98,9.11,13.39
+Dominica,DMA,Americas,2016,9.42,7.91,11.48
+Dominica,DMA,Americas,2017,9.72,7.98,11.51
+Dominica,DMA,Americas,2018,9.16,7.57,10.93
+Dominica,DMA,Americas,2019,8.5,7.14,10.46
+Dominica,DMA,Americas,2020,9.06,7.74,11.12
+Dominica,DMA,Americas,2021,9.6,7.94,11.87
+Dominica,DMA,Americas,2022,7.67,6.37,9.24
+Dominica,DMA,Americas,2023,7.63,6.27,9.29
+Dominican Republic,DOM,Americas,2010,48.99,41.15,58.46
+Dominican Republic,DOM,Americas,2011,44.0,37.28,53.42
+Dominican Republic,DOM,Americas,2012,46.5,39.56,54.71
+Dominican Republic,DOM,Americas,2013,42.98,37.51,51.11
+Dominican Republic,DOM,Americas,2014,42.9,36.36,51.66
+Dominican Republic,DOM,Americas,2015,45.29,39.31,54.63
+Dominican Republic,DOM,Americas,2016,39.47,33.6,47.22
+Dominican Republic,DOM,Americas,2017,40.69,34.74,49.56
+Dominican Republic,DOM,Americas,2018,39.96,33.8,46.66
+Dominican Republic,DOM,Americas,2019,37.89,32.69,43.24
+Dominican Republic,DOM,Americas,2020,39.18,33.02,44.65
+Dominican Republic,DOM,Americas,2021,39.88,34.13,45.61
+Dominican Republic,DOM,Americas,2022,32.9,27.38,37.74
+Dominican Republic,DOM,Americas,2023,33.26,27.3,39.1
+Ecuador,ECU,Americas,2010,10.63,9.59,11.68
+Ecuador,ECU,Americas,2011,10.73,9.72,11.85
+Ecuador,ECU,Americas,2012,11.19,10.29,12.29
+Ecuador,ECU,Americas,2013,11.15,10.23,12.32
+Ecuador,ECU,Americas,2014,9.86,9.06,11.04
+Ecuador,ECU,Americas,2015,9.64,8.81,10.64
+Ecuador,ECU,Americas,2016,10.23,9.32,11.26
+Ecuador,ECU,Americas,2017,10.1,9.12,11.08
+Ecuador,ECU,Americas,2018,10.72,9.68,12.02
+Ecuador,ECU,Americas,2019,9.81,8.84,11.0
+Ecuador,ECU,Americas,2020,9.01,8.11,10.52
+Ecuador,ECU,Americas,2021,9.29,8.33,10.54
+Ecuador,ECU,Americas,2022,9.85,8.75,11.21
+Ecuador,ECU,Americas,2023,8.14,7.23,9.33
+Egypt,EGY,Eastern Mediterranean,2010,53.17,37.68,74.07
+Egypt,EGY,Eastern Mediterranean,2011,49.68,34.91,69.73
+Egypt,EGY,Eastern Mediterranean,2012,51.4,36.29,72.03
+Egypt,EGY,Eastern Mediterranean,2013,52.72,37.29,74.21
+Egypt,EGY,Eastern Mediterranean,2014,53.76,37.79,76.18
+Egypt,EGY,Eastern Mediterranean,2015,56.15,39.17,80.91
+Egypt,EGY,Eastern Mediterranean,2016,53.62,37.65,76.49
+Egypt,EGY,Eastern Mediterranean,2017,51.09,35.72,72.44
+Egypt,EGY,Eastern Mediterranean,2018,53.58,37.97,74.54
+Egypt,EGY,Eastern Mediterranean,2019,56.4,39.96,78.83
+Egypt,EGY,Eastern Mediterranean,2020,51.59,36.08,72.8
+Egypt,EGY,Eastern Mediterranean,2021,52.91,37.13,74.43
+Egypt,EGY,Eastern Mediterranean,2022,52.08,36.32,73.76
+Egypt,EGY,Eastern Mediterranean,2023,53.52,37.6,74.84
+El Salvador,SLV,Americas,2010,26.33,21.04,31.69
+El Salvador,SLV,Americas,2011,27.91,22.25,34.44
+El Salvador,SLV,Americas,2012,26.44,21.38,33.1
+El Salvador,SLV,Americas,2013,28.87,23.61,35.13
+El Salvador,SLV,Americas,2014,27.26,21.89,33.77
+El Salvador,SLV,Americas,2015,27.45,22.26,33.85
+El Salvador,SLV,Americas,2016,26.78,21.52,32.42
+El Salvador,SLV,Americas,2017,25.4,20.33,31.41
+El Salvador,SLV,Americas,2018,24.14,19.43,29.59
+El Salvador,SLV,Americas,2019,23.94,19.02,29.67
+El Salvador,SLV,Americas,2020,22.85,18.42,28.03
+El Salvador,SLV,Americas,2021,20.47,16.14,25.33
+El Salvador,SLV,Americas,2022,21.71,17.37,26.96
+El Salvador,SLV,Americas,2023,24.86,20.56,30.29
+Equatorial Guinea,GNQ,Africa,2010,19.77,7.97,53.9
+Equatorial Guinea,GNQ,Africa,2011,21.11,8.29,56.83
+Equatorial Guinea,GNQ,Africa,2012,20.83,8.26,58.09
+Equatorial Guinea,GNQ,Africa,2013,19.9,8.0,54.52
+Equatorial Guinea,GNQ,Africa,2014,19.96,7.98,54.49
+Equatorial Guinea,GNQ,Africa,2015,24.9,9.18,68.52
+Equatorial Guinea,GNQ,Africa,2016,24.64,9.1,68.95
+Equatorial Guinea,GNQ,Africa,2017,24.47,8.61,66.93
+Equatorial Guinea,GNQ,Africa,2018,24.24,8.39,64.69
+Equatorial Guinea,GNQ,Africa,2019,24.02,8.19,63.12
+Equatorial Guinea,GNQ,Africa,2020,26.46,8.22,68.7
+Equatorial Guinea,GNQ,Africa,2021,26.63,8.16,68.94
+Equatorial Guinea,GNQ,Africa,2022,27.11,8.21,70.16
+Equatorial Guinea,GNQ,Africa,2023,27.28,8.28,71.37
+Eritrea,ERI,Africa,2010,25.19,12.59,53.15
+Eritrea,ERI,Africa,2011,25.45,12.73,53.16
+Eritrea,ERI,Africa,2012,25.46,12.73,53.62
+Eritrea,ERI,Africa,2013,24.79,12.42,52.06
+Eritrea,ERI,Africa,2014,24.07,11.98,49.76
+Eritrea,ERI,Africa,2015,26.32,13.03,55.09
+Eritrea,ERI,Africa,2016,24.83,12.31,51.55
+Eritrea,ERI,Africa,2017,26.49,12.93,56.01
+Eritrea,ERI,Africa,2018,25.3,12.42,52.61
+Eritrea,ERI,Africa,2019,24.05,11.87,49.17
+Eritrea,ERI,Africa,2020,23.82,11.78,48.46
+Eritrea,ERI,Africa,2021,24.22,11.99,49.55
+Eritrea,ERI,Africa,2022,24.36,12.1,50.13
+Eritrea,ERI,Africa,2023,23.85,11.81,48.94
+Estonia,EST,Europe,2010,8.24,7.25,9.44
+Estonia,EST,Europe,2011,7.31,6.48,8.37
+Estonia,EST,Europe,2012,7.26,6.4,8.3
+Estonia,EST,Europe,2013,7.8,6.91,8.94
+Estonia,EST,Europe,2014,7.85,6.9,8.98
+Estonia,EST,Europe,2015,6.6,5.79,7.41
+Estonia,EST,Europe,2016,6.06,5.36,6.88
+Estonia,EST,Europe,2017,5.66,4.98,6.58
+Estonia,EST,Europe,2018,6.65,5.73,7.65
+Estonia,EST,Europe,2019,6.33,5.67,7.36
+Estonia,EST,Europe,2020,5.86,5.18,6.54
+Estonia,EST,Europe,2021,5.94,5.18,6.7
+Estonia,EST,Europe,2022,5.19,4.57,5.86
+Estonia,EST,Europe,2023,5.25,4.64,6.05
+Eswatini,SWZ,Africa,2010,13.98,8.64,19.85
+Eswatini,SWZ,Africa,2011,13.46,8.26,19.12
+Eswatini,SWZ,Africa,2012,13.64,8.41,19.36
+Eswatini,SWZ,Africa,2013,13.69,8.44,19.43
+Eswatini,SWZ,Africa,2014,13.82,8.51,19.51
+Eswatini,SWZ,Africa,2015,13.65,8.4,19.36
+Eswatini,SWZ,Africa,2016,13.17,8.09,18.76
+Eswatini,SWZ,Africa,2017,13.55,8.32,19.36
+Eswatini,SWZ,Africa,2018,13.78,8.5,19.65
+Eswatini,SWZ,Africa,2019,14.01,8.7,19.97
+Eswatini,SWZ,Africa,2020,13.66,8.4,19.51
+Eswatini,SWZ,Africa,2021,14.08,8.73,20.11
+Eswatini,SWZ,Africa,2022,14.03,8.7,20.08
+Eswatini,SWZ,Africa,2023,14.64,9.11,21.1
+Ethiopia,ETH,Africa,2010,22.47,15.13,34.94
+Ethiopia,ETH,Africa,2011,23.29,15.62,36.68
+Ethiopia,ETH,Africa,2012,22.64,15.24,35.16
+Ethiopia,ETH,Africa,2013,22.21,14.9,34.18
+Ethiopia,ETH,Africa,2014,21.58,14.63,33.1
+Ethiopia,ETH,Africa,2015,22.57,15.18,34.82
+Ethiopia,ETH,Africa,2016,21.97,14.79,33.73
+Ethiopia,ETH,Africa,2017,22.11,14.87,33.91
+Ethiopia,ETH,Africa,2018,22.23,14.99,34.16
+Ethiopia,ETH,Africa,2019,20.87,14.19,31.75
+Ethiopia,ETH,Africa,2020,21.41,14.58,32.76
+Ethiopia,ETH,Africa,2021,22.13,15.0,33.95
+Ethiopia,ETH,Africa,2022,22.24,15.06,34.07
+Ethiopia,ETH,Africa,2023,21.76,14.81,33.18
+Falkland Islands (Malvinas),FLK,Americas,2010,14.46,9.18,19.79
+Falkland Islands (Malvinas),FLK,Americas,2011,14.25,9.08,20.04
+Falkland Islands (Malvinas),FLK,Americas,2012,14.13,8.82,19.36
+Falkland Islands (Malvinas),FLK,Americas,2013,15.01,9.78,21.31
+Falkland Islands (Malvinas),FLK,Americas,2014,14.5,9.3,20.61
+Falkland Islands (Malvinas),FLK,Americas,2015,14.99,9.96,21.65
+Falkland Islands (Malvinas),FLK,Americas,2016,14.95,9.7,21.42
+Falkland Islands (Malvinas),FLK,Americas,2017,14.2,9.35,20.16
+Falkland Islands (Malvinas),FLK,Americas,2018,13.2,8.53,18.34
+Falkland Islands (Malvinas),FLK,Americas,2019,12.5,8.18,17.39
+Falkland Islands (Malvinas),FLK,Americas,2020,12.65,8.09,18.36
+Falkland Islands (Malvinas),FLK,Americas,2021,12.64,7.34,17.8
+Falkland Islands (Malvinas),FLK,Americas,2022,12.11,7.58,17.5
+Falkland Islands (Malvinas),FLK,Americas,2023,11.94,7.35,17.71
+Faroe Islands,FRO,Europe,2010,8.11,5.53,15.51
+Faroe Islands,FRO,Europe,2011,9.39,6.41,17.95
+Faroe Islands,FRO,Europe,2012,8.3,5.67,15.93
+Faroe Islands,FRO,Europe,2013,8.08,5.49,15.46
+Faroe Islands,FRO,Europe,2014,8.24,5.56,15.68
+Faroe Islands,FRO,Europe,2015,8.65,5.86,16.45
+Faroe Islands,FRO,Europe,2016,7.39,5.0,14.15
+Faroe Islands,FRO,Europe,2017,7.6,5.18,14.41
+Faroe Islands,FRO,Europe,2018,7.33,4.94,13.91
+Faroe Islands,FRO,Europe,2019,7.21,4.92,13.73
+Faroe Islands,FRO,Europe,2020,6.91,4.7,13.16
+Faroe Islands,FRO,Europe,2021,6.25,4.26,11.86
+Faroe Islands,FRO,Europe,2022,7.13,4.85,13.52
+Faroe Islands,FRO,Europe,2023,5.82,3.97,11.01
+Fiji,FJI,Western Pacific,2010,7.02,4.45,11.07
+Fiji,FJI,Western Pacific,2011,6.85,4.2,10.97
+Fiji,FJI,Western Pacific,2012,7.18,4.58,11.53
+Fiji,FJI,Western Pacific,2013,7.02,4.53,10.52
+Fiji,FJI,Western Pacific,2014,6.97,4.57,10.35
+Fiji,FJI,Western Pacific,2015,7.24,4.52,11.15
+Fiji,FJI,Western Pacific,2016,6.89,4.04,10.73
+Fiji,FJI,Western Pacific,2017,6.88,4.02,11.14
+Fiji,FJI,Western Pacific,2018,6.87,4.07,11.32
+Fiji,FJI,Western Pacific,2019,6.7,3.89,11.43
+Fiji,FJI,Western Pacific,2020,6.79,3.86,12.19
+Fiji,FJI,Western Pacific,2021,6.96,3.91,13.34
+Fiji,FJI,Western Pacific,2022,6.8,4.19,12.1
+Fiji,FJI,Western Pacific,2023,6.24,3.76,11.09
+Finland,FIN,Europe,2010,6.56,6.21,6.89
+Finland,FIN,Europe,2011,6.36,6.05,6.69
+Finland,FIN,Europe,2012,5.87,5.58,6.2
+Finland,FIN,Europe,2013,5.69,5.4,5.98
+Finland,FIN,Europe,2014,5.55,5.26,5.85
+Finland,FIN,Europe,2015,5.41,5.13,5.73
+Finland,FIN,Europe,2016,5.05,4.79,5.35
+Finland,FIN,Europe,2017,4.92,4.66,5.19
+Finland,FIN,Europe,2018,5.36,5.09,5.68
+Finland,FIN,Europe,2019,5.09,4.83,5.36
+Finland,FIN,Europe,2020,4.57,4.35,4.82
+Finland,FIN,Europe,2021,4.56,4.31,4.81
+Finland,FIN,Europe,2022,4.44,4.21,4.69
+Finland,FIN,Europe,2023,4.12,3.9,4.34
+France,FRA,Europe,2010,13.71,13.45,14.0
+France,FRA,Europe,2011,13.96,13.71,14.24
+France,FRA,Europe,2012,12.73,12.5,12.97
+France,FRA,Europe,2013,12.5,12.28,12.75
+France,FRA,Europe,2014,11.46,11.26,11.67
+France,FRA,Europe,2015,11.66,11.43,11.9
+France,FRA,Europe,2016,10.71,10.51,10.91
+France,FRA,Europe,2017,10.71,10.53,10.89
+France,FRA,Europe,2018,10.81,10.58,11.03
+France,FRA,Europe,2019,10.14,9.94,10.38
+France,FRA,Europe,2020,9.27,9.1,9.48
+France,FRA,Europe,2021,9.62,9.45,9.86
+France,FRA,Europe,2022,10.07,9.93,10.3
+France,FRA,Europe,2023,8.81,8.66,9.03
+French Guiana,GUF,Americas,2010,11.32,9.67,13.56
+French Guiana,GUF,Americas,2011,11.13,9.23,13.11
+French Guiana,GUF,Americas,2012,12.12,10.1,14.29
+French Guiana,GUF,Americas,2013,10.63,8.79,12.52
+French Guiana,GUF,Americas,2014,10.85,9.2,12.75
+French Guiana,GUF,Americas,2015,12.51,10.62,14.62
+French Guiana,GUF,Americas,2016,10.97,9.09,12.58
+French Guiana,GUF,Americas,2017,10.8,9.2,12.87
+French Guiana,GUF,Americas,2018,10.34,8.72,11.86
+French Guiana,GUF,Americas,2019,10.41,8.95,11.97
+French Guiana,GUF,Americas,2020,9.86,8.36,11.22
+French Guiana,GUF,Americas,2021,10.07,8.56,12.06
+French Guiana,GUF,Americas,2022,8.31,7.17,9.72
+French Guiana,GUF,Americas,2023,8.6,7.54,10.28
+French Polynesia,PYF,Western Pacific,2010,6.55,3.46,16.41
+French Polynesia,PYF,Western Pacific,2011,6.47,3.37,15.02
+French Polynesia,PYF,Western Pacific,2012,6.19,3.23,14.63
+French Polynesia,PYF,Western Pacific,2013,6.49,3.26,14.2
+French Polynesia,PYF,Western Pacific,2014,6.23,3.31,14.32
+French Polynesia,PYF,Western Pacific,2015,6.25,3.41,14.4
+French Polynesia,PYF,Western Pacific,2016,6.15,3.29,14.07
+French Polynesia,PYF,Western Pacific,2017,6.27,3.37,16.16
+French Polynesia,PYF,Western Pacific,2018,6.04,3.27,16.25
+French Polynesia,PYF,Western Pacific,2019,6.23,3.24,17.88
+French Polynesia,PYF,Western Pacific,2020,6.15,3.22,17.92
+French Polynesia,PYF,Western Pacific,2021,5.94,3.11,16.15
+French Polynesia,PYF,Western Pacific,2022,6.48,3.22,17.45
+French Polynesia,PYF,Western Pacific,2023,5.81,3.08,16.44
+Gabon,GAB,Africa,2010,19.06,7.4,65.26
+Gabon,GAB,Africa,2011,19.69,7.51,67.42
+Gabon,GAB,Africa,2012,19.68,7.53,67.32
+Gabon,GAB,Africa,2013,19.35,7.42,65.95
+Gabon,GAB,Africa,2014,18.73,7.24,63.38
+Gabon,GAB,Africa,2015,20.76,7.93,73.9
+Gabon,GAB,Africa,2016,21.3,7.98,76.25
+Gabon,GAB,Africa,2017,20.63,7.78,73.79
+Gabon,GAB,Africa,2018,20.85,7.7,74.47
+Gabon,GAB,Africa,2019,21.14,7.72,76.74
+Gabon,GAB,Africa,2020,21.46,7.59,77.97
+Gabon,GAB,Africa,2021,21.75,7.59,80.06
+Gabon,GAB,Africa,2022,22.2,7.7,81.85
+Gabon,GAB,Africa,2023,21.98,7.96,81.47
+Gambia,GMB,Africa,2010,36.88,24.91,63.5
+Gambia,GMB,Africa,2011,37.65,25.28,65.21
+Gambia,GMB,Africa,2012,39.39,26.44,70.38
+Gambia,GMB,Africa,2013,35.45,24.13,60.89
+Gambia,GMB,Africa,2014,36.9,26.09,64.71
+Gambia,GMB,Africa,2015,40.38,28.23,73.29
+Gambia,GMB,Africa,2016,38.74,27.23,68.97
+Gambia,GMB,Africa,2017,40.96,28.46,74.2
+Gambia,GMB,Africa,2018,40.16,28.21,71.73
+Gambia,GMB,Africa,2019,38.92,27.48,68.64
+Gambia,GMB,Africa,2020,40.59,28.45,72.12
+Gambia,GMB,Africa,2021,42.08,29.21,75.77
+Gambia,GMB,Africa,2022,39.71,27.85,70.02
+Gambia,GMB,Africa,2023,39.6,27.7,70.01
+Georgia,GEO,Europe,2010,29.45,22.36,37.36
+Georgia,GEO,Europe,2011,31.46,23.4,41.69
+Georgia,GEO,Europe,2012,29.66,22.75,37.93
+Georgia,GEO,Europe,2013,26.6,20.89,35.57
+Georgia,GEO,Europe,2014,24.02,19.02,29.73
+Georgia,GEO,Europe,2015,26.83,21.55,33.32
+Georgia,GEO,Europe,2016,23.7,18.87,30.22
+Georgia,GEO,Europe,2017,21.95,18.02,27.61
+Georgia,GEO,Europe,2018,21.55,17.63,27.3
+Georgia,GEO,Europe,2019,22.77,18.03,29.56
+Georgia,GEO,Europe,2020,19.76,15.54,25.0
+Georgia,GEO,Europe,2021,21.01,16.56,26.34
+Georgia,GEO,Europe,2022,19.2,15.07,23.78
+Georgia,GEO,Europe,2023,17.06,12.91,21.45
+Germany,DEU,Europe,2010,14.4,14.15,14.61
+Germany,DEU,Europe,2011,14.64,14.36,14.89
+Germany,DEU,Europe,2012,12.9,12.67,13.13
+Germany,DEU,Europe,2013,12.55,12.33,12.73
+Germany,DEU,Europe,2014,12.05,11.86,12.25
+Germany,DEU,Europe,2015,11.86,11.66,12.07
+Germany,DEU,Europe,2016,10.88,10.72,11.05
+Germany,DEU,Europe,2017,10.98,10.8,11.16
+Germany,DEU,Europe,2018,11.15,10.93,11.32
+Germany,DEU,Europe,2019,10.08,9.89,10.27
+Germany,DEU,Europe,2020,9.15,9.0,9.3
+Germany,DEU,Europe,2021,9.53,9.39,9.69
+Germany,DEU,Europe,2022,9.68,9.52,9.85
+Germany,DEU,Europe,2023,8.69,8.53,8.86
+Ghana,GHA,Africa,2010,35.14,23.85,51.86
+Ghana,GHA,Africa,2011,39.29,26.36,59.28
+Ghana,GHA,Africa,2012,38.4,25.77,57.91
+Ghana,GHA,Africa,2013,35.82,23.91,54.08
+Ghana,GHA,Africa,2014,34.51,23.52,51.2
+Ghana,GHA,Africa,2015,45.73,29.78,70.82
+Ghana,GHA,Africa,2016,43.18,28.51,66.04
+Ghana,GHA,Africa,2017,40.26,26.88,60.6
+Ghana,GHA,Africa,2018,40.07,26.46,60.88
+Ghana,GHA,Africa,2019,36.3,24.15,54.69
+Ghana,GHA,Africa,2020,42.24,27.76,64.56
+Ghana,GHA,Africa,2021,39.72,26.36,59.52
+Ghana,GHA,Africa,2022,41.17,27.17,62.04
+Ghana,GHA,Africa,2023,41.51,27.16,63.51
+Gibraltar,GIB,Europe,2010,12.64,11.32,13.86
+Gibraltar,GIB,Europe,2011,12.79,11.56,14.14
+Gibraltar,GIB,Europe,2012,11.52,10.38,12.65
+Gibraltar,GIB,Europe,2013,10.62,9.54,11.66
+Gibraltar,GIB,Europe,2014,10.2,9.2,11.19
+Gibraltar,GIB,Europe,2015,11.16,10.05,12.32
+Gibraltar,GIB,Europe,2016,10.28,9.25,11.33
+Gibraltar,GIB,Europe,2017,10.77,9.68,11.87
+Gibraltar,GIB,Europe,2018,10.16,9.17,11.23
+Gibraltar,GIB,Europe,2019,9.48,8.57,10.43
+Gibraltar,GIB,Europe,2020,9.18,8.3,10.11
+Gibraltar,GIB,Europe,2021,9.96,8.93,10.98
+Gibraltar,GIB,Europe,2022,10.74,9.62,11.95
+Gibraltar,GIB,Europe,2023,8.44,7.62,9.3
+Greece,GRC,Europe,2010,22.1,21.03,23.68
+Greece,GRC,Europe,2011,20.68,19.62,21.84
+Greece,GRC,Europe,2012,18.87,17.91,20.06
+Greece,GRC,Europe,2013,18.54,17.65,19.68
+Greece,GRC,Europe,2014,16.69,15.83,17.71
+Greece,GRC,Europe,2015,17.51,16.65,18.62
+Greece,GRC,Europe,2016,16.31,15.5,17.46
+Greece,GRC,Europe,2017,15.92,15.07,16.96
+Greece,GRC,Europe,2018,17.04,16.19,18.08
+Greece,GRC,Europe,2019,15.86,15.08,16.79
+Greece,GRC,Europe,2020,13.89,13.16,14.74
+Greece,GRC,Europe,2021,15.09,14.43,16.02
+Greece,GRC,Europe,2022,14.48,13.75,15.39
+Greece,GRC,Europe,2023,14.38,13.74,15.22
+Greenland,GRL,Europe,2010,4.64,3.08,7.3
+Greenland,GRL,Europe,2011,4.68,3.02,7.23
+Greenland,GRL,Europe,2012,4.66,3.04,7.23
+Greenland,GRL,Europe,2013,4.65,3.07,7.16
+Greenland,GRL,Europe,2014,4.7,3.05,7.24
+Greenland,GRL,Europe,2015,4.39,2.83,6.77
+Greenland,GRL,Europe,2016,4.06,2.67,6.25
+Greenland,GRL,Europe,2017,4.19,2.74,6.41
+Greenland,GRL,Europe,2018,4.18,2.68,6.4
+Greenland,GRL,Europe,2019,4.08,2.64,6.54
+Greenland,GRL,Europe,2020,4.03,2.62,6.18
+Greenland,GRL,Europe,2021,4.25,2.78,6.6
+Greenland,GRL,Europe,2022,4.33,2.84,6.69
+Greenland,GRL,Europe,2023,4.64,2.91,7.23
+Grenada,GRD,Americas,2010,12.09,7.96,22.63
+Grenada,GRD,Americas,2011,11.34,7.46,19.7
+Grenada,GRD,Americas,2012,11.63,7.88,20.68
+Grenada,GRD,Americas,2013,10.97,7.44,18.64
+Grenada,GRD,Americas,2014,11.13,7.61,19.85
+Grenada,GRD,Americas,2015,12.54,8.48,22.85
+Grenada,GRD,Americas,2016,10.58,6.95,18.51
+Grenada,GRD,Americas,2017,10.85,7.56,21.17
+Grenada,GRD,Americas,2018,10.36,7.06,19.24
+Grenada,GRD,Americas,2019,9.94,6.52,17.91
+Grenada,GRD,Americas,2020,10.57,6.94,18.78
+Grenada,GRD,Americas,2021,10.84,7.31,20.89
+Grenada,GRD,Americas,2022,8.79,5.84,15.63
+Grenada,GRD,Americas,2023,8.9,5.97,15.93
+Guadeloupe,GLP,Americas,2010,11.51,9.93,13.63
+Guadeloupe,GLP,Americas,2011,10.56,9.38,12.74
+Guadeloupe,GLP,Americas,2012,10.7,9.4,12.98
+Guadeloupe,GLP,Americas,2013,10.3,9.01,12.35
+Guadeloupe,GLP,Americas,2014,9.81,8.77,11.87
+Guadeloupe,GLP,Americas,2015,11.23,9.8,13.14
+Guadeloupe,GLP,Americas,2016,9.68,8.51,11.42
+Guadeloupe,GLP,Americas,2017,9.98,8.83,11.59
+Guadeloupe,GLP,Americas,2018,9.42,8.3,11.1
+Guadeloupe,GLP,Americas,2019,8.79,7.89,10.27
+Guadeloupe,GLP,Americas,2020,9.43,8.39,10.87
+Guadeloupe,GLP,Americas,2021,9.83,8.6,11.15
+Guadeloupe,GLP,Americas,2022,7.92,6.98,9.3
+Guadeloupe,GLP,Americas,2023,7.97,7.08,9.2
+Guam,GUM,Western Pacific,2010,7.13,3.21,18.2
+Guam,GUM,Western Pacific,2011,7.32,3.15,18.11
+Guam,GUM,Western Pacific,2012,7.5,3.28,17.54
+Guam,GUM,Western Pacific,2013,7.87,3.29,17.92
+Guam,GUM,Western Pacific,2014,7.5,3.18,17.3
+Guam,GUM,Western Pacific,2015,8.3,3.85,20.76
+Guam,GUM,Western Pacific,2016,7.47,3.32,19.11
+Guam,GUM,Western Pacific,2017,7.37,3.2,16.3
+Guam,GUM,Western Pacific,2018,7.9,3.24,18.23
+Guam,GUM,Western Pacific,2019,7.77,2.99,18.7
+Guam,GUM,Western Pacific,2020,7.61,3.08,18.38
+Guam,GUM,Western Pacific,2021,7.41,3.05,17.27
+Guam,GUM,Western Pacific,2022,7.44,2.95,17.68
+Guam,GUM,Western Pacific,2023,7.3,2.94,18.8
+Guatemala,GTM,Americas,2010,25.6,20.7,31.02
+Guatemala,GTM,Americas,2011,26.86,21.73,33.12
+Guatemala,GTM,Americas,2012,25.41,20.59,30.96
+Guatemala,GTM,Americas,2013,27.77,22.68,33.72
+Guatemala,GTM,Americas,2014,25.4,20.36,31.29
+Guatemala,GTM,Americas,2015,25.68,20.46,31.46
+Guatemala,GTM,Americas,2016,25.85,21.13,31.52
+Guatemala,GTM,Americas,2017,24.74,20.09,29.88
+Guatemala,GTM,Americas,2018,22.68,18.41,27.39
+Guatemala,GTM,Americas,2019,22.63,18.11,27.57
+Guatemala,GTM,Americas,2020,21.66,17.52,26.33
+Guatemala,GTM,Americas,2021,19.75,15.7,24.18
+Guatemala,GTM,Americas,2022,20.9,17.17,25.55
+Guatemala,GTM,Americas,2023,24.06,18.74,30.58
+Guinea,GIN,Africa,2010,30.98,15.69,54.59
+Guinea,GIN,Africa,2011,32.03,16.09,57.56
+Guinea,GIN,Africa,2012,33.43,16.59,60.7
+Guinea,GIN,Africa,2013,29.72,15.55,51.7
+Guinea,GIN,Africa,2014,31.09,15.9,54.61
+Guinea,GIN,Africa,2015,34.23,16.86,62.5
+Guinea,GIN,Africa,2016,33.36,16.59,59.84
+Guinea,GIN,Africa,2017,33.78,16.8,60.67
+Guinea,GIN,Africa,2018,33.78,16.81,61.28
+Guinea,GIN,Africa,2019,31.8,16.24,56.54
+Guinea,GIN,Africa,2020,33.07,16.53,58.54
+Guinea,GIN,Africa,2021,32.81,16.58,57.51
+Guinea,GIN,Africa,2022,33.0,16.54,58.25
+Guinea,GIN,Africa,2023,32.89,16.57,57.63
+Guinea-Bissau,GNB,Africa,2010,31.81,16.61,58.05
+Guinea-Bissau,GNB,Africa,2011,32.66,16.92,60.14
+Guinea-Bissau,GNB,Africa,2012,33.74,17.26,63.53
+Guinea-Bissau,GNB,Africa,2013,29.88,16.16,53.21
+Guinea-Bissau,GNB,Africa,2014,31.52,16.71,57.37
+Guinea-Bissau,GNB,Africa,2015,34.56,17.64,65.64
+Guinea-Bissau,GNB,Africa,2016,32.86,17.16,60.6
+Guinea-Bissau,GNB,Africa,2017,35.14,17.94,66.89
+Guinea-Bissau,GNB,Africa,2018,34.32,17.69,64.5
+Guinea-Bissau,GNB,Africa,2019,32.6,17.28,59.59
+Guinea-Bissau,GNB,Africa,2020,33.97,17.68,63.21
+Guinea-Bissau,GNB,Africa,2021,34.94,18.01,65.8
+Guinea-Bissau,GNB,Africa,2022,33.39,17.55,61.26
+Guinea-Bissau,GNB,Africa,2023,33.83,17.72,62.6
+Guyana,GUY,Americas,2010,13.18,7.69,24.49
+Guyana,GUY,Americas,2011,12.16,7.36,22.85
+Guyana,GUY,Americas,2012,13.01,8.0,24.02
+Guyana,GUY,Americas,2013,12.03,7.23,22.33
+Guyana,GUY,Americas,2014,12.14,6.95,22.63
+Guyana,GUY,Americas,2015,13.67,7.96,25.14
+Guyana,GUY,Americas,2016,11.9,7.02,23.79
+Guyana,GUY,Americas,2017,11.87,7.11,22.73
+Guyana,GUY,Americas,2018,11.05,6.65,21.27
+Guyana,GUY,Americas,2019,11.24,6.77,21.33
+Guyana,GUY,Americas,2020,10.94,6.4,20.64
+Guyana,GUY,Americas,2021,11.42,6.58,21.61
+Guyana,GUY,Americas,2022,9.4,5.63,17.8
+Guyana,GUY,Americas,2023,9.99,6.17,18.34
+Haiti,HTI,Americas,2010,36.54,23.09,60.12
+Haiti,HTI,Americas,2011,33.56,20.55,57.44
+Haiti,HTI,Americas,2012,35.55,21.85,58.94
+Haiti,HTI,Americas,2013,33.5,20.48,55.66
+Haiti,HTI,Americas,2014,33.11,20.74,56.33
+Haiti,HTI,Americas,2015,34.92,21.96,59.88
+Haiti,HTI,Americas,2016,30.3,19.45,51.47
+Haiti,HTI,Americas,2017,30.85,19.65,52.74
+Haiti,HTI,Americas,2018,30.61,19.52,51.01
+Haiti,HTI,Americas,2019,28.63,18.01,46.96
+Haiti,HTI,Americas,2020,29.42,18.15,46.63
+Haiti,HTI,Americas,2021,30.4,19.3,48.1
+Haiti,HTI,Americas,2022,24.97,16.01,41.18
+Haiti,HTI,Americas,2023,25.95,17.02,42.17
+Honduras,HND,Americas,2010,22.94,16.43,29.6
+Honduras,HND,Americas,2011,26.19,18.62,35.48
+Honduras,HND,Americas,2012,23.07,16.07,31.04
+Honduras,HND,Americas,2013,26.09,18.33,34.69
+Honduras,HND,Americas,2014,24.6,17.41,33.59
+Honduras,HND,Americas,2015,24.35,16.93,32.6
+Honduras,HND,Americas,2016,23.82,16.77,31.7
+Honduras,HND,Americas,2017,22.44,15.84,29.82
+Honduras,HND,Americas,2018,22.14,15.27,29.69
+Honduras,HND,Americas,2019,21.85,15.23,29.0
+Honduras,HND,Americas,2020,22.74,15.9,30.56
+Honduras,HND,Americas,2021,18.3,12.5,24.19
+Honduras,HND,Americas,2022,19.06,13.37,25.06
+Honduras,HND,Americas,2023,22.54,15.83,30.59
+Hungary,HUN,Europe,2010,19.06,18.01,20.52
+Hungary,HUN,Europe,2011,20.32,19.26,21.64
+Hungary,HUN,Europe,2012,17.75,16.75,19.02
+Hungary,HUN,Europe,2013,16.91,15.94,18.05
+Hungary,HUN,Europe,2014,17.19,16.25,18.45
+Hungary,HUN,Europe,2015,16.87,15.95,17.96
+Hungary,HUN,Europe,2016,15.76,14.91,16.89
+Hungary,HUN,Europe,2017,16.1,15.2,17.23
+Hungary,HUN,Europe,2018,16.99,16.2,17.99
+Hungary,HUN,Europe,2019,14.07,13.32,15.02
+Hungary,HUN,Europe,2020,12.75,12.11,13.75
+Hungary,HUN,Europe,2021,13.35,12.69,14.22
+Hungary,HUN,Europe,2022,12.57,11.9,13.49
+Hungary,HUN,Europe,2023,11.21,10.65,11.93
+Iceland,ISL,Europe,2010,6.59,5.85,7.77
+Iceland,ISL,Europe,2011,7.4,6.64,8.89
+Iceland,ISL,Europe,2012,6.56,5.86,7.86
+Iceland,ISL,Europe,2013,6.5,5.73,7.77
+Iceland,ISL,Europe,2014,7.1,6.4,8.2
+Iceland,ISL,Europe,2015,6.84,6.08,8.02
+Iceland,ISL,Europe,2016,5.88,5.18,7.06
+Iceland,ISL,Europe,2017,5.64,4.97,6.74
+Iceland,ISL,Europe,2018,5.89,5.09,7.07
+Iceland,ISL,Europe,2019,5.68,4.98,6.82
+Iceland,ISL,Europe,2020,5.45,4.78,6.55
+Iceland,ISL,Europe,2021,7.3,6.47,8.67
+Iceland,ISL,Europe,2022,5.45,4.79,6.38
+Iceland,ISL,Europe,2023,5.64,5.01,6.65
+India,IND,South-East Asia,2010,57.51,54.01,61.78
+India,IND,South-East Asia,2011,54.26,52.47,56.61
+India,IND,South-East Asia,2012,55.61,53.84,57.83
+India,IND,South-East Asia,2013,57.52,55.52,59.56
+India,IND,South-East Asia,2014,56.35,54.54,57.94
+India,IND,South-East Asia,2015,56.5,54.46,58.73
+India,IND,South-East Asia,2016,59.41,57.2,61.7
+India,IND,South-East Asia,2017,54.27,52.0,56.31
+India,IND,South-East Asia,2018,53.31,50.83,55.34
+India,IND,South-East Asia,2019,46.71,44.99,48.51
+India,IND,South-East Asia,2020,42.0,40.7,43.22
+India,IND,South-East Asia,2021,44.77,43.43,46.15
+India,IND,South-East Asia,2022,43.04,41.44,44.59
+India,IND,South-East Asia,2023,42.5,40.9,43.71
+Indonesia,IDN,Western Pacific,2010,20.24,16.31,25.72
+Indonesia,IDN,Western Pacific,2011,19.69,16.33,24.36
+Indonesia,IDN,Western Pacific,2012,20.08,16.56,24.73
+Indonesia,IDN,Western Pacific,2013,18.71,15.32,22.4
+Indonesia,IDN,Western Pacific,2014,18.97,15.9,22.7
+Indonesia,IDN,Western Pacific,2015,20.98,17.52,25.62
+Indonesia,IDN,Western Pacific,2016,17.24,14.18,21.25
+Indonesia,IDN,Western Pacific,2017,17.05,14.32,20.79
+Indonesia,IDN,Western Pacific,2018,16.42,13.67,19.8
+Indonesia,IDN,Western Pacific,2019,17.51,14.53,21.05
+Indonesia,IDN,Western Pacific,2020,12.8,10.76,15.45
+Indonesia,IDN,Western Pacific,2021,13.6,11.34,16.59
+Indonesia,IDN,Western Pacific,2022,13.89,11.47,16.67
+Indonesia,IDN,Western Pacific,2023,17.37,14.54,21.05
+Iran (Islamic Republic of),IRN,Eastern Mediterranean,2010,30.37,27.94,32.5
+Iran (Islamic Republic of),IRN,Eastern Mediterranean,2011,30.21,27.57,32.33
+Iran (Islamic Republic of),IRN,Eastern Mediterranean,2012,30.15,27.39,32.22
+Iran (Islamic Republic of),IRN,Eastern Mediterranean,2013,29.55,26.86,31.66
+Iran (Islamic Republic of),IRN,Eastern Mediterranean,2014,29.81,27.02,32.11
+Iran (Islamic Republic of),IRN,Eastern Mediterranean,2015,30.98,28.08,33.43
+Iran (Islamic Republic of),IRN,Eastern Mediterranean,2016,29.3,26.95,31.77
+Iran (Islamic Republic of),IRN,Eastern Mediterranean,2017,30.42,27.88,32.9
+Iran (Islamic Republic of),IRN,Eastern Mediterranean,2018,32.56,29.32,35.36
+Iran (Islamic Republic of),IRN,Eastern Mediterranean,2019,31.2,28.29,33.84
+Iran (Islamic Republic of),IRN,Eastern Mediterranean,2020,30.94,27.98,33.62
+Iran (Islamic Republic of),IRN,Eastern Mediterranean,2021,32.59,29.42,35.4
+Iran (Islamic Republic of),IRN,Eastern Mediterranean,2022,33.66,30.52,36.85
+Iran (Islamic Republic of),IRN,Eastern Mediterranean,2023,32.33,29.19,34.92
+Iraq,IRQ,Eastern Mediterranean,2010,39.59,31.55,49.99
+Iraq,IRQ,Eastern Mediterranean,2011,38.38,30.46,48.1
+Iraq,IRQ,Eastern Mediterranean,2012,38.16,30.48,47.87
+Iraq,IRQ,Eastern Mediterranean,2013,37.96,29.94,47.56
+Iraq,IRQ,Eastern Mediterranean,2014,36.99,29.42,46.08
+Iraq,IRQ,Eastern Mediterranean,2015,39.57,31.31,50.06
+Iraq,IRQ,Eastern Mediterranean,2016,39.38,31.2,49.31
+Iraq,IRQ,Eastern Mediterranean,2017,39.06,30.95,48.97
+Iraq,IRQ,Eastern Mediterranean,2018,40.4,32.15,51.36
+Iraq,IRQ,Eastern Mediterranean,2019,38.37,30.9,47.88
+Iraq,IRQ,Eastern Mediterranean,2020,38.91,30.83,48.47
+Iraq,IRQ,Eastern Mediterranean,2021,38.87,30.47,48.56
+Iraq,IRQ,Eastern Mediterranean,2022,40.1,31.63,50.9
+Iraq,IRQ,Eastern Mediterranean,2023,39.8,31.83,50.15
+Ireland,IRL,Europe,2010,9.51,9.15,10.05
+Ireland,IRL,Europe,2011,10.61,10.15,11.15
+Ireland,IRL,Europe,2012,9.33,8.96,9.84
+Ireland,IRL,Europe,2013,9.61,9.22,10.06
+Ireland,IRL,Europe,2014,9.16,8.79,9.66
+Ireland,IRL,Europe,2015,9.34,8.95,9.79
+Ireland,IRL,Europe,2016,8.21,7.89,8.59
+Ireland,IRL,Europe,2017,8.03,7.72,8.42
+Ireland,IRL,Europe,2018,8.34,8.01,8.77
+Ireland,IRL,Europe,2019,8.28,7.94,8.63
+Ireland,IRL,Europe,2020,7.84,7.52,8.2
+Ireland,IRL,Europe,2021,7.19,6.9,7.56
+Ireland,IRL,Europe,2022,7.58,7.25,7.95
+Ireland,IRL,Europe,2023,6.62,6.35,6.96
+Isle of Man,IMN,Europe,2010,8.72,6.56,13.76
+Isle of Man,IMN,Europe,2011,9.75,7.33,15.39
+Isle of Man,IMN,Europe,2012,8.58,6.49,13.54
+Isle of Man,IMN,Europe,2013,8.94,6.76,14.2
+Isle of Man,IMN,Europe,2014,8.52,6.48,13.57
+Isle of Man,IMN,Europe,2015,8.64,6.53,13.68
+Isle of Man,IMN,Europe,2016,7.52,5.68,11.97
+Isle of Man,IMN,Europe,2017,7.52,5.69,11.97
+Isle of Man,IMN,Europe,2018,7.75,5.89,12.4
+Isle of Man,IMN,Europe,2019,7.62,5.8,12.23
+Isle of Man,IMN,Europe,2020,7.18,5.45,11.44
+Isle of Man,IMN,Europe,2021,6.59,5.03,10.54
+Isle of Man,IMN,Europe,2022,7.0,5.34,11.18
+Isle of Man,IMN,Europe,2023,6.12,4.7,9.78
+Israel,ISR,Europe,2010,24.04,23.26,24.82
+Israel,ISR,Europe,2011,21.71,21.06,22.42
+Israel,ISR,Europe,2012,21.29,20.6,22.05
+Israel,ISR,Europe,2013,21.51,20.77,22.2
+Israel,ISR,Europe,2014,20.09,19.31,20.81
+Israel,ISR,Europe,2015,21.13,20.4,21.92
+Israel,ISR,Europe,2016,19.35,18.59,20.1
+Israel,ISR,Europe,2017,18.49,17.87,19.27
+Israel,ISR,Europe,2018,20.24,19.51,21.03
+Israel,ISR,Europe,2019,19.62,19.01,20.32
+Israel,ISR,Europe,2020,17.29,16.61,17.91
+Israel,ISR,Europe,2021,17.61,16.98,18.3
+Israel,ISR,Europe,2022,17.82,17.2,18.46
+Israel,ISR,Europe,2023,16.9,16.32,17.54
+Italy,ITA,Europe,2010,19.05,18.67,19.49
+Italy,ITA,Europe,2011,19.9,19.41,20.44
+Italy,ITA,Europe,2012,17.64,17.31,17.99
+Italy,ITA,Europe,2013,16.85,16.52,17.23
+Italy,ITA,Europe,2014,16.34,15.96,16.71
+Italy,ITA,Europe,2015,16.44,16.06,16.82
+Italy,ITA,Europe,2016,15.13,14.79,15.49
+Italy,ITA,Europe,2017,15.3,14.94,15.68
+Italy,ITA,Europe,2018,15.54,15.19,15.94
+Italy,ITA,Europe,2019,14.2,13.89,14.53
+Italy,ITA,Europe,2020,12.96,12.67,13.28
+Italy,ITA,Europe,2021,13.55,13.24,13.9
+Italy,ITA,Europe,2022,13.81,13.51,14.11
+Italy,ITA,Europe,2023,13.3,13.01,13.63
+Jamaica,JAM,Americas,2010,16.08,13.66,18.97
+Jamaica,JAM,Americas,2011,14.36,12.49,16.23
+Jamaica,JAM,Americas,2012,15.74,14.26,17.05
+Jamaica,JAM,Americas,2013,14.78,13.09,16.74
+Jamaica,JAM,Americas,2014,14.92,13.27,16.91
+Jamaica,JAM,Americas,2015,16.05,13.92,18.54
+Jamaica,JAM,Americas,2016,13.69,11.94,16.25
+Jamaica,JAM,Americas,2017,13.93,11.86,16.12
+Jamaica,JAM,Americas,2018,13.67,11.6,15.48
+Jamaica,JAM,Americas,2019,12.66,11.22,14.4
+Jamaica,JAM,Americas,2020,13.0,11.26,14.22
+Jamaica,JAM,Americas,2021,13.42,11.52,15.05
+Jamaica,JAM,Americas,2022,11.23,9.35,12.99
+Jamaica,JAM,Americas,2023,11.11,9.2,12.68
+Japan,JPN,Western Pacific,2010,14.86,14.06,15.71
+Japan,JPN,Western Pacific,2011,14.48,13.71,15.28
+Japan,JPN,Western Pacific,2012,13.08,12.4,13.76
+Japan,JPN,Western Pacific,2013,13.86,13.09,14.73
+Japan,JPN,Western Pacific,2014,13.46,12.71,14.15
+Japan,JPN,Western Pacific,2015,13.18,12.46,14.07
+Japan,JPN,Western Pacific,2016,12.34,11.7,13.03
+Japan,JPN,Western Pacific,2017,12.08,11.49,12.75
+Japan,JPN,Western Pacific,2018,11.45,10.84,12.06
+Japan,JPN,Western Pacific,2019,10.72,10.18,11.31
+Japan,JPN,Western Pacific,2020,9.17,8.69,9.68
+Japan,JPN,Western Pacific,2021,8.73,8.34,9.18
+Japan,JPN,Western Pacific,2022,8.7,8.27,9.22
+Japan,JPN,Western Pacific,2023,8.5,8.05,8.97
+Jordan,JOR,Eastern Mediterranean,2010,21.47,18.67,24.02
+Jordan,JOR,Eastern Mediterranean,2011,20.43,17.77,23.05
+Jordan,JOR,Eastern Mediterranean,2012,21.05,18.23,23.72
+Jordan,JOR,Eastern Mediterranean,2013,21.2,18.29,23.95
+Jordan,JOR,Eastern Mediterranean,2014,20.58,17.85,23.24
+Jordan,JOR,Eastern Mediterranean,2015,22.0,19.14,24.76
+Jordan,JOR,Eastern Mediterranean,2016,21.07,18.39,23.78
+Jordan,JOR,Eastern Mediterranean,2017,21.09,18.42,23.69
+Jordan,JOR,Eastern Mediterranean,2018,22.94,19.89,25.64
+Jordan,JOR,Eastern Mediterranean,2019,23.46,20.38,26.13
+Jordan,JOR,Eastern Mediterranean,2020,22.62,19.59,25.36
+Jordan,JOR,Eastern Mediterranean,2021,23.29,20.12,26.1
+Jordan,JOR,Eastern Mediterranean,2022,23.02,19.92,25.73
+Jordan,JOR,Eastern Mediterranean,2023,23.53,20.33,26.39
+Kazakhstan,KAZ,Europe,2010,27.91,22.83,34.13
+Kazakhstan,KAZ,Europe,2011,29.76,24.02,37.5
+Kazakhstan,KAZ,Europe,2012,27.7,22.53,34.43
+Kazakhstan,KAZ,Europe,2013,24.94,20.74,29.62
+Kazakhstan,KAZ,Europe,2014,22.95,19.23,27.05
+Kazakhstan,KAZ,Europe,2015,25.39,22.02,29.55
+Kazakhstan,KAZ,Europe,2016,22.43,19.24,25.27
+Kazakhstan,KAZ,Europe,2017,21.04,18.04,23.82
+Kazakhstan,KAZ,Europe,2018,20.83,17.52,23.58
+Kazakhstan,KAZ,Europe,2019,22.02,18.97,25.2
+Kazakhstan,KAZ,Europe,2020,19.16,16.41,21.94
+Kazakhstan,KAZ,Europe,2021,20.5,17.67,23.81
+Kazakhstan,KAZ,Europe,2022,18.82,16.41,22.02
+Kazakhstan,KAZ,Europe,2023,16.48,13.87,19.14
+Kenya,KEN,Africa,2010,17.52,12.03,26.22
+Kenya,KEN,Africa,2011,17.84,12.19,26.74
+Kenya,KEN,Africa,2012,18.21,12.48,27.69
+Kenya,KEN,Africa,2013,17.68,12.17,26.47
+Kenya,KEN,Africa,2014,17.49,12.07,26.19
+Kenya,KEN,Africa,2015,17.61,12.15,26.3
+Kenya,KEN,Africa,2016,17.75,12.32,26.69
+Kenya,KEN,Africa,2017,17.34,11.86,25.57
+Kenya,KEN,Africa,2018,17.86,12.29,26.83
+Kenya,KEN,Africa,2019,17.37,11.96,25.52
+Kenya,KEN,Africa,2020,18.25,12.56,27.2
+Kenya,KEN,Africa,2021,18.32,12.57,27.26
+Kenya,KEN,Africa,2022,18.01,12.42,26.43
+Kenya,KEN,Africa,2023,17.35,12.08,25.33
+Kiribati,KIR,Western Pacific,2010,7.67,2.85,19.56
+Kiribati,KIR,Western Pacific,2011,7.69,3.05,18.07
+Kiribati,KIR,Western Pacific,2012,7.09,3.16,16.42
+Kiribati,KIR,Western Pacific,2013,7.2,3.07,15.96
+Kiribati,KIR,Western Pacific,2014,6.45,2.8,14.61
+Kiribati,KIR,Western Pacific,2015,6.08,2.75,14.34
+Kiribati,KIR,Western Pacific,2016,6.66,3.12,16.4
+Kiribati,KIR,Western Pacific,2017,6.46,3.08,16.39
+Kiribati,KIR,Western Pacific,2018,6.42,2.99,16.3
+Kiribati,KIR,Western Pacific,2019,6.35,2.99,16.15
+Kiribati,KIR,Western Pacific,2020,6.75,3.15,18.49
+Kiribati,KIR,Western Pacific,2021,7.02,3.29,18.29
+Kiribati,KIR,Western Pacific,2022,7.24,3.43,20.04
+Kiribati,KIR,Western Pacific,2023,5.75,2.71,16.9
+Kuwait,KWT,Eastern Mediterranean,2010,50.44,46.98,55.55
+Kuwait,KWT,Eastern Mediterranean,2011,52.69,49.03,58.06
+Kuwait,KWT,Eastern Mediterranean,2012,52.46,48.21,57.68
+Kuwait,KWT,Eastern Mediterranean,2013,52.3,48.1,57.53
+Kuwait,KWT,Eastern Mediterranean,2014,47.55,43.73,52.49
+Kuwait,KWT,Eastern Mediterranean,2015,53.41,49.18,58.83
+Kuwait,KWT,Eastern Mediterranean,2016,50.08,46.24,55.31
+Kuwait,KWT,Eastern Mediterranean,2017,51.61,47.52,56.96
+Kuwait,KWT,Eastern Mediterranean,2018,53.46,49.13,59.07
+Kuwait,KWT,Eastern Mediterranean,2019,49.02,45.16,54.31
+Kuwait,KWT,Eastern Mediterranean,2020,47.84,43.96,53.0
+Kuwait,KWT,Eastern Mediterranean,2021,52.78,48.62,58.42
+Kuwait,KWT,Eastern Mediterranean,2022,51.38,47.56,56.91
+Kuwait,KWT,Eastern Mediterranean,2023,48.82,44.84,54.19
+Kyrgyzstan,KGZ,Europe,2010,36.1,24.29,49.48
+Kyrgyzstan,KGZ,Europe,2011,37.99,27.29,52.6
+Kyrgyzstan,KGZ,Europe,2012,35.72,24.89,51.39
+Kyrgyzstan,KGZ,Europe,2013,31.75,24.01,41.96
+Kyrgyzstan,KGZ,Europe,2014,29.26,21.62,38.59
+Kyrgyzstan,KGZ,Europe,2015,32.27,23.51,43.54
+Kyrgyzstan,KGZ,Europe,2016,28.55,20.74,38.44
+Kyrgyzstan,KGZ,Europe,2017,26.54,19.99,35.62
+Kyrgyzstan,KGZ,Europe,2018,26.08,19.54,35.29
+Kyrgyzstan,KGZ,Europe,2019,27.66,20.45,37.31
+Kyrgyzstan,KGZ,Europe,2020,23.94,18.11,32.04
+Kyrgyzstan,KGZ,Europe,2021,25.49,19.04,34.18
+Kyrgyzstan,KGZ,Europe,2022,23.38,17.47,31.4
+Kyrgyzstan,KGZ,Europe,2023,20.56,14.98,27.92
+Lao People's Democratic Republic,LAO,Western Pacific,2010,32.21,25.75,43.26
+Lao People's Democratic Republic,LAO,Western Pacific,2011,23.81,19.51,32.28
+Lao People's Democratic Republic,LAO,Western Pacific,2012,26.46,21.44,35.7
+Lao People's Democratic Republic,LAO,Western Pacific,2013,26.59,21.66,36.5
+Lao People's Democratic Republic,LAO,Western Pacific,2014,23.75,19.58,31.52
+Lao People's Democratic Republic,LAO,Western Pacific,2015,24.57,20.07,32.81
+Lao People's Democratic Republic,LAO,Western Pacific,2016,26.15,20.96,34.06
+Lao People's Democratic Republic,LAO,Western Pacific,2017,21.78,18.12,29.13
+Lao People's Democratic Republic,LAO,Western Pacific,2018,20.94,16.89,27.52
+Lao People's Democratic Republic,LAO,Western Pacific,2019,24.4,20.02,31.63
+Lao People's Democratic Republic,LAO,Western Pacific,2020,19.51,15.71,25.75
+Lao People's Democratic Republic,LAO,Western Pacific,2021,19.38,16.08,25.03
+Lao People's Democratic Republic,LAO,Western Pacific,2022,16.62,13.46,22.55
+Lao People's Democratic Republic,LAO,Western Pacific,2023,26.09,20.51,35.11
+Latvia,LVA,Europe,2010,15.89,13.4,18.8
+Latvia,LVA,Europe,2011,14.08,11.8,16.94
+Latvia,LVA,Europe,2012,13.9,11.82,16.68
+Latvia,LVA,Europe,2013,15.07,12.86,17.9
+Latvia,LVA,Europe,2014,14.97,12.42,17.59
+Latvia,LVA,Europe,2015,12.78,10.74,15.18
+Latvia,LVA,Europe,2016,11.54,9.69,13.61
+Latvia,LVA,Europe,2017,10.78,9.16,13.07
+Latvia,LVA,Europe,2018,12.58,10.88,14.98
+Latvia,LVA,Europe,2019,11.82,9.95,13.89
+Latvia,LVA,Europe,2020,10.95,9.44,13.14
+Latvia,LVA,Europe,2021,11.02,9.56,13.07
+Latvia,LVA,Europe,2022,9.77,8.42,11.82
+Latvia,LVA,Europe,2023,9.64,8.36,11.33
+Lebanon,LBN,Eastern Mediterranean,2010,27.01,20.6,33.97
+Lebanon,LBN,Eastern Mediterranean,2011,25.04,19.21,31.42
+Lebanon,LBN,Eastern Mediterranean,2012,25.62,19.64,32.41
+Lebanon,LBN,Eastern Mediterranean,2013,25.59,19.59,32.43
+Lebanon,LBN,Eastern Mediterranean,2014,25.47,19.55,32.35
+Lebanon,LBN,Eastern Mediterranean,2015,26.42,20.23,33.66
+Lebanon,LBN,Eastern Mediterranean,2016,25.05,19.14,31.75
+Lebanon,LBN,Eastern Mediterranean,2017,25.08,19.19,31.72
+Lebanon,LBN,Eastern Mediterranean,2018,26.5,20.3,33.64
+Lebanon,LBN,Eastern Mediterranean,2019,26.66,20.41,33.84
+Lebanon,LBN,Eastern Mediterranean,2020,25.59,19.64,32.39
+Lebanon,LBN,Eastern Mediterranean,2021,25.81,19.78,32.68
+Lebanon,LBN,Eastern Mediterranean,2022,25.59,19.65,32.35
+Lebanon,LBN,Eastern Mediterranean,2023,26.48,20.33,33.55
+Lesotho,LSO,Africa,2010,16.95,11.14,30.9
+Lesotho,LSO,Africa,2011,16.58,10.94,30.06
+Lesotho,LSO,Africa,2012,16.37,10.67,29.61
+Lesotho,LSO,Africa,2013,16.2,10.57,29.38
+Lesotho,LSO,Africa,2014,16.26,10.6,29.59
+Lesotho,LSO,Africa,2015,16.4,10.72,29.66
+Lesotho,LSO,Africa,2016,16.1,10.51,29.01
+Lesotho,LSO,Africa,2017,16.33,10.71,29.5
+Lesotho,LSO,Africa,2018,16.29,10.66,29.54
+Lesotho,LSO,Africa,2019,16.04,10.44,29.02
+Lesotho,LSO,Africa,2020,16.57,10.9,30.12
+Lesotho,LSO,Africa,2021,16.9,11.14,30.75
+Lesotho,LSO,Africa,2022,17.36,11.5,31.68
+Lesotho,LSO,Africa,2023,17.46,11.51,32.33
+Liberia,LBR,Africa,2010,24.23,13.73,42.22
+Liberia,LBR,Africa,2011,26.61,15.03,47.39
+Liberia,LBR,Africa,2012,27.98,15.65,50.62
+Liberia,LBR,Africa,2013,25.3,14.53,44.54
+Liberia,LBR,Africa,2014,26.19,14.95,46.73
+Liberia,LBR,Africa,2015,31.68,17.35,58.98
+Liberia,LBR,Africa,2016,28.84,16.22,52.3
+Liberia,LBR,Africa,2017,28.1,15.83,51.24
+Liberia,LBR,Africa,2018,27.82,15.88,49.71
+Liberia,LBR,Africa,2019,27.9,15.71,50.6
+Liberia,LBR,Africa,2020,28.77,16.07,51.91
+Liberia,LBR,Africa,2021,26.77,15.42,47.29
+Liberia,LBR,Africa,2022,28.24,16.09,50.24
+Liberia,LBR,Africa,2023,29.54,16.55,54.03
+Libya,LBY,Eastern Mediterranean,2010,26.91,14.87,44.82
+Libya,LBY,Eastern Mediterranean,2011,23.48,13.06,39.29
+Libya,LBY,Eastern Mediterranean,2012,22.95,12.81,37.85
+Libya,LBY,Eastern Mediterranean,2013,25.82,14.46,43.46
+Libya,LBY,Eastern Mediterranean,2014,25.23,14.13,43.21
+Libya,LBY,Eastern Mediterranean,2015,24.37,13.67,40.66
+Libya,LBY,Eastern Mediterranean,2016,25.43,14.22,42.9
+Libya,LBY,Eastern Mediterranean,2017,22.89,12.88,38.45
+Libya,LBY,Eastern Mediterranean,2018,26.1,14.53,43.48
+Libya,LBY,Eastern Mediterranean,2019,24.93,13.93,41.68
+Libya,LBY,Eastern Mediterranean,2020,22.44,12.52,37.27
+Libya,LBY,Eastern Mediterranean,2021,24.8,13.69,41.35
+Libya,LBY,Eastern Mediterranean,2022,24.02,13.33,40.28
+Libya,LBY,Eastern Mediterranean,2023,24.12,13.39,39.28
+Liechtenstein,LIE,Europe,2010,10.8,9.09,12.76
+Liechtenstein,LIE,Europe,2011,11.05,9.39,13.16
+Liechtenstein,LIE,Europe,2012,9.96,8.46,11.83
+Liechtenstein,LIE,Europe,2013,9.65,8.2,11.47
+Liechtenstein,LIE,Europe,2014,9.1,7.68,10.76
+Liechtenstein,LIE,Europe,2015,9.15,7.7,10.85
+Liechtenstein,LIE,Europe,2016,8.37,7.1,9.89
+Liechtenstein,LIE,Europe,2017,8.37,7.05,9.85
+Liechtenstein,LIE,Europe,2018,8.65,7.36,10.27
+Liechtenstein,LIE,Europe,2019,7.78,6.58,9.21
+Liechtenstein,LIE,Europe,2020,7.2,6.11,8.51
+Liechtenstein,LIE,Europe,2021,7.68,6.5,9.08
+Liechtenstein,LIE,Europe,2022,7.85,6.68,9.31
+Liechtenstein,LIE,Europe,2023,6.97,5.91,8.26
+Lithuania,LTU,Europe,2010,13.28,12.33,14.25
+Lithuania,LTU,Europe,2011,11.91,10.98,12.75
+Lithuania,LTU,Europe,2012,11.74,10.91,12.56
+Lithuania,LTU,Europe,2013,12.63,11.62,13.57
+Lithuania,LTU,Europe,2014,12.44,11.4,13.48
+Lithuania,LTU,Europe,2015,10.87,10.12,11.92
+Lithuania,LTU,Europe,2016,9.59,8.75,10.34
+Lithuania,LTU,Europe,2017,9.18,8.5,9.86
+Lithuania,LTU,Europe,2018,10.72,9.98,11.53
+Lithuania,LTU,Europe,2019,9.99,9.04,10.71
+Lithuania,LTU,Europe,2020,9.27,8.51,9.99
+Lithuania,LTU,Europe,2021,9.45,8.77,10.35
+Lithuania,LTU,Europe,2022,8.42,7.89,9.22
+Lithuania,LTU,Europe,2023,8.17,7.62,8.83
+Luxembourg,LUX,Europe,2010,11.42,10.84,12.33
+Luxembourg,LUX,Europe,2011,11.52,10.82,12.48
+Luxembourg,LUX,Europe,2012,10.28,9.64,11.11
+Luxembourg,LUX,Europe,2013,10.16,9.55,10.96
+Luxembourg,LUX,Europe,2014,9.46,8.9,10.11
+Luxembourg,LUX,Europe,2015,9.37,8.77,10.03
+Luxembourg,LUX,Europe,2016,8.8,8.22,9.39
+Luxembourg,LUX,Europe,2017,8.83,8.29,9.49
+Luxembourg,LUX,Europe,2018,8.93,8.38,9.55
+Luxembourg,LUX,Europe,2019,8.03,7.51,8.58
+Luxembourg,LUX,Europe,2020,7.31,6.82,7.82
+Luxembourg,LUX,Europe,2021,7.68,7.14,8.23
+Luxembourg,LUX,Europe,2022,7.9,7.39,8.4
+Luxembourg,LUX,Europe,2023,6.97,6.53,7.45
+Madagascar,MDG,Africa,2010,10.8,8.5,14.36
+Madagascar,MDG,Africa,2011,10.84,8.54,14.51
+Madagascar,MDG,Africa,2012,10.56,8.3,13.83
+Madagascar,MDG,Africa,2013,10.8,8.51,14.35
+Madagascar,MDG,Africa,2014,10.61,8.32,14.02
+Madagascar,MDG,Africa,2015,10.77,8.47,14.22
+Madagascar,MDG,Africa,2016,10.86,8.56,14.42
+Madagascar,MDG,Africa,2017,10.55,8.23,13.84
+Madagascar,MDG,Africa,2018,10.64,8.33,13.98
+Madagascar,MDG,Africa,2019,10.67,8.34,14.05
+Madagascar,MDG,Africa,2020,10.49,8.17,13.77
+Madagascar,MDG,Africa,2021,10.64,8.29,13.95
+Madagascar,MDG,Africa,2022,10.88,8.49,14.33
+Madagascar,MDG,Africa,2023,10.59,8.29,13.75
+Malawi,MWI,Africa,2010,14.05,7.88,24.19
+Malawi,MWI,Africa,2011,14.18,7.93,24.58
+Malawi,MWI,Africa,2012,14.42,8.01,25.02
+Malawi,MWI,Africa,2013,13.96,7.86,24.02
+Malawi,MWI,Africa,2014,14.02,7.89,24.23
+Malawi,MWI,Africa,2015,14.26,7.98,24.67
+Malawi,MWI,Africa,2016,14.04,7.9,24.06
+Malawi,MWI,Africa,2017,13.96,7.9,23.94
+Malawi,MWI,Africa,2018,13.85,7.85,23.94
+Malawi,MWI,Africa,2019,14.09,7.97,24.31
+Malawi,MWI,Africa,2020,14.1,7.96,24.34
+Malawi,MWI,Africa,2021,14.33,8.08,24.92
+Malawi,MWI,Africa,2022,14.63,8.21,25.6
+Malawi,MWI,Africa,2023,14.58,8.15,25.67
+Malaysia,MYS,Western Pacific,2010,22.21,18.33,26.74
+Malaysia,MYS,Western Pacific,2011,22.02,19.64,25.62
+Malaysia,MYS,Western Pacific,2012,22.45,20.32,24.96
+Malaysia,MYS,Western Pacific,2013,22.49,20.09,24.72
+Malaysia,MYS,Western Pacific,2014,21.78,20.22,24.1
+Malaysia,MYS,Western Pacific,2015,24.5,22.65,27.2
+Malaysia,MYS,Western Pacific,2016,19.57,17.86,21.52
+Malaysia,MYS,Western Pacific,2017,19.12,17.29,21.21
+Malaysia,MYS,Western Pacific,2018,18.61,17.03,20.4
+Malaysia,MYS,Western Pacific,2019,20.99,19.68,22.74
+Malaysia,MYS,Western Pacific,2020,14.26,13.17,15.82
+Malaysia,MYS,Western Pacific,2021,15.09,13.95,16.46
+Malaysia,MYS,Western Pacific,2022,15.16,13.7,16.53
+Malaysia,MYS,Western Pacific,2023,17.59,16.11,19.62
+Maldives,MDV,South-East Asia,2010,12.07,8.43,16.08
+Maldives,MDV,South-East Asia,2011,11.34,8.36,14.33
+Maldives,MDV,South-East Asia,2012,12.11,8.7,15.58
+Maldives,MDV,South-East Asia,2013,11.35,8.1,14.19
+Maldives,MDV,South-East Asia,2014,10.15,7.29,12.88
+Maldives,MDV,South-East Asia,2015,10.21,7.2,13.03
+Maldives,MDV,South-East Asia,2016,10.91,7.68,13.67
+Maldives,MDV,South-East Asia,2017,11.84,8.51,15.27
+Maldives,MDV,South-East Asia,2018,10.83,7.7,14.06
+Maldives,MDV,South-East Asia,2019,10.21,7.11,13.26
+Maldives,MDV,South-East Asia,2020,8.46,6.1,10.94
+Maldives,MDV,South-East Asia,2021,9.04,6.27,11.57
+Maldives,MDV,South-East Asia,2022,9.4,6.65,12.0
+Maldives,MDV,South-East Asia,2023,10.08,7.06,12.82
+Mali,MLI,Africa,2010,32.44,18.55,63.58
+Mali,MLI,Africa,2011,32.67,18.65,64.18
+Mali,MLI,Africa,2012,34.05,19.32,68.5
+Mali,MLI,Africa,2013,29.38,17.23,53.8
+Mali,MLI,Africa,2014,31.18,17.95,58.94
+Mali,MLI,Africa,2015,35.39,19.91,71.63
+Mali,MLI,Africa,2016,34.27,19.38,68.03
+Mali,MLI,Africa,2017,34.53,19.52,69.06
+Mali,MLI,Africa,2018,33.2,18.89,64.79
+Mali,MLI,Africa,2019,31.59,18.24,59.87
+Mali,MLI,Africa,2020,33.43,19.0,64.66
+Mali,MLI,Africa,2021,33.53,19.02,65.04
+Mali,MLI,Africa,2022,34.88,19.67,69.19
+Mali,MLI,Africa,2023,33.12,18.95,64.19
+Malta,MLT,Europe,2010,16.82,15.42,19.38
+Malta,MLT,Europe,2011,14.7,13.5,16.86
+Malta,MLT,Europe,2012,13.08,12.02,14.91
+Malta,MLT,Europe,2013,13.08,12.02,14.92
+Malta,MLT,Europe,2014,13.3,12.14,15.28
+Malta,MLT,Europe,2015,12.69,11.68,14.52
+Malta,MLT,Europe,2016,13.32,12.11,15.29
+Malta,MLT,Europe,2017,11.53,10.59,13.18
+Malta,MLT,Europe,2018,13.22,12.16,15.28
+Malta,MLT,Europe,2019,12.42,11.32,14.28
+Malta,MLT,Europe,2020,10.2,9.38,11.72
+Malta,MLT,Europe,2021,11.68,10.65,13.44
+Malta,MLT,Europe,2022,11.23,10.29,12.86
+Malta,MLT,Europe,2023,11.19,10.26,12.9
+Marshall Islands,MHL,Western Pacific,2010,7.82,3.41,21.18
+Marshall Islands,MHL,Western Pacific,2011,7.34,3.42,18.54
+Marshall Islands,MHL,Western Pacific,2012,7.44,3.53,17.63
+Marshall Islands,MHL,Western Pacific,2013,7.58,3.53,18.51
+Marshall Islands,MHL,Western Pacific,2014,6.94,3.3,16.5
+Marshall Islands,MHL,Western Pacific,2015,7.09,3.47,16.27
+Marshall Islands,MHL,Western Pacific,2016,7.14,3.39,17.67
+Marshall Islands,MHL,Western Pacific,2017,6.86,3.29,17.05
+Marshall Islands,MHL,Western Pacific,2018,6.39,3.14,15.9
+Marshall Islands,MHL,Western Pacific,2019,6.68,3.35,18.28
+Marshall Islands,MHL,Western Pacific,2020,6.9,3.23,19.96
+Marshall Islands,MHL,Western Pacific,2021,6.91,2.99,19.0
+Marshall Islands,MHL,Western Pacific,2022,6.94,3.07,20.94
+Marshall Islands,MHL,Western Pacific,2023,6.37,2.88,20.33
+Martinique,MTQ,Americas,2010,12.38,10.86,13.66
+Martinique,MTQ,Americas,2011,11.76,10.28,12.79
+Martinique,MTQ,Americas,2012,11.95,10.55,13.34
+Martinique,MTQ,Americas,2013,11.38,9.93,12.6
+Martinique,MTQ,Americas,2014,11.08,9.72,12.16
+Martinique,MTQ,Americas,2015,12.71,11.19,13.96
+Martinique,MTQ,Americas,2016,10.76,9.6,11.76
+Martinique,MTQ,Americas,2017,11.12,9.8,12.25
+Martinique,MTQ,Americas,2018,10.43,9.31,11.45
+Martinique,MTQ,Americas,2019,9.76,8.49,10.65
+Martinique,MTQ,Americas,2020,10.45,9.17,11.41
+Martinique,MTQ,Americas,2021,11.04,9.33,12.02
+Martinique,MTQ,Americas,2022,8.72,7.55,9.64
+Martinique,MTQ,Americas,2023,8.81,7.52,9.72
+Mauritania,MRT,Africa,2010,37.85,21.57,74.35
+Mauritania,MRT,Africa,2011,40.58,22.68,81.89
+Mauritania,MRT,Africa,2012,41.84,23.09,85.8
+Mauritania,MRT,Africa,2013,38.68,21.81,75.44
+Mauritania,MRT,Africa,2014,39.4,22.31,77.82
+Mauritania,MRT,Africa,2015,44.07,24.3,91.52
+Mauritania,MRT,Africa,2016,41.97,23.6,85.6
+Mauritania,MRT,Africa,2017,43.35,24.2,88.78
+Mauritania,MRT,Africa,2018,41.33,23.58,83.1
+Mauritania,MRT,Africa,2019,40.52,23.27,79.93
+Mauritania,MRT,Africa,2020,41.7,23.73,83.02
+Mauritania,MRT,Africa,2021,43.06,24.42,87.2
+Mauritania,MRT,Africa,2022,41.42,23.74,82.09
+Mauritania,MRT,Africa,2023,40.57,23.65,80.61
+Mauritius,MUS,Africa,2010,8.46,7.43,9.41
+Mauritius,MUS,Africa,2011,8.34,7.36,9.33
+Mauritius,MUS,Africa,2012,8.54,7.49,9.5
+Mauritius,MUS,Africa,2013,8.51,7.47,9.47
+Mauritius,MUS,Africa,2014,8.49,7.45,9.44
+Mauritius,MUS,Africa,2015,8.61,7.53,9.59
+Mauritius,MUS,Africa,2016,8.52,7.47,9.48
+Mauritius,MUS,Africa,2017,8.28,7.28,9.29
+Mauritius,MUS,Africa,2018,8.41,7.41,9.39
+Mauritius,MUS,Africa,2019,8.41,7.41,9.38
+Mauritius,MUS,Africa,2020,8.44,7.42,9.4
+Mauritius,MUS,Africa,2021,8.34,7.35,9.33
+Mauritius,MUS,Africa,2022,8.58,7.51,9.54
+Mauritius,MUS,Africa,2023,8.06,7.03,9.11
+Mayotte,MYT,Africa,2010,11.62,7.5,15.01
+Mayotte,MYT,Africa,2011,11.85,7.62,15.31
+Mayotte,MYT,Africa,2012,12.11,7.75,15.62
+Mayotte,MYT,Africa,2013,11.95,7.69,15.42
+Mayotte,MYT,Africa,2014,12.1,7.77,15.59
+Mayotte,MYT,Africa,2015,12.72,8.07,16.36
+Mayotte,MYT,Africa,2016,12.0,7.74,15.43
+Mayotte,MYT,Africa,2017,12.21,7.85,15.69
+Mayotte,MYT,Africa,2018,12.68,8.06,16.24
+Mayotte,MYT,Africa,2019,12.29,7.89,15.75
+Mayotte,MYT,Africa,2020,12.2,7.86,15.62
+Mayotte,MYT,Africa,2021,12.21,7.88,15.63
+Mayotte,MYT,Africa,2022,12.73,8.1,16.21
+Mayotte,MYT,Africa,2023,11.89,7.68,15.05
+Mexico,MEX,Americas,2010,19.15,17.53,20.8
+Mexico,MEX,Americas,2011,21.21,19.88,22.75
+Mexico,MEX,Americas,2012,20.06,18.63,21.3
+Mexico,MEX,Americas,2013,20.46,19.15,21.97
+Mexico,MEX,Americas,2014,18.88,17.67,20.45
+Mexico,MEX,Americas,2015,19.19,17.89,20.52
+Mexico,MEX,Americas,2016,18.97,17.87,20.32
+Mexico,MEX,Americas,2017,19.0,17.86,20.17
+Mexico,MEX,Americas,2018,17.02,15.89,18.23
+Mexico,MEX,Americas,2019,16.93,15.79,18.38
+Mexico,MEX,Americas,2020,15.32,14.38,16.4
+Mexico,MEX,Americas,2021,15.21,14.28,16.47
+Mexico,MEX,Americas,2022,16.02,14.98,17.22
+Mexico,MEX,Americas,2023,16.13,14.79,17.65
+Micronesia (Federated States of),FSM,Western Pacific,2010,6.9,3.04,15.93
+Micronesia (Federated States of),FSM,Western Pacific,2011,6.27,2.74,13.69
+Micronesia (Federated States of),FSM,Western Pacific,2012,6.57,2.85,13.67
+Micronesia (Federated States of),FSM,Western Pacific,2013,7.05,3.03,14.08
+Micronesia (Federated States of),FSM,Western Pacific,2014,6.38,2.9,12.77
+Micronesia (Federated States of),FSM,Western Pacific,2015,7.0,3.32,14.16
+Micronesia (Federated States of),FSM,Western Pacific,2016,6.61,3.31,14.64
+Micronesia (Federated States of),FSM,Western Pacific,2017,6.5,3.13,13.7
+Micronesia (Federated States of),FSM,Western Pacific,2018,6.28,3.07,12.99
+Micronesia (Federated States of),FSM,Western Pacific,2019,6.59,3.02,13.37
+Micronesia (Federated States of),FSM,Western Pacific,2020,6.59,2.97,14.73
+Micronesia (Federated States of),FSM,Western Pacific,2021,6.53,2.76,14.63
+Micronesia (Federated States of),FSM,Western Pacific,2022,6.76,2.87,15.88
+Micronesia (Federated States of),FSM,Western Pacific,2023,5.92,2.71,15.13
+Monaco,MCO,Europe,2010,12.68,11.51,14.31
+Monaco,MCO,Europe,2011,13.5,12.16,15.15
+Monaco,MCO,Europe,2012,12.12,10.99,13.7
+Monaco,MCO,Europe,2013,11.58,10.51,13.12
+Monaco,MCO,Europe,2014,10.87,9.89,12.25
+Monaco,MCO,Europe,2015,11.37,10.24,12.74
+Monaco,MCO,Europe,2016,10.45,9.44,11.8
+Monaco,MCO,Europe,2017,10.46,9.44,11.73
+Monaco,MCO,Europe,2018,10.72,9.69,12.08
+Monaco,MCO,Europe,2019,9.87,8.95,11.14
+Monaco,MCO,Europe,2020,9.03,8.22,10.18
+Monaco,MCO,Europe,2021,9.46,8.58,10.66
+Monaco,MCO,Europe,2022,9.8,8.88,11.06
+Monaco,MCO,Europe,2023,8.72,7.93,9.82
+Mongolia,MNG,Western Pacific,2010,46.4,34.64,65.51
+Mongolia,MNG,Western Pacific,2011,49.95,37.88,69.19
+Mongolia,MNG,Western Pacific,2012,47.18,35.04,65.94
+Mongolia,MNG,Western Pacific,2013,43.7,32.61,61.01
+Mongolia,MNG,Western Pacific,2014,40.63,30.77,56.25
+Mongolia,MNG,Western Pacific,2015,45.15,35.1,63.35
+Mongolia,MNG,Western Pacific,2016,40.77,31.43,56.98
+Mongolia,MNG,Western Pacific,2017,38.41,29.67,52.83
+Mongolia,MNG,Western Pacific,2018,39.78,29.82,54.68
+Mongolia,MNG,Western Pacific,2019,42.39,32.58,57.69
+Mongolia,MNG,Western Pacific,2020,37.36,28.56,52.07
+Mongolia,MNG,Western Pacific,2021,40.02,30.39,54.87
+Mongolia,MNG,Western Pacific,2022,37.48,27.44,52.66
+Mongolia,MNG,Western Pacific,2023,33.11,24.0,46.12
+Montenegro,MNE,Europe,2010,23.08,20.88,25.22
+Montenegro,MNE,Europe,2011,26.26,23.91,28.83
+Montenegro,MNE,Europe,2012,27.5,24.83,30.64
+Montenegro,MNE,Europe,2013,20.97,19.2,23.09
+Montenegro,MNE,Europe,2014,20.41,18.48,22.49
+Montenegro,MNE,Europe,2015,20.64,19.0,22.72
+Montenegro,MNE,Europe,2016,19.68,18.01,21.79
+Montenegro,MNE,Europe,2017,22.63,20.86,25.17
+Montenegro,MNE,Europe,2018,21.33,19.58,23.65
+Montenegro,MNE,Europe,2019,18.46,17.09,20.66
+Montenegro,MNE,Europe,2020,16.94,15.6,18.79
+Montenegro,MNE,Europe,2021,18.77,17.23,21.01
+Montenegro,MNE,Europe,2022,17.21,16.07,19.29
+Montenegro,MNE,Europe,2023,14.46,13.49,16.21
+Montserrat,MSR,Americas,2010,10.59,8.23,14.5
+Montserrat,MSR,Americas,2011,9.7,7.49,13.37
+Montserrat,MSR,Americas,2012,9.85,7.44,13.42
+Montserrat,MSR,Americas,2013,9.33,7.31,13.0
+Montserrat,MSR,Americas,2014,8.95,7.02,12.03
+Montserrat,MSR,Americas,2015,10.06,7.87,13.85
+Montserrat,MSR,Americas,2016,8.77,6.97,12.05
+Montserrat,MSR,Americas,2017,8.96,7.1,12.4
+Montserrat,MSR,Americas,2018,8.5,6.73,11.68
+Montserrat,MSR,Americas,2019,8.04,6.48,11.03
+Montserrat,MSR,Americas,2020,8.53,6.71,11.76
+Montserrat,MSR,Americas,2021,8.91,6.94,11.85
+Montserrat,MSR,Americas,2022,7.16,5.76,9.76
+Montserrat,MSR,Americas,2023,7.23,5.77,9.72
+Morocco,MAR,Eastern Mediterranean,2010,13.67,11.83,15.69
+Morocco,MAR,Eastern Mediterranean,2011,13.68,11.85,15.78
+Morocco,MAR,Eastern Mediterranean,2012,13.46,11.68,15.48
+Morocco,MAR,Eastern Mediterranean,2013,12.76,11.23,14.61
+Morocco,MAR,Eastern Mediterranean,2014,13.3,11.61,15.3
+Morocco,MAR,Eastern Mediterranean,2015,13.69,11.88,15.69
+Morocco,MAR,Eastern Mediterranean,2016,13.67,11.91,15.7
+Morocco,MAR,Eastern Mediterranean,2017,14.49,12.4,16.77
+Morocco,MAR,Eastern Mediterranean,2018,13.41,11.67,15.38
+Morocco,MAR,Eastern Mediterranean,2019,13.28,11.65,15.22
+Morocco,MAR,Eastern Mediterranean,2020,13.98,11.99,16.06
+Morocco,MAR,Eastern Mediterranean,2021,14.51,12.41,16.81
+Morocco,MAR,Eastern Mediterranean,2022,15.46,13.21,17.89
+Morocco,MAR,Eastern Mediterranean,2023,14.22,12.29,16.37
+Mozambique,MOZ,Africa,2010,11.54,7.4,17.02
+Mozambique,MOZ,Africa,2011,11.36,7.3,16.87
+Mozambique,MOZ,Africa,2012,11.54,7.36,17.13
+Mozambique,MOZ,Africa,2013,11.6,7.43,17.19
+Mozambique,MOZ,Africa,2014,11.58,7.45,17.2
+Mozambique,MOZ,Africa,2015,11.72,7.43,17.44
+Mozambique,MOZ,Africa,2016,11.54,7.41,17.21
+Mozambique,MOZ,Africa,2017,11.45,7.38,16.97
+Mozambique,MOZ,Africa,2018,11.66,7.45,17.34
+Mozambique,MOZ,Africa,2019,11.62,7.43,17.24
+Mozambique,MOZ,Africa,2020,11.38,7.38,16.69
+Mozambique,MOZ,Africa,2021,11.66,7.45,17.38
+Mozambique,MOZ,Africa,2022,11.89,7.62,17.74
+Mozambique,MOZ,Africa,2023,11.91,7.57,17.71
+Myanmar,MMR,South-East Asia,2010,34.54,27.94,43.06
+Myanmar,MMR,South-East Asia,2011,28.16,23.89,33.36
+Myanmar,MMR,South-East Asia,2012,31.91,28.16,36.74
+Myanmar,MMR,South-East Asia,2013,29.59,25.68,34.67
+Myanmar,MMR,South-East Asia,2014,26.66,23.3,30.57
+Myanmar,MMR,South-East Asia,2015,28.08,24.61,32.17
+Myanmar,MMR,South-East Asia,2016,27.49,24.29,31.76
+Myanmar,MMR,South-East Asia,2017,26.7,23.42,30.32
+Myanmar,MMR,South-East Asia,2018,26.22,23.16,30.38
+Myanmar,MMR,South-East Asia,2019,26.79,23.17,31.44
+Myanmar,MMR,South-East Asia,2020,21.38,18.42,24.51
+Myanmar,MMR,South-East Asia,2021,23.97,20.95,27.74
+Myanmar,MMR,South-East Asia,2022,21.41,18.67,24.82
+Myanmar,MMR,South-East Asia,2023,28.8,25.03,33.0
+Namibia,NAM,Africa,2010,12.4,7.54,20.58
+Namibia,NAM,Africa,2011,12.55,7.61,20.88
+Namibia,NAM,Africa,2012,12.75,7.71,21.4
+Namibia,NAM,Africa,2013,12.27,7.58,20.11
+Namibia,NAM,Africa,2014,12.04,7.5,19.01
+Namibia,NAM,Africa,2015,12.56,7.68,20.6
+Namibia,NAM,Africa,2016,12.25,7.56,19.58
+Namibia,NAM,Africa,2017,12.24,7.57,19.6
+Namibia,NAM,Africa,2018,12.09,7.48,19.15
+Namibia,NAM,Africa,2019,12.08,7.45,19.24
+Namibia,NAM,Africa,2020,11.94,7.41,18.82
+Namibia,NAM,Africa,2021,12.43,7.58,19.96
+Namibia,NAM,Africa,2022,12.46,7.68,20.07
+Namibia,NAM,Africa,2023,12.84,7.8,21.05
+Naoero,NRU,Western Pacific,2010,7.07,2.61,16.74
+Naoero,NRU,Western Pacific,2011,7.07,2.69,16.3
+Naoero,NRU,Western Pacific,2012,6.5,2.47,13.62
+Naoero,NRU,Western Pacific,2013,6.41,2.52,13.31
+Naoero,NRU,Western Pacific,2014,5.61,2.37,12.7
+Naoero,NRU,Western Pacific,2015,5.93,2.43,12.56
+Naoero,NRU,Western Pacific,2016,5.81,2.52,13.26
+Naoero,NRU,Western Pacific,2017,5.97,2.58,13.63
+Naoero,NRU,Western Pacific,2018,6.06,2.52,13.57
+Naoero,NRU,Western Pacific,2019,5.86,2.34,12.99
+Naoero,NRU,Western Pacific,2020,5.86,2.38,14.35
+Naoero,NRU,Western Pacific,2021,6.36,2.64,15.82
+Naoero,NRU,Western Pacific,2022,6.71,2.95,16.45
+Naoero,NRU,Western Pacific,2023,5.2,2.31,13.17
+Nepal,NPL,South-East Asia,2010,63.9,54.74,74.77
+Nepal,NPL,South-East Asia,2011,60.34,52.13,70.63
+Nepal,NPL,South-East Asia,2012,62.12,53.7,72.26
+Nepal,NPL,South-East Asia,2013,62.99,54.55,73.7
+Nepal,NPL,South-East Asia,2014,62.13,53.57,72.5
+Nepal,NPL,South-East Asia,2015,61.27,53.66,71.34
+Nepal,NPL,South-East Asia,2016,66.35,58.44,76.83
+Nepal,NPL,South-East Asia,2017,58.73,50.92,68.62
+Nepal,NPL,South-East Asia,2018,58.49,50.64,68.21
+Nepal,NPL,South-East Asia,2019,51.72,44.76,60.64
+Nepal,NPL,South-East Asia,2020,45.84,39.75,53.27
+Nepal,NPL,South-East Asia,2021,50.43,43.85,58.6
+Nepal,NPL,South-East Asia,2022,47.34,41.0,55.54
+Nepal,NPL,South-East Asia,2023,46.65,40.47,55.06
+Netherlands (Kingdom of the),NLD,Europe,2010,14.27,13.7,14.76
+Netherlands (Kingdom of the),NLD,Europe,2011,15.19,14.55,15.71
+Netherlands (Kingdom of the),NLD,Europe,2012,13.26,12.64,13.68
+Netherlands (Kingdom of the),NLD,Europe,2013,12.82,12.24,13.23
+Netherlands (Kingdom of the),NLD,Europe,2014,12.33,11.81,12.72
+Netherlands (Kingdom of the),NLD,Europe,2015,12.15,11.65,12.58
+Netherlands (Kingdom of the),NLD,Europe,2016,11.18,10.74,11.56
+Netherlands (Kingdom of the),NLD,Europe,2017,11.13,10.68,11.46
+Netherlands (Kingdom of the),NLD,Europe,2018,11.13,10.67,11.49
+Netherlands (Kingdom of the),NLD,Europe,2019,10.39,9.98,10.74
+Netherlands (Kingdom of the),NLD,Europe,2020,9.38,8.97,9.65
+Netherlands (Kingdom of the),NLD,Europe,2021,9.46,9.1,9.73
+Netherlands (Kingdom of the),NLD,Europe,2022,9.65,9.24,9.96
+Netherlands (Kingdom of the),NLD,Europe,2023,9.03,8.66,9.31
+New Caledonia,NCL,Western Pacific,2010,6.53,2.62,16.72
+New Caledonia,NCL,Western Pacific,2011,6.57,2.65,15.28
+New Caledonia,NCL,Western Pacific,2012,6.51,2.59,15.43
+New Caledonia,NCL,Western Pacific,2013,6.4,2.52,15.46
+New Caledonia,NCL,Western Pacific,2014,6.24,2.67,15.78
+New Caledonia,NCL,Western Pacific,2015,6.55,2.92,15.74
+New Caledonia,NCL,Western Pacific,2016,5.84,2.74,14.78
+New Caledonia,NCL,Western Pacific,2017,6.11,2.77,14.99
+New Caledonia,NCL,Western Pacific,2018,6.36,2.84,15.57
+New Caledonia,NCL,Western Pacific,2019,6.63,2.88,17.22
+New Caledonia,NCL,Western Pacific,2020,6.58,2.74,17.75
+New Caledonia,NCL,Western Pacific,2021,6.45,2.81,17.13
+New Caledonia,NCL,Western Pacific,2022,6.53,2.76,18.64
+New Caledonia,NCL,Western Pacific,2023,5.81,2.4,16.94
+New Zealand,NZL,Western Pacific,2010,5.89,5.5,6.28
+New Zealand,NZL,Western Pacific,2011,6.12,5.67,6.55
+New Zealand,NZL,Western Pacific,2012,6.7,6.39,7.06
+New Zealand,NZL,Western Pacific,2013,6.46,6.09,6.88
+New Zealand,NZL,Western Pacific,2014,6.84,6.43,7.2
+New Zealand,NZL,Western Pacific,2015,6.52,6.19,6.95
+New Zealand,NZL,Western Pacific,2016,6.55,6.23,6.96
+New Zealand,NZL,Western Pacific,2017,6.56,6.22,7.0
+New Zealand,NZL,Western Pacific,2018,6.47,6.18,6.83
+New Zealand,NZL,Western Pacific,2019,6.55,6.23,7.04
+New Zealand,NZL,Western Pacific,2020,6.25,5.99,6.63
+New Zealand,NZL,Western Pacific,2021,5.78,5.48,6.17
+New Zealand,NZL,Western Pacific,2022,5.43,5.11,5.74
+New Zealand,NZL,Western Pacific,2023,5.9,5.58,6.4
+Nicaragua,NIC,Americas,2010,20.76,14.45,31.14
+Nicaragua,NIC,Americas,2011,21.55,15.4,33.77
+Nicaragua,NIC,Americas,2012,21.1,14.93,32.69
+Nicaragua,NIC,Americas,2013,22.2,15.53,34.21
+Nicaragua,NIC,Americas,2014,21.64,14.96,32.43
+Nicaragua,NIC,Americas,2015,22.03,15.45,33.56
+Nicaragua,NIC,Americas,2016,20.52,14.51,31.17
+Nicaragua,NIC,Americas,2017,19.66,13.85,30.06
+Nicaragua,NIC,Americas,2018,19.29,13.37,29.28
+Nicaragua,NIC,Americas,2019,17.89,12.5,26.67
+Nicaragua,NIC,Americas,2020,17.57,12.13,26.62
+Nicaragua,NIC,Americas,2021,15.96,11.03,23.68
+Nicaragua,NIC,Americas,2022,16.56,11.69,24.98
+Nicaragua,NIC,Americas,2023,18.12,12.48,27.03
+Niger,NER,Africa,2010,46.91,27.97,84.11
+Niger,NER,Africa,2011,49.79,29.53,89.26
+Niger,NER,Africa,2012,48.14,28.65,86.4
+Niger,NER,Africa,2013,44.79,26.82,80.49
+Niger,NER,Africa,2014,45.79,27.31,83.47
+Niger,NER,Africa,2015,56.18,32.06,102.38
+Niger,NER,Africa,2016,54.71,31.49,100.8
+Niger,NER,Africa,2017,52.18,30.37,95.05
+Niger,NER,Africa,2018,49.37,29.11,88.45
+Niger,NER,Africa,2019,47.03,27.85,84.36
+Niger,NER,Africa,2020,50.91,29.92,90.72
+Niger,NER,Africa,2021,50.97,29.94,91.73
+Niger,NER,Africa,2022,54.85,31.45,98.17
+Niger,NER,Africa,2023,50.7,29.87,89.84
+Nigeria,NGA,Africa,2010,44.68,32.05,64.95
+Nigeria,NGA,Africa,2011,47.89,34.37,69.81
+Nigeria,NGA,Africa,2012,48.33,34.97,70.46
+Nigeria,NGA,Africa,2013,44.25,31.63,63.76
+Nigeria,NGA,Africa,2014,45.34,32.31,65.7
+Nigeria,NGA,Africa,2015,56.19,39.85,83.65
+Nigeria,NGA,Africa,2016,54.18,38.61,80.0
+Nigeria,NGA,Africa,2017,53.09,38.0,78.36
+Nigeria,NGA,Africa,2018,50.88,36.98,74.42
+Nigeria,NGA,Africa,2019,47.47,33.98,69.03
+Nigeria,NGA,Africa,2020,53.3,38.58,78.12
+Nigeria,NGA,Africa,2021,53.49,38.55,78.75
+Nigeria,NGA,Africa,2022,54.64,39.09,80.91
+Nigeria,NGA,Africa,2023,54.33,39.28,79.93
+Niue,NIU,Western Pacific,2010,6.17,2.24,14.91
+Niue,NIU,Western Pacific,2011,5.97,2.3,14.59
+Niue,NIU,Western Pacific,2012,6.31,2.17,14.35
+Niue,NIU,Western Pacific,2013,6.23,2.06,14.29
+Niue,NIU,Western Pacific,2014,6.37,1.93,14.47
+Niue,NIU,Western Pacific,2015,6.23,2.02,15.1
+Niue,NIU,Western Pacific,2016,6.37,2.15,16.64
+Niue,NIU,Western Pacific,2017,6.2,2.08,14.44
+Niue,NIU,Western Pacific,2018,5.97,2.24,16.36
+Niue,NIU,Western Pacific,2019,5.91,2.25,15.35
+Niue,NIU,Western Pacific,2020,5.89,2.2,15.93
+Niue,NIU,Western Pacific,2021,5.78,2.08,14.29
+Niue,NIU,Western Pacific,2022,6.31,2.37,14.69
+Niue,NIU,Western Pacific,2023,5.77,2.1,14.04
+North Macedonia,MKD,Europe,2010,36.16,32.6,39.07
+North Macedonia,MKD,Europe,2011,40.2,36.15,43.57
+North Macedonia,MKD,Europe,2012,38.67,35.54,42.07
+North Macedonia,MKD,Europe,2013,32.21,28.98,34.86
+North Macedonia,MKD,Europe,2014,31.36,28.26,34.22
+North Macedonia,MKD,Europe,2015,30.95,27.62,33.57
+North Macedonia,MKD,Europe,2016,30.2,27.31,32.84
+North Macedonia,MKD,Europe,2017,31.9,28.9,34.88
+North Macedonia,MKD,Europe,2018,31.48,28.48,34.32
+North Macedonia,MKD,Europe,2019,28.5,26.08,30.55
+North Macedonia,MKD,Europe,2020,24.79,22.35,26.74
+North Macedonia,MKD,Europe,2021,26.71,24.19,28.92
+North Macedonia,MKD,Europe,2022,24.67,22.36,26.73
+North Macedonia,MKD,Europe,2023,22.24,20.19,24.2
+Northern Mariana Islands,MNP,Western Pacific,2010,6.8,3.52,15.44
+Northern Mariana Islands,MNP,Western Pacific,2011,7.2,3.52,15.09
+Northern Mariana Islands,MNP,Western Pacific,2012,7.27,3.49,14.27
+Northern Mariana Islands,MNP,Western Pacific,2013,7.25,3.38,15.26
+Northern Mariana Islands,MNP,Western Pacific,2014,7.01,3.55,14.54
+Northern Mariana Islands,MNP,Western Pacific,2015,8.26,4.1,16.98
+Northern Mariana Islands,MNP,Western Pacific,2016,6.8,3.59,15.44
+Northern Mariana Islands,MNP,Western Pacific,2017,6.92,3.64,13.84
+Northern Mariana Islands,MNP,Western Pacific,2018,7.63,3.8,15.15
+Northern Mariana Islands,MNP,Western Pacific,2019,7.11,3.57,16.23
+Northern Mariana Islands,MNP,Western Pacific,2020,7.07,3.47,15.79
+Northern Mariana Islands,MNP,Western Pacific,2021,6.98,3.34,14.86
+Northern Mariana Islands,MNP,Western Pacific,2022,6.99,3.49,15.87
+Northern Mariana Islands,MNP,Western Pacific,2023,7.14,3.56,16.55
+Norway,NOR,Europe,2010,7.91,7.44,8.36
+Norway,NOR,Europe,2011,8.7,8.22,9.16
+Norway,NOR,Europe,2012,7.56,7.16,7.95
+Norway,NOR,Europe,2013,7.34,6.93,7.69
+Norway,NOR,Europe,2014,7.17,6.86,7.56
+Norway,NOR,Europe,2015,7.19,6.86,7.6
+Norway,NOR,Europe,2016,6.69,6.33,7.1
+Norway,NOR,Europe,2017,6.54,6.22,6.89
+Norway,NOR,Europe,2018,6.68,6.31,7.08
+Norway,NOR,Europe,2019,6.59,6.29,6.95
+Norway,NOR,Europe,2020,5.99,5.73,6.3
+Norway,NOR,Europe,2021,5.71,5.47,5.98
+Norway,NOR,Europe,2022,5.94,5.66,6.28
+Norway,NOR,Europe,2023,5.09,4.82,5.39
+Oman,OMN,Eastern Mediterranean,2010,29.45,18.22,49.22
+Oman,OMN,Eastern Mediterranean,2011,29.87,18.37,50.52
+Oman,OMN,Eastern Mediterranean,2012,31.96,19.6,54.94
+Oman,OMN,Eastern Mediterranean,2013,29.71,18.26,50.33
+Oman,OMN,Eastern Mediterranean,2014,28.72,17.57,48.93
+Oman,OMN,Eastern Mediterranean,2015,30.66,18.67,52.77
+Oman,OMN,Eastern Mediterranean,2016,29.44,17.89,50.07
+Oman,OMN,Eastern Mediterranean,2017,30.08,18.25,51.39
+Oman,OMN,Eastern Mediterranean,2018,31.79,19.32,54.54
+Oman,OMN,Eastern Mediterranean,2019,29.49,18.02,50.62
+Oman,OMN,Eastern Mediterranean,2020,27.3,16.53,46.51
+Oman,OMN,Eastern Mediterranean,2021,29.76,18.16,51.61
+Oman,OMN,Eastern Mediterranean,2022,30.55,18.44,53.22
+Oman,OMN,Eastern Mediterranean,2023,30.05,18.33,51.87
+Pakistan,PAK,Eastern Mediterranean,2010,62.82,51.29,75.37
+Pakistan,PAK,Eastern Mediterranean,2011,57.01,47.62,65.96
+Pakistan,PAK,Eastern Mediterranean,2012,58.27,48.11,67.92
+Pakistan,PAK,Eastern Mediterranean,2013,61.07,50.55,71.11
+Pakistan,PAK,Eastern Mediterranean,2014,60.81,50.78,71.45
+Pakistan,PAK,Eastern Mediterranean,2015,60.67,50.92,71.01
+Pakistan,PAK,Eastern Mediterranean,2016,65.47,54.82,75.51
+Pakistan,PAK,Eastern Mediterranean,2017,59.79,49.47,70.23
+Pakistan,PAK,Eastern Mediterranean,2018,58.64,47.81,69.53
+Pakistan,PAK,Eastern Mediterranean,2019,48.99,40.27,58.04
+Pakistan,PAK,Eastern Mediterranean,2020,43.1,35.29,50.0
+Pakistan,PAK,Eastern Mediterranean,2021,47.1,38.98,54.82
+Pakistan,PAK,Eastern Mediterranean,2022,43.93,35.83,51.63
+Pakistan,PAK,Eastern Mediterranean,2023,42.86,34.91,50.46
+Palau,PLW,Western Pacific,2010,6.01,2.66,14.78
+Palau,PLW,Western Pacific,2011,6.14,2.56,13.82
+Palau,PLW,Western Pacific,2012,6.73,2.8,15.37
+Palau,PLW,Western Pacific,2013,6.51,2.82,14.54
+Palau,PLW,Western Pacific,2014,6.5,2.83,16.43
+Palau,PLW,Western Pacific,2015,7.39,3.3,18.38
+Palau,PLW,Western Pacific,2016,5.93,2.95,14.69
+Palau,PLW,Western Pacific,2017,5.91,2.83,13.45
+Palau,PLW,Western Pacific,2018,6.1,2.75,14.21
+Palau,PLW,Western Pacific,2019,6.4,2.6,15.1
+Palau,PLW,Western Pacific,2020,5.94,2.47,14.45
+Palau,PLW,Western Pacific,2021,6.0,2.5,13.23
+Palau,PLW,Western Pacific,2022,5.74,2.46,13.36
+Palau,PLW,Western Pacific,2023,5.96,2.51,14.18
+Panama,PAN,Americas,2010,13.4,10.84,16.24
+Panama,PAN,Americas,2011,13.78,11.02,16.87
+Panama,PAN,Americas,2012,14.62,11.79,18.14
+Panama,PAN,Americas,2013,15.0,12.18,18.26
+Panama,PAN,Americas,2014,15.45,12.6,19.21
+Panama,PAN,Americas,2015,16.4,13.26,20.48
+Panama,PAN,Americas,2016,14.31,11.54,17.65
+Panama,PAN,Americas,2017,13.39,10.81,16.6
+Panama,PAN,Americas,2018,12.58,10.27,15.47
+Panama,PAN,Americas,2019,12.63,10.16,15.7
+Panama,PAN,Americas,2020,11.8,9.61,14.51
+Panama,PAN,Americas,2021,11.15,8.97,13.79
+Panama,PAN,Americas,2022,11.23,9.18,13.93
+Panama,PAN,Americas,2023,11.87,9.9,14.68
+Papua New Guinea,PNG,Western Pacific,2010,7.09,3.27,18.81
+Papua New Guinea,PNG,Western Pacific,2011,6.71,3.02,15.49
+Papua New Guinea,PNG,Western Pacific,2012,6.86,3.13,15.12
+Papua New Guinea,PNG,Western Pacific,2013,6.87,3.18,14.48
+Papua New Guinea,PNG,Western Pacific,2014,6.85,3.17,15.27
+Papua New Guinea,PNG,Western Pacific,2015,7.8,3.59,17.05
+Papua New Guinea,PNG,Western Pacific,2016,6.74,3.1,16.06
+Papua New Guinea,PNG,Western Pacific,2017,7.05,3.21,15.21
+Papua New Guinea,PNG,Western Pacific,2018,6.73,3.1,15.01
+Papua New Guinea,PNG,Western Pacific,2019,7.13,3.15,15.39
+Papua New Guinea,PNG,Western Pacific,2020,6.62,2.86,14.67
+Papua New Guinea,PNG,Western Pacific,2021,7.06,2.83,15.59
+Papua New Guinea,PNG,Western Pacific,2022,7.31,2.84,18.62
+Papua New Guinea,PNG,Western Pacific,2023,6.22,2.53,15.71
+Paraguay,PRY,Americas,2010,22.66,18.11,28.13
+Paraguay,PRY,Americas,2011,21.03,17.07,25.79
+Paraguay,PRY,Americas,2012,20.32,16.35,25.03
+Paraguay,PRY,Americas,2013,18.7,15.16,23.41
+Paraguay,PRY,Americas,2014,19.67,15.79,24.49
+Paraguay,PRY,Americas,2015,18.83,15.03,23.35
+Paraguay,PRY,Americas,2016,18.49,14.63,22.55
+Paraguay,PRY,Americas,2017,18.64,14.98,23.35
+Paraguay,PRY,Americas,2018,17.13,13.34,21.34
+Paraguay,PRY,Americas,2019,18.16,14.5,22.82
+Paraguay,PRY,Americas,2020,19.65,15.03,24.31
+Paraguay,PRY,Americas,2021,18.51,14.55,23.47
+Paraguay,PRY,Americas,2022,15.02,11.61,19.1
+Paraguay,PRY,Americas,2023,16.33,12.73,21.24
+Peru,PER,Americas,2010,20.93,16.58,25.06
+Peru,PER,Americas,2011,20.78,15.51,25.03
+Peru,PER,Americas,2012,22.04,17.08,26.13
+Peru,PER,Americas,2013,21.68,16.65,26.0
+Peru,PER,Americas,2014,19.33,14.99,23.35
+Peru,PER,Americas,2015,19.14,14.94,22.78
+Peru,PER,Americas,2016,20.31,15.88,24.34
+Peru,PER,Americas,2017,20.33,16.03,24.11
+Peru,PER,Americas,2018,21.29,16.56,25.82
+Peru,PER,Americas,2019,19.57,14.96,23.89
+Peru,PER,Americas,2020,17.87,14.02,21.79
+Peru,PER,Americas,2021,18.35,14.18,21.8
+Peru,PER,Americas,2022,19.29,15.11,23.38
+Peru,PER,Americas,2023,16.19,12.33,20.7
+Philippines,PHL,Western Pacific,2010,21.96,18.91,26.19
+Philippines,PHL,Western Pacific,2011,21.37,18.94,24.43
+Philippines,PHL,Western Pacific,2012,21.54,19.65,23.96
+Philippines,PHL,Western Pacific,2013,20.91,19.31,22.65
+Philippines,PHL,Western Pacific,2014,19.53,18.11,21.11
+Philippines,PHL,Western Pacific,2015,21.52,19.79,23.24
+Philippines,PHL,Western Pacific,2016,18.91,17.59,20.2
+Philippines,PHL,Western Pacific,2017,19.49,18.07,21.11
+Philippines,PHL,Western Pacific,2018,18.15,17.02,19.46
+Philippines,PHL,Western Pacific,2019,18.6,17.34,20.04
+Philippines,PHL,Western Pacific,2020,14.5,13.4,15.61
+Philippines,PHL,Western Pacific,2021,15.58,14.62,16.78
+Philippines,PHL,Western Pacific,2022,15.36,14.24,16.5
+Philippines,PHL,Western Pacific,2023,16.73,15.55,17.89
+Poland,POL,Europe,2010,25.69,25.05,26.25
+Poland,POL,Europe,2011,25.93,25.32,26.66
+Poland,POL,Europe,2012,23.65,23.11,24.22
+Poland,POL,Europe,2013,22.66,22.06,23.2
+Poland,POL,Europe,2014,22.74,22.14,23.3
+Poland,POL,Europe,2015,21.85,21.38,22.31
+Poland,POL,Europe,2016,20.53,20.02,21.14
+Poland,POL,Europe,2017,21.18,20.64,21.72
+Poland,POL,Europe,2018,21.8,21.24,22.32
+Poland,POL,Europe,2019,18.07,17.61,18.49
+Poland,POL,Europe,2020,16.58,16.16,16.97
+Poland,POL,Europe,2021,17.94,17.53,18.37
+Poland,POL,Europe,2022,16.27,15.86,16.6
+Poland,POL,Europe,2023,14.73,14.43,15.02
+Portugal,PRT,Europe,2010,10.24,9.82,10.72
+Portugal,PRT,Europe,2011,10.33,9.93,10.8
+Portugal,PRT,Europe,2012,9.07,8.65,9.56
+Portugal,PRT,Europe,2013,9.26,8.88,9.71
+Portugal,PRT,Europe,2014,7.55,7.18,8.01
+Portugal,PRT,Europe,2015,8.56,8.12,9.01
+Portugal,PRT,Europe,2016,8.91,8.49,9.35
+Portugal,PRT,Europe,2017,9.5,8.96,10.03
+Portugal,PRT,Europe,2018,7.65,7.3,8.05
+Portugal,PRT,Europe,2019,7.28,6.91,7.71
+Portugal,PRT,Europe,2020,6.99,6.64,7.38
+Portugal,PRT,Europe,2021,6.94,6.6,7.32
+Portugal,PRT,Europe,2022,7.72,7.34,8.14
+Portugal,PRT,Europe,2023,6.21,5.89,6.55
+Puerto Rico,PRI,Americas,2010,15.16,12.14,18.01
+Puerto Rico,PRI,Americas,2011,13.79,11.12,16.82
+Puerto Rico,PRI,Americas,2012,14.48,11.83,17.5
+Puerto Rico,PRI,Americas,2013,13.58,10.69,16.53
+Puerto Rico,PRI,Americas,2014,13.33,10.76,15.96
+Puerto Rico,PRI,Americas,2015,14.51,11.67,17.02
+Puerto Rico,PRI,Americas,2016,12.48,10.3,15.17
+Puerto Rico,PRI,Americas,2017,12.99,10.93,15.4
+Puerto Rico,PRI,Americas,2018,12.66,10.13,14.8
+Puerto Rico,PRI,Americas,2019,11.94,9.71,14.06
+Puerto Rico,PRI,Americas,2020,12.55,10.3,14.99
+Puerto Rico,PRI,Americas,2021,12.78,10.51,15.52
+Puerto Rico,PRI,Americas,2022,10.4,8.34,12.45
+Puerto Rico,PRI,Americas,2023,10.28,8.11,12.31
+Qatar,QAT,Eastern Mediterranean,2010,58.42,44.69,79.6
+Qatar,QAT,Eastern Mediterranean,2011,60.34,46.27,82.29
+Qatar,QAT,Eastern Mediterranean,2012,60.93,46.8,83.17
+Qatar,QAT,Eastern Mediterranean,2013,57.44,44.3,78.61
+Qatar,QAT,Eastern Mediterranean,2014,53.23,41.02,73.65
+Qatar,QAT,Eastern Mediterranean,2015,62.77,48.51,86.14
+Qatar,QAT,Eastern Mediterranean,2016,56.78,43.82,78.04
+Qatar,QAT,Eastern Mediterranean,2017,58.71,45.28,80.31
+Qatar,QAT,Eastern Mediterranean,2018,60.3,46.42,82.26
+Qatar,QAT,Eastern Mediterranean,2019,56.91,43.85,78.24
+Qatar,QAT,Eastern Mediterranean,2020,54.27,41.69,75.36
+Qatar,QAT,Eastern Mediterranean,2021,57.71,44.39,79.64
+Qatar,QAT,Eastern Mediterranean,2022,61.78,47.53,84.87
+Qatar,QAT,Eastern Mediterranean,2023,58.09,44.67,80.1
+Republic of Korea,KOR,Western Pacific,2010,29.26,28.37,30.03
+Republic of Korea,KOR,Western Pacific,2011,28.92,28.16,29.81
+Republic of Korea,KOR,Western Pacific,2012,26.15,25.5,26.85
+Republic of Korea,KOR,Western Pacific,2013,28.11,27.32,29.18
+Republic of Korea,KOR,Western Pacific,2014,28.82,28.05,29.61
+Republic of Korea,KOR,Western Pacific,2015,27.58,26.89,28.39
+Republic of Korea,KOR,Western Pacific,2016,26.92,26.19,27.64
+Republic of Korea,KOR,Western Pacific,2017,25.55,24.88,26.34
+Republic of Korea,KOR,Western Pacific,2018,23.47,22.94,23.94
+Republic of Korea,KOR,Western Pacific,2019,23.63,23.09,24.36
+Republic of Korea,KOR,Western Pacific,2020,19.51,19.09,19.96
+Republic of Korea,KOR,Western Pacific,2021,18.92,18.52,19.34
+Republic of Korea,KOR,Western Pacific,2022,18.32,17.9,18.85
+Republic of Korea,KOR,Western Pacific,2023,19.18,18.81,19.67
+Republic of Moldova,MDA,Europe,2010,14.84,9.67,19.65
+Republic of Moldova,MDA,Europe,2011,14.14,9.28,19.85
+Republic of Moldova,MDA,Europe,2012,13.48,8.94,18.43
+Republic of Moldova,MDA,Europe,2013,13.67,9.22,18.26
+Republic of Moldova,MDA,Europe,2014,14.43,9.58,20.07
+Republic of Moldova,MDA,Europe,2015,11.88,8.01,16.53
+Republic of Moldova,MDA,Europe,2016,10.86,7.19,15.29
+Republic of Moldova,MDA,Europe,2017,10.62,7.13,14.36
+Republic of Moldova,MDA,Europe,2018,11.44,7.52,15.61
+Republic of Moldova,MDA,Europe,2019,10.98,7.33,15.13
+Republic of Moldova,MDA,Europe,2020,9.96,6.6,13.67
+Republic of Moldova,MDA,Europe,2021,10.16,6.94,14.14
+Republic of Moldova,MDA,Europe,2022,9.19,6.35,12.64
+Republic of Moldova,MDA,Europe,2023,8.88,5.97,12.21
+Reunion,REU,Africa,2010,6.03,5.42,6.8
+Reunion,REU,Africa,2011,5.96,5.37,6.77
+Reunion,REU,Africa,2012,6.07,5.44,6.84
+Reunion,REU,Africa,2013,6.1,5.48,6.88
+Reunion,REU,Africa,2014,6.09,5.47,6.87
+Reunion,REU,Africa,2015,6.2,5.55,6.98
+Reunion,REU,Africa,2016,6.12,5.49,6.9
+Reunion,REU,Africa,2017,6.04,5.43,6.81
+Reunion,REU,Africa,2018,6.12,5.5,6.9
+Reunion,REU,Africa,2019,6.11,5.49,6.89
+Reunion,REU,Africa,2020,6.12,5.48,6.88
+Reunion,REU,Africa,2021,6.08,5.46,6.86
+Reunion,REU,Africa,2022,6.27,5.59,7.04
+Reunion,REU,Africa,2023,5.92,5.33,6.75
+Romania,ROU,Europe,2010,18.51,17.82,19.11
+Romania,ROU,Europe,2011,19.73,19.06,20.55
+Romania,ROU,Europe,2012,17.87,17.21,18.45
+Romania,ROU,Europe,2013,16.25,15.64,16.8
+Romania,ROU,Europe,2014,16.53,15.88,17.07
+Romania,ROU,Europe,2015,15.75,15.22,16.25
+Romania,ROU,Europe,2016,15.16,14.56,15.73
+Romania,ROU,Europe,2017,15.74,15.27,16.24
+Romania,ROU,Europe,2018,15.72,15.09,16.28
+Romania,ROU,Europe,2019,13.65,13.21,14.11
+Romania,ROU,Europe,2020,12.42,11.93,12.84
+Romania,ROU,Europe,2021,12.63,12.16,12.99
+Romania,ROU,Europe,2022,12.1,11.7,12.51
+Romania,ROU,Europe,2023,10.41,10.07,10.72
+Russian Federation,RUS,Europe,2010,11.78,9.13,14.81
+Russian Federation,RUS,Europe,2011,9.96,8.29,12.51
+Russian Federation,RUS,Europe,2012,10.16,8.46,12.64
+Russian Federation,RUS,Europe,2013,10.56,8.44,13.44
+Russian Federation,RUS,Europe,2014,10.51,8.57,13.16
+Russian Federation,RUS,Europe,2015,8.94,7.24,11.31
+Russian Federation,RUS,Europe,2016,8.33,6.98,10.94
+Russian Federation,RUS,Europe,2017,8.2,6.68,10.67
+Russian Federation,RUS,Europe,2018,9.03,7.45,11.42
+Russian Federation,RUS,Europe,2019,8.69,7.17,10.81
+Russian Federation,RUS,Europe,2020,8.28,6.76,10.61
+Russian Federation,RUS,Europe,2021,8.44,6.85,10.68
+Russian Federation,RUS,Europe,2022,7.35,6.01,9.06
+Russian Federation,RUS,Europe,2023,7.36,5.82,9.61
+Rwanda,RWA,Africa,2010,29.25,15.73,62.46
+Rwanda,RWA,Africa,2011,30.17,16.01,64.72
+Rwanda,RWA,Africa,2012,30.85,16.26,66.79
+Rwanda,RWA,Africa,2013,29.85,15.96,64.15
+Rwanda,RWA,Africa,2014,29.49,15.77,63.57
+Rwanda,RWA,Africa,2015,29.67,15.9,63.76
+Rwanda,RWA,Africa,2016,29.72,15.93,63.93
+Rwanda,RWA,Africa,2017,29.1,15.65,62.3
+Rwanda,RWA,Africa,2018,28.98,15.63,61.91
+Rwanda,RWA,Africa,2019,30.08,16.05,65.26
+Rwanda,RWA,Africa,2020,30.05,16.08,65.04
+Rwanda,RWA,Africa,2021,30.09,16.12,65.32
+Rwanda,RWA,Africa,2022,29.84,15.98,64.85
+Rwanda,RWA,Africa,2023,29.34,15.76,63.49
+Saint Kitts and Nevis,KNA,Americas,2010,10.97,8.21,15.68
+Saint Kitts and Nevis,KNA,Americas,2011,10.02,7.57,14.82
+Saint Kitts and Nevis,KNA,Americas,2012,10.39,7.69,14.62
+Saint Kitts and Nevis,KNA,Americas,2013,9.83,7.36,14.01
+Saint Kitts and Nevis,KNA,Americas,2014,9.38,7.17,13.09
+Saint Kitts and Nevis,KNA,Americas,2015,10.67,8.1,14.95
+Saint Kitts and Nevis,KNA,Americas,2016,9.12,7.16,13.0
+Saint Kitts and Nevis,KNA,Americas,2017,9.44,7.2,13.51
+Saint Kitts and Nevis,KNA,Americas,2018,9.08,7.02,13.05
+Saint Kitts and Nevis,KNA,Americas,2019,8.48,6.55,12.09
+Saint Kitts and Nevis,KNA,Americas,2020,8.99,7.03,13.29
+Saint Kitts and Nevis,KNA,Americas,2021,9.29,7.19,13.09
+Saint Kitts and Nevis,KNA,Americas,2022,7.65,5.89,10.51
+Saint Kitts and Nevis,KNA,Americas,2023,7.69,5.83,10.58
+Saint Lucia,LCA,Americas,2010,11.95,9.12,16.21
+Saint Lucia,LCA,Americas,2011,11.33,8.81,14.86
+Saint Lucia,LCA,Americas,2012,11.64,8.69,15.25
+Saint Lucia,LCA,Americas,2013,11.02,8.72,13.77
+Saint Lucia,LCA,Americas,2014,10.93,8.41,14.07
+Saint Lucia,LCA,Americas,2015,12.56,9.7,16.67
+Saint Lucia,LCA,Americas,2016,10.51,8.35,13.66
+Saint Lucia,LCA,Americas,2017,10.93,8.21,14.76
+Saint Lucia,LCA,Americas,2018,10.35,7.88,13.77
+Saint Lucia,LCA,Americas,2019,9.7,7.7,12.83
+Saint Lucia,LCA,Americas,2020,10.43,8.22,13.58
+Saint Lucia,LCA,Americas,2021,10.95,8.44,14.64
+Saint Lucia,LCA,Americas,2022,8.69,6.58,11.58
+Saint Lucia,LCA,Americas,2023,8.78,6.84,11.7
+Saint Pierre and Miquelon,SPM,Americas,2010,5.63,4.31,6.67
+Saint Pierre and Miquelon,SPM,Americas,2011,5.74,4.44,6.74
+Saint Pierre and Miquelon,SPM,Americas,2012,5.55,4.29,6.57
+Saint Pierre and Miquelon,SPM,Americas,2013,5.74,4.44,6.8
+Saint Pierre and Miquelon,SPM,Americas,2014,5.63,4.36,6.7
+Saint Pierre and Miquelon,SPM,Americas,2015,5.36,4.15,6.35
+Saint Pierre and Miquelon,SPM,Americas,2016,4.93,3.82,5.81
+Saint Pierre and Miquelon,SPM,Americas,2017,4.99,3.87,5.92
+Saint Pierre and Miquelon,SPM,Americas,2018,5.31,4.12,6.32
+Saint Pierre and Miquelon,SPM,Americas,2019,4.84,3.77,5.72
+Saint Pierre and Miquelon,SPM,Americas,2020,4.89,3.81,5.82
+Saint Pierre and Miquelon,SPM,Americas,2021,5.14,4.0,6.14
+Saint Pierre and Miquelon,SPM,Americas,2022,5.19,4.04,6.2
+Saint Pierre and Miquelon,SPM,Americas,2023,5.78,4.52,6.93
+Saint Vincent and the Grenadines,VCT,Americas,2010,11.85,7.56,18.8
+Saint Vincent and the Grenadines,VCT,Americas,2011,11.04,7.67,17.86
+Saint Vincent and the Grenadines,VCT,Americas,2012,11.45,7.8,18.67
+Saint Vincent and the Grenadines,VCT,Americas,2013,10.9,7.41,17.15
+Saint Vincent and the Grenadines,VCT,Americas,2014,10.82,7.73,16.64
+Saint Vincent and the Grenadines,VCT,Americas,2015,12.52,8.44,19.97
+Saint Vincent and the Grenadines,VCT,Americas,2016,10.31,7.04,16.28
+Saint Vincent and the Grenadines,VCT,Americas,2017,10.81,7.26,17.17
+Saint Vincent and the Grenadines,VCT,Americas,2018,10.19,6.72,15.51
+Saint Vincent and the Grenadines,VCT,Americas,2019,9.51,6.65,14.93
+Saint Vincent and the Grenadines,VCT,Americas,2020,10.23,7.04,16.28
+Saint Vincent and the Grenadines,VCT,Americas,2021,10.62,7.48,16.95
+Saint Vincent and the Grenadines,VCT,Americas,2022,8.58,5.89,13.71
+Saint Vincent and the Grenadines,VCT,Americas,2023,8.57,5.82,14.02
+Samoa,WSM,Western Pacific,2010,6.48,2.58,14.65
+Samoa,WSM,Western Pacific,2011,6.49,2.6,15.1
+Samoa,WSM,Western Pacific,2012,6.69,2.67,15.11
+Samoa,WSM,Western Pacific,2013,6.71,2.66,14.87
+Samoa,WSM,Western Pacific,2014,6.49,2.53,14.5
+Samoa,WSM,Western Pacific,2015,6.77,2.66,15.16
+Samoa,WSM,Western Pacific,2016,6.27,2.62,13.94
+Samoa,WSM,Western Pacific,2017,6.29,2.67,14.64
+Samoa,WSM,Western Pacific,2018,6.33,2.7,14.9
+Samoa,WSM,Western Pacific,2019,6.17,2.63,15.61
+Samoa,WSM,Western Pacific,2020,6.33,2.59,16.08
+Samoa,WSM,Western Pacific,2021,6.24,2.57,14.87
+Samoa,WSM,Western Pacific,2022,6.66,2.81,16.3
+Samoa,WSM,Western Pacific,2023,5.94,2.5,15.17
+San Marino,SMR,Europe,2010,12.76,11.36,15.43
+San Marino,SMR,Europe,2011,13.37,11.9,16.13
+San Marino,SMR,Europe,2012,11.98,10.67,14.44
+San Marino,SMR,Europe,2013,11.43,10.18,13.76
+San Marino,SMR,Europe,2014,11.04,9.86,13.41
+San Marino,SMR,Europe,2015,11.24,10.03,13.61
+San Marino,SMR,Europe,2016,10.08,9.03,12.21
+San Marino,SMR,Europe,2017,10.21,9.13,12.45
+San Marino,SMR,Europe,2018,10.67,9.53,12.9
+San Marino,SMR,Europe,2019,9.57,8.54,11.54
+San Marino,SMR,Europe,2020,8.92,7.94,10.75
+San Marino,SMR,Europe,2021,8.89,7.92,10.71
+San Marino,SMR,Europe,2022,9.32,8.29,11.24
+San Marino,SMR,Europe,2023,8.62,7.66,10.46
+Sao Tome and Principe,STP,Africa,2010,22.75,14.43,44.97
+Sao Tome and Principe,STP,Africa,2011,23.52,14.89,46.32
+Sao Tome and Principe,STP,Africa,2012,23.56,14.93,46.43
+Sao Tome and Principe,STP,Africa,2013,22.66,14.43,44.99
+Sao Tome and Principe,STP,Africa,2014,22.09,14.17,44.27
+Sao Tome and Principe,STP,Africa,2015,25.89,16.57,51.7
+Sao Tome and Principe,STP,Africa,2016,25.68,16.42,51.15
+Sao Tome and Principe,STP,Africa,2017,24.45,15.57,48.36
+Sao Tome and Principe,STP,Africa,2018,24.41,15.57,48.37
+Sao Tome and Principe,STP,Africa,2019,24.17,15.42,47.94
+Sao Tome and Principe,STP,Africa,2020,24.98,15.96,49.53
+Sao Tome and Principe,STP,Africa,2021,24.96,15.98,49.57
+Sao Tome and Principe,STP,Africa,2022,25.29,16.2,50.24
+Sao Tome and Principe,STP,Africa,2023,26.09,16.79,52.17
+Saudi Arabia,SAU,Eastern Mediterranean,2010,44.97,38.75,54.91
+Saudi Arabia,SAU,Eastern Mediterranean,2011,45.22,38.49,55.75
+Saudi Arabia,SAU,Eastern Mediterranean,2012,46.85,40.14,57.42
+Saudi Arabia,SAU,Eastern Mediterranean,2013,45.57,39.1,56.14
+Saudi Arabia,SAU,Eastern Mediterranean,2014,43.31,36.92,52.83
+Saudi Arabia,SAU,Eastern Mediterranean,2015,49.23,41.71,60.05
+Saudi Arabia,SAU,Eastern Mediterranean,2016,44.9,38.08,55.12
+Saudi Arabia,SAU,Eastern Mediterranean,2017,46.73,39.78,57.13
+Saudi Arabia,SAU,Eastern Mediterranean,2018,46.22,39.59,56.38
+Saudi Arabia,SAU,Eastern Mediterranean,2019,44.94,38.45,55.13
+Saudi Arabia,SAU,Eastern Mediterranean,2020,43.45,37.02,53.23
+Saudi Arabia,SAU,Eastern Mediterranean,2021,46.08,39.09,56.65
+Saudi Arabia,SAU,Eastern Mediterranean,2022,47.04,40.05,57.95
+Saudi Arabia,SAU,Eastern Mediterranean,2023,43.87,37.14,53.75
+Senegal,SEN,Africa,2010,40.09,26.15,57.75
+Senegal,SEN,Africa,2011,41.97,26.87,60.4
+Senegal,SEN,Africa,2012,44.35,27.82,64.12
+Senegal,SEN,Africa,2013,39.98,25.68,56.49
+Senegal,SEN,Africa,2014,41.38,26.44,59.1
+Senegal,SEN,Africa,2015,45.47,28.45,66.13
+Senegal,SEN,Africa,2016,43.44,27.38,62.37
+Senegal,SEN,Africa,2017,45.3,28.57,66.13
+Senegal,SEN,Africa,2018,43.96,27.73,63.37
+Senegal,SEN,Africa,2019,42.4,26.81,60.64
+Senegal,SEN,Africa,2020,44.27,27.69,64.25
+Senegal,SEN,Africa,2021,45.76,28.55,67.04
+Senegal,SEN,Africa,2022,43.11,27.16,61.95
+Senegal,SEN,Africa,2023,42.52,26.87,61.33
+Serbia,SRB,Europe,2010,28.75,26.49,30.92
+Serbia,SRB,Europe,2011,31.79,29.65,33.96
+Serbia,SRB,Europe,2012,29.24,27.03,31.41
+Serbia,SRB,Europe,2013,25.73,23.66,27.6
+Serbia,SRB,Europe,2014,25.83,23.73,27.73
+Serbia,SRB,Europe,2015,25.29,23.37,27.11
+Serbia,SRB,Europe,2016,24.37,22.73,26.06
+Serbia,SRB,Europe,2017,25.46,23.67,27.19
+Serbia,SRB,Europe,2018,25.7,23.82,27.52
+Serbia,SRB,Europe,2019,22.83,21.33,24.38
+Serbia,SRB,Europe,2020,20.17,18.85,21.61
+Serbia,SRB,Europe,2021,20.57,18.92,22.04
+Serbia,SRB,Europe,2022,19.62,18.3,20.95
+Serbia,SRB,Europe,2023,18.06,16.9,19.3
+Seychelles,SYC,Africa,2010,12.5,9.42,17.53
+Seychelles,SYC,Africa,2011,12.54,9.11,15.89
+Seychelles,SYC,Africa,2012,12.67,9.56,16.05
+Seychelles,SYC,Africa,2013,11.76,9.03,14.54
+Seychelles,SYC,Africa,2014,10.41,8.09,12.9
+Seychelles,SYC,Africa,2015,11.51,8.73,14.37
+Seychelles,SYC,Africa,2016,10.78,8.29,13.66
+Seychelles,SYC,Africa,2017,11.38,8.75,13.96
+Seychelles,SYC,Africa,2018,10.95,8.57,13.51
+Seychelles,SYC,Africa,2019,10.31,7.82,12.94
+Seychelles,SYC,Africa,2020,8.63,6.55,10.77
+Seychelles,SYC,Africa,2021,9.14,7.03,11.35
+Seychelles,SYC,Africa,2022,10.11,7.72,12.37
+Seychelles,SYC,Africa,2023,9.58,7.32,11.76
+Sierra Leone,SLE,Africa,2010,29.59,15.26,62.64
+Sierra Leone,SLE,Africa,2011,32.04,16.34,69.36
+Sierra Leone,SLE,Africa,2012,35.43,17.69,75.75
+Sierra Leone,SLE,Africa,2013,31.44,16.24,65.16
+Sierra Leone,SLE,Africa,2014,33.87,17.25,70.81
+Sierra Leone,SLE,Africa,2015,36.77,18.14,78.67
+Sierra Leone,SLE,Africa,2016,34.54,17.55,73.49
+Sierra Leone,SLE,Africa,2017,34.61,17.39,76.3
+Sierra Leone,SLE,Africa,2018,34.19,17.17,74.95
+Sierra Leone,SLE,Africa,2019,33.84,17.1,73.33
+Sierra Leone,SLE,Africa,2020,34.32,17.28,74.55
+Sierra Leone,SLE,Africa,2021,32.91,16.66,71.7
+Sierra Leone,SLE,Africa,2022,33.72,17.04,73.23
+Sierra Leone,SLE,Africa,2023,35.26,17.73,77.0
+Singapore,SGP,Western Pacific,2010,17.43,15.83,19.53
+Singapore,SGP,Western Pacific,2011,18.1,16.54,20.55
+Singapore,SGP,Western Pacific,2012,18.22,16.66,20.4
+Singapore,SGP,Western Pacific,2013,19.83,18.13,22.55
+Singapore,SGP,Western Pacific,2014,18.56,16.94,20.83
+Singapore,SGP,Western Pacific,2015,20.58,18.88,23.2
+Singapore,SGP,Western Pacific,2016,16.08,14.67,17.93
+Singapore,SGP,Western Pacific,2017,14.68,13.43,16.36
+Singapore,SGP,Western Pacific,2018,14.56,13.34,16.25
+Singapore,SGP,Western Pacific,2019,16.19,14.68,18.12
+Singapore,SGP,Western Pacific,2020,10.95,10.07,12.18
+Singapore,SGP,Western Pacific,2021,11.1,10.0,12.29
+Singapore,SGP,Western Pacific,2022,11.4,10.32,12.64
+Singapore,SGP,Western Pacific,2023,11.84,10.73,13.16
+Sint Maarten (Dutch part),SXM,Americas,2010,12.19,9.49,15.58
+Sint Maarten (Dutch part),SXM,Americas,2011,11.31,8.77,14.89
+Sint Maarten (Dutch part),SXM,Americas,2012,11.44,8.67,15.52
+Sint Maarten (Dutch part),SXM,Americas,2013,11.22,7.95,14.95
+Sint Maarten (Dutch part),SXM,Americas,2014,10.56,8.02,14.37
+Sint Maarten (Dutch part),SXM,Americas,2015,11.84,8.71,15.52
+Sint Maarten (Dutch part),SXM,Americas,2016,10.28,7.83,13.6
+Sint Maarten (Dutch part),SXM,Americas,2017,10.59,7.82,13.75
+Sint Maarten (Dutch part),SXM,Americas,2018,9.99,7.72,13.35
+Sint Maarten (Dutch part),SXM,Americas,2019,9.52,7.17,12.97
+Sint Maarten (Dutch part),SXM,Americas,2020,10.19,7.65,13.76
+Sint Maarten (Dutch part),SXM,Americas,2021,10.53,7.7,14.56
+Sint Maarten (Dutch part),SXM,Americas,2022,8.53,6.68,11.5
+Sint Maarten (Dutch part),SXM,Americas,2023,8.65,6.4,11.34
+Slovakia,SVK,Europe,2010,21.3,20.3,22.06
+Slovakia,SVK,Europe,2011,22.45,21.32,23.16
+Slovakia,SVK,Europe,2012,19.71,18.76,20.34
+Slovakia,SVK,Europe,2013,19.01,18.1,19.68
+Slovakia,SVK,Europe,2014,19.03,18.04,19.76
+Slovakia,SVK,Europe,2015,18.71,17.8,19.34
+Slovakia,SVK,Europe,2016,17.62,16.76,18.34
+Slovakia,SVK,Europe,2017,17.94,17.09,18.63
+Slovakia,SVK,Europe,2018,18.84,17.99,19.57
+Slovakia,SVK,Europe,2019,15.59,14.78,16.16
+Slovakia,SVK,Europe,2020,14.08,13.39,14.68
+Slovakia,SVK,Europe,2021,15.1,14.43,15.59
+Slovakia,SVK,Europe,2022,14.0,13.33,14.49
+Slovakia,SVK,Europe,2023,12.31,11.63,12.76
+Slovenia,SVN,Europe,2010,18.6,17.46,20.09
+Slovenia,SVN,Europe,2011,20.17,18.9,21.7
+Slovenia,SVN,Europe,2012,18.34,17.25,19.52
+Slovenia,SVN,Europe,2013,17.35,16.26,18.67
+Slovenia,SVN,Europe,2014,17.46,16.38,18.53
+Slovenia,SVN,Europe,2015,17.24,16.24,18.36
+Slovenia,SVN,Europe,2016,16.42,15.34,17.39
+Slovenia,SVN,Europe,2017,16.78,15.68,17.85
+Slovenia,SVN,Europe,2018,17.51,16.33,18.73
+Slovenia,SVN,Europe,2019,14.01,13.21,14.95
+Slovenia,SVN,Europe,2020,13.15,12.3,13.93
+Slovenia,SVN,Europe,2021,14.02,13.0,15.01
+Slovenia,SVN,Europe,2022,13.29,12.38,14.13
+Slovenia,SVN,Europe,2023,12.12,11.34,12.97
+Solomon Islands,SLB,Western Pacific,2010,6.51,2.48,15.91
+Solomon Islands,SLB,Western Pacific,2011,6.27,2.49,14.36
+Solomon Islands,SLB,Western Pacific,2012,6.26,2.58,13.9
+Solomon Islands,SLB,Western Pacific,2013,6.28,2.51,13.2
+Solomon Islands,SLB,Western Pacific,2014,6.33,2.59,14.8
+Solomon Islands,SLB,Western Pacific,2015,6.89,2.78,15.76
+Solomon Islands,SLB,Western Pacific,2016,6.06,2.48,14.82
+Solomon Islands,SLB,Western Pacific,2017,6.22,2.49,15.09
+Solomon Islands,SLB,Western Pacific,2018,6.45,2.56,16.36
+Solomon Islands,SLB,Western Pacific,2019,6.39,2.43,16.82
+Solomon Islands,SLB,Western Pacific,2020,5.94,2.34,16.68
+Solomon Islands,SLB,Western Pacific,2021,6.04,2.34,16.69
+Solomon Islands,SLB,Western Pacific,2022,5.99,2.33,17.21
+Solomon Islands,SLB,Western Pacific,2023,5.87,2.18,17.03
+Somalia,SOM,Eastern Mediterranean,2010,16.28,10.75,23.86
+Somalia,SOM,Eastern Mediterranean,2011,16.76,11.03,24.82
+Somalia,SOM,Eastern Mediterranean,2012,17.22,11.26,25.58
+Somalia,SOM,Eastern Mediterranean,2013,16.13,10.63,23.73
+Somalia,SOM,Eastern Mediterranean,2014,16.24,10.69,24.01
+Somalia,SOM,Eastern Mediterranean,2015,16.55,10.81,24.71
+Somalia,SOM,Eastern Mediterranean,2016,16.45,10.75,24.72
+Somalia,SOM,Eastern Mediterranean,2017,17.02,10.96,26.0
+Somalia,SOM,Eastern Mediterranean,2018,16.65,10.58,25.65
+Somalia,SOM,Eastern Mediterranean,2019,16.26,10.33,25.81
+Somalia,SOM,Eastern Mediterranean,2020,16.44,10.38,26.28
+Somalia,SOM,Eastern Mediterranean,2021,16.64,10.53,26.93
+Somalia,SOM,Eastern Mediterranean,2022,17.05,10.76,27.65
+Somalia,SOM,Eastern Mediterranean,2023,16.48,10.59,26.82
+South Africa,ZAF,Africa,2010,16.33,14.52,18.85
+South Africa,ZAF,Africa,2011,15.93,14.12,18.42
+South Africa,ZAF,Africa,2012,16.09,14.21,18.7
+South Africa,ZAF,Africa,2013,16.21,14.26,18.69
+South Africa,ZAF,Africa,2014,16.18,14.38,18.66
+South Africa,ZAF,Africa,2015,16.38,14.63,18.93
+South Africa,ZAF,Africa,2016,16.19,14.5,18.65
+South Africa,ZAF,Africa,2017,16.62,14.87,19.25
+South Africa,ZAF,Africa,2018,16.76,15.02,19.38
+South Africa,ZAF,Africa,2019,16.94,15.18,19.65
+South Africa,ZAF,Africa,2020,17.07,15.31,19.69
+South Africa,ZAF,Africa,2021,17.45,15.6,20.23
+South Africa,ZAF,Africa,2022,17.6,15.69,20.37
+South Africa,ZAF,Africa,2023,18.25,16.23,21.17
+South Sudan,SSD,Africa,2010,22.21,12.24,38.2
+South Sudan,SSD,Africa,2011,23.71,12.81,41.39
+South Sudan,SSD,Africa,2012,23.53,12.92,40.45
+South Sudan,SSD,Africa,2013,22.47,12.32,38.07
+South Sudan,SSD,Africa,2014,21.43,12.08,36.57
+South Sudan,SSD,Africa,2015,23.62,12.91,40.47
+South Sudan,SSD,Africa,2016,23.19,12.87,38.8
+South Sudan,SSD,Africa,2017,23.02,12.8,37.88
+South Sudan,SSD,Africa,2018,22.66,12.79,37.38
+South Sudan,SSD,Africa,2019,20.42,11.88,33.2
+South Sudan,SSD,Africa,2020,21.84,12.79,35.21
+South Sudan,SSD,Africa,2021,23.37,13.61,38.22
+South Sudan,SSD,Africa,2022,22.23,13.16,36.17
+South Sudan,SSD,Africa,2023,21.83,13.18,35.23
+Spain,ESP,Europe,2010,12.12,11.85,12.37
+Spain,ESP,Europe,2011,12.64,12.39,12.92
+Spain,ESP,Europe,2012,11.49,11.22,11.77
+Spain,ESP,Europe,2013,10.51,10.31,10.76
+Spain,ESP,Europe,2014,9.97,9.64,10.25
+Spain,ESP,Europe,2015,10.99,10.74,11.28
+Spain,ESP,Europe,2016,9.91,9.68,10.14
+Spain,ESP,Europe,2017,10.46,10.24,10.72
+Spain,ESP,Europe,2018,9.74,9.45,9.99
+Spain,ESP,Europe,2019,9.19,8.98,9.41
+Spain,ESP,Europe,2020,9.14,8.9,9.38
+Spain,ESP,Europe,2021,9.45,9.26,9.64
+Spain,ESP,Europe,2022,10.33,10.09,10.6
+Spain,ESP,Europe,2023,8.03,7.86,8.28
+Sri Lanka,LKA,South-East Asia,2010,26.24,18.64,34.76
+Sri Lanka,LKA,South-East Asia,2011,25.09,17.95,35.36
+Sri Lanka,LKA,South-East Asia,2012,26.05,19.6,35.39
+Sri Lanka,LKA,South-East Asia,2013,25.1,18.76,34.43
+Sri Lanka,LKA,South-East Asia,2014,22.84,17.26,30.72
+Sri Lanka,LKA,South-East Asia,2015,23.34,17.7,31.82
+Sri Lanka,LKA,South-East Asia,2016,24.06,18.1,32.54
+Sri Lanka,LKA,South-East Asia,2017,24.87,18.32,34.29
+Sri Lanka,LKA,South-East Asia,2018,24.31,18.59,31.98
+Sri Lanka,LKA,South-East Asia,2019,22.36,17.16,29.95
+Sri Lanka,LKA,South-East Asia,2020,18.61,14.01,24.98
+Sri Lanka,LKA,South-East Asia,2021,19.54,14.71,26.67
+Sri Lanka,LKA,South-East Asia,2022,20.82,15.6,28.51
+Sri Lanka,LKA,South-East Asia,2023,21.23,16.3,28.57
+"St Helena, Ascension and Tristan da Cunha",SHN,Africa,2010,11.46,7.61,18.76
+"St Helena, Ascension and Tristan da Cunha",SHN,Africa,2011,11.66,7.7,19.2
+"St Helena, Ascension and Tristan da Cunha",SHN,Africa,2012,11.57,7.66,19.01
+"St Helena, Ascension and Tristan da Cunha",SHN,Africa,2013,11.75,7.72,19.31
+"St Helena, Ascension and Tristan da Cunha",SHN,Africa,2014,11.53,7.66,19.03
+"St Helena, Ascension and Tristan da Cunha",SHN,Africa,2015,11.79,7.73,19.37
+"St Helena, Ascension and Tristan da Cunha",SHN,Africa,2016,11.61,7.69,19.18
+"St Helena, Ascension and Tristan da Cunha",SHN,Africa,2017,11.55,7.68,19.1
+"St Helena, Ascension and Tristan da Cunha",SHN,Africa,2018,11.55,7.69,19.15
+"St Helena, Ascension and Tristan da Cunha",SHN,Africa,2019,11.91,7.77,19.59
+"St Helena, Ascension and Tristan da Cunha",SHN,Africa,2020,11.74,7.77,19.57
+"St Helena, Ascension and Tristan da Cunha",SHN,Africa,2021,11.58,7.66,19.04
+"St Helena, Ascension and Tristan da Cunha",SHN,Africa,2022,11.92,7.79,19.74
+"St Helena, Ascension and Tristan da Cunha",SHN,Africa,2023,11.77,7.71,19.32
+Sudan,SDN,Eastern Mediterranean,2010,29.98,15.99,64.47
+Sudan,SDN,Eastern Mediterranean,2011,31.64,16.93,69.93
+Sudan,SDN,Eastern Mediterranean,2012,31.23,16.65,68.6
+Sudan,SDN,Eastern Mediterranean,2013,29.79,15.95,64.96
+Sudan,SDN,Eastern Mediterranean,2014,28.67,15.33,62.74
+Sudan,SDN,Eastern Mediterranean,2015,32.34,17.17,72.51
+Sudan,SDN,Eastern Mediterranean,2016,31.26,16.56,67.95
+Sudan,SDN,Eastern Mediterranean,2017,32.61,17.26,72.36
+Sudan,SDN,Eastern Mediterranean,2018,29.79,15.92,63.89
+Sudan,SDN,Eastern Mediterranean,2019,28.54,15.33,59.98
+Sudan,SDN,Eastern Mediterranean,2020,27.93,15.02,57.91
+Sudan,SDN,Eastern Mediterranean,2021,29.54,15.73,61.54
+Sudan,SDN,Eastern Mediterranean,2022,30.45,16.31,64.87
+Sudan,SDN,Eastern Mediterranean,2023,28.45,15.28,58.46
+Suriname,SUR,Americas,2010,12.58,7.76,22.99
+Suriname,SUR,Americas,2011,11.92,7.55,22.04
+Suriname,SUR,Americas,2012,12.68,8.15,23.27
+Suriname,SUR,Americas,2013,11.49,7.52,21.04
+Suriname,SUR,Americas,2014,11.54,7.3,21.42
+Suriname,SUR,Americas,2015,13.01,8.42,24.63
+Suriname,SUR,Americas,2016,11.49,7.31,21.17
+Suriname,SUR,Americas,2017,11.46,7.55,21.39
+Suriname,SUR,Americas,2018,10.84,6.95,19.98
+Suriname,SUR,Americas,2019,10.98,7.05,20.32
+Suriname,SUR,Americas,2020,10.56,6.64,19.61
+Suriname,SUR,Americas,2021,10.84,6.94,20.9
+Suriname,SUR,Americas,2022,9.08,5.91,16.97
+Suriname,SUR,Americas,2023,9.47,6.13,17.97
+Sweden,SWE,Europe,2010,7.5,7.16,7.81
+Sweden,SWE,Europe,2011,7.69,7.37,8.08
+Sweden,SWE,Europe,2012,6.82,6.52,7.13
+Sweden,SWE,Europe,2013,6.49,6.2,6.78
+Sweden,SWE,Europe,2014,6.62,6.34,6.92
+Sweden,SWE,Europe,2015,6.28,6.03,6.59
+Sweden,SWE,Europe,2016,5.86,5.61,6.14
+Sweden,SWE,Europe,2017,5.74,5.5,6.03
+Sweden,SWE,Europe,2018,6.15,5.87,6.42
+Sweden,SWE,Europe,2019,5.95,5.72,6.26
+Sweden,SWE,Europe,2020,5.27,5.06,5.5
+Sweden,SWE,Europe,2021,5.21,4.99,5.45
+Sweden,SWE,Europe,2022,5.18,4.95,5.44
+Sweden,SWE,Europe,2023,4.62,4.41,4.84
+Switzerland,CHE,Europe,2010,12.69,12.25,13.22
+Switzerland,CHE,Europe,2011,12.89,12.51,13.49
+Switzerland,CHE,Europe,2012,11.66,11.27,12.13
+Switzerland,CHE,Europe,2013,11.31,10.92,11.79
+Switzerland,CHE,Europe,2014,10.48,10.18,10.9
+Switzerland,CHE,Europe,2015,10.56,10.2,11.04
+Switzerland,CHE,Europe,2016,9.71,9.4,10.12
+Switzerland,CHE,Europe,2017,9.59,9.26,9.98
+Switzerland,CHE,Europe,2018,9.94,9.65,10.37
+Switzerland,CHE,Europe,2019,8.9,8.61,9.33
+Switzerland,CHE,Europe,2020,8.21,7.9,8.52
+Switzerland,CHE,Europe,2021,8.71,8.43,9.09
+Switzerland,CHE,Europe,2022,8.95,8.62,9.35
+Switzerland,CHE,Europe,2023,8.13,7.87,8.52
+Syrian Arab Republic,SYR,Eastern Mediterranean,2010,28.88,23.13,37.64
+Syrian Arab Republic,SYR,Eastern Mediterranean,2011,26.79,21.46,34.99
+Syrian Arab Republic,SYR,Eastern Mediterranean,2012,26.59,21.09,34.65
+Syrian Arab Republic,SYR,Eastern Mediterranean,2013,26.34,20.94,34.35
+Syrian Arab Republic,SYR,Eastern Mediterranean,2014,26.41,21.08,34.25
+Syrian Arab Republic,SYR,Eastern Mediterranean,2015,26.91,21.6,34.28
+Syrian Arab Republic,SYR,Eastern Mediterranean,2016,25.58,20.57,32.67
+Syrian Arab Republic,SYR,Eastern Mediterranean,2017,26.25,21.02,33.74
+Syrian Arab Republic,SYR,Eastern Mediterranean,2018,27.51,22.13,35.26
+Syrian Arab Republic,SYR,Eastern Mediterranean,2019,27.6,22.05,35.37
+Syrian Arab Republic,SYR,Eastern Mediterranean,2020,27.38,21.82,35.48
+Syrian Arab Republic,SYR,Eastern Mediterranean,2021,26.77,21.28,34.74
+Syrian Arab Republic,SYR,Eastern Mediterranean,2022,27.27,21.69,35.41
+Syrian Arab Republic,SYR,Eastern Mediterranean,2023,27.85,22.31,35.95
+Tajikistan,TJK,Europe,2010,54.99,33.54,79.35
+Tajikistan,TJK,Europe,2011,58.32,35.66,86.59
+Tajikistan,TJK,Europe,2012,55.09,34.21,80.65
+Tajikistan,TJK,Europe,2013,49.14,32.68,70.41
+Tajikistan,TJK,Europe,2014,45.0,31.69,65.56
+Tajikistan,TJK,Europe,2015,49.88,34.83,72.72
+Tajikistan,TJK,Europe,2016,43.6,31.05,63.42
+Tajikistan,TJK,Europe,2017,40.61,28.83,58.89
+Tajikistan,TJK,Europe,2018,40.04,27.35,56.99
+Tajikistan,TJK,Europe,2019,42.63,30.18,62.45
+Tajikistan,TJK,Europe,2020,37.22,26.04,54.01
+Tajikistan,TJK,Europe,2021,39.29,27.57,57.44
+Tajikistan,TJK,Europe,2022,35.83,25.35,52.55
+Tajikistan,TJK,Europe,2023,31.52,22.69,45.21
+Thailand,THA,South-East Asia,2010,31.19,27.0,37.98
+Thailand,THA,South-East Asia,2011,27.39,23.68,32.0
+Thailand,THA,South-East Asia,2012,29.19,25.74,32.17
+Thailand,THA,South-East Asia,2013,28.87,25.8,31.55
+Thailand,THA,South-East Asia,2014,25.33,23.0,27.03
+Thailand,THA,South-East Asia,2015,26.68,24.24,28.81
+Thailand,THA,South-East Asia,2016,25.88,23.64,27.88
+Thailand,THA,South-East Asia,2017,24.74,22.23,26.73
+Thailand,THA,South-East Asia,2018,24.33,22.03,26.08
+Thailand,THA,South-East Asia,2019,24.52,22.43,26.26
+Thailand,THA,South-East Asia,2020,20.28,18.5,21.73
+Thailand,THA,South-East Asia,2021,20.53,18.99,21.89
+Thailand,THA,South-East Asia,2022,20.23,18.2,21.77
+Thailand,THA,South-East Asia,2023,24.98,22.8,27.24
+Timor-Leste,TLS,South-East Asia,2010,13.23,6.17,25.8
+Timor-Leste,TLS,South-East Asia,2011,13.86,6.73,27.54
+Timor-Leste,TLS,South-East Asia,2012,14.49,7.01,29.26
+Timor-Leste,TLS,South-East Asia,2013,12.64,5.99,25.15
+Timor-Leste,TLS,South-East Asia,2014,13.43,6.65,26.88
+Timor-Leste,TLS,South-East Asia,2015,13.44,6.62,25.86
+Timor-Leste,TLS,South-East Asia,2016,11.58,5.65,22.35
+Timor-Leste,TLS,South-East Asia,2017,12.74,6.18,25.34
+Timor-Leste,TLS,South-East Asia,2018,12.7,6.14,24.95
+Timor-Leste,TLS,South-East Asia,2019,12.94,6.36,25.29
+Timor-Leste,TLS,South-East Asia,2020,9.3,4.58,17.79
+Timor-Leste,TLS,South-East Asia,2021,9.79,4.82,19.17
+Timor-Leste,TLS,South-East Asia,2022,10.33,5.15,19.85
+Timor-Leste,TLS,South-East Asia,2023,11.88,5.96,22.78
+Togo,TGO,Africa,2010,27.91,17.89,41.53
+Togo,TGO,Africa,2011,31.13,19.81,47.1
+Togo,TGO,Africa,2012,30.42,19.46,45.72
+Togo,TGO,Africa,2013,28.21,18.08,41.6
+Togo,TGO,Africa,2014,27.5,17.97,40.26
+Togo,TGO,Africa,2015,36.52,22.9,56.85
+Togo,TGO,Africa,2016,33.81,21.48,51.99
+Togo,TGO,Africa,2017,31.97,20.51,48.36
+Togo,TGO,Africa,2018,31.64,20.06,48.06
+Togo,TGO,Africa,2019,28.21,18.26,41.66
+Togo,TGO,Africa,2020,33.17,20.98,50.93
+Togo,TGO,Africa,2021,31.48,20.29,47.35
+Togo,TGO,Africa,2022,32.33,20.73,48.92
+Togo,TGO,Africa,2023,32.72,20.84,49.11
+Tokelau,TKL,Western Pacific,2010,5.75,2.41,13.47
+Tokelau,TKL,Western Pacific,2011,5.8,2.52,13.99
+Tokelau,TKL,Western Pacific,2012,5.59,2.5,12.6
+Tokelau,TKL,Western Pacific,2013,5.55,2.34,12.55
+Tokelau,TKL,Western Pacific,2014,5.28,2.32,12.58
+Tokelau,TKL,Western Pacific,2015,5.66,2.43,13.23
+Tokelau,TKL,Western Pacific,2016,5.26,2.21,12.32
+Tokelau,TKL,Western Pacific,2017,5.43,2.33,12.04
+Tokelau,TKL,Western Pacific,2018,5.4,2.32,12.57
+Tokelau,TKL,Western Pacific,2019,5.35,2.36,13.8
+Tokelau,TKL,Western Pacific,2020,5.48,2.36,13.9
+Tokelau,TKL,Western Pacific,2021,5.74,2.47,14.74
+Tokelau,TKL,Western Pacific,2022,5.98,2.57,15.89
+Tokelau,TKL,Western Pacific,2023,4.97,2.35,13.47
+Tonga,TON,Western Pacific,2010,7.06,3.04,16.64
+Tonga,TON,Western Pacific,2011,6.89,3.21,15.65
+Tonga,TON,Western Pacific,2012,6.94,3.07,15.21
+Tonga,TON,Western Pacific,2013,6.81,3.08,15.21
+Tonga,TON,Western Pacific,2014,6.85,3.36,15.43
+Tonga,TON,Western Pacific,2015,6.92,3.3,15.37
+Tonga,TON,Western Pacific,2016,6.78,3.4,15.11
+Tonga,TON,Western Pacific,2017,6.83,3.2,14.97
+Tonga,TON,Western Pacific,2018,6.78,3.3,15.4
+Tonga,TON,Western Pacific,2019,7.02,3.32,16.95
+Tonga,TON,Western Pacific,2020,6.74,3.43,17.66
+Tonga,TON,Western Pacific,2021,6.55,3.35,16.3
+Tonga,TON,Western Pacific,2022,6.59,3.2,16.41
+Tonga,TON,Western Pacific,2023,6.19,3.08,16.99
+Trinidad and Tobago,TTO,Americas,2010,13.6,11.26,16.12
+Trinidad and Tobago,TTO,Americas,2011,12.24,10.1,14.43
+Trinidad and Tobago,TTO,Americas,2012,12.6,10.57,14.79
+Trinidad and Tobago,TTO,Americas,2013,12.13,9.93,14.04
+Trinidad and Tobago,TTO,Americas,2014,12.06,10.13,14.0
+Trinidad and Tobago,TTO,Americas,2015,13.71,11.59,16.03
+Trinidad and Tobago,TTO,Americas,2016,11.65,9.78,13.64
+Trinidad and Tobago,TTO,Americas,2017,11.7,10.15,13.73
+Trinidad and Tobago,TTO,Americas,2018,11.24,9.49,13.22
+Trinidad and Tobago,TTO,Americas,2019,10.89,9.29,12.61
+Trinidad and Tobago,TTO,Americas,2020,11.31,9.71,13.12
+Trinidad and Tobago,TTO,Americas,2021,11.58,9.9,13.43
+Trinidad and Tobago,TTO,Americas,2022,9.49,7.98,11.21
+Trinidad and Tobago,TTO,Americas,2023,9.58,8.05,11.32
+Tunisia,TUN,Eastern Mediterranean,2010,21.83,15.7,30.4
+Tunisia,TUN,Eastern Mediterranean,2011,20.12,14.34,27.92
+Tunisia,TUN,Eastern Mediterranean,2012,20.02,14.35,28.01
+Tunisia,TUN,Eastern Mediterranean,2013,20.2,14.68,28.09
+Tunisia,TUN,Eastern Mediterranean,2014,21.86,15.78,30.54
+Tunisia,TUN,Eastern Mediterranean,2015,20.29,14.71,28.07
+Tunisia,TUN,Eastern Mediterranean,2016,21.9,15.8,30.53
+Tunisia,TUN,Eastern Mediterranean,2017,20.39,14.8,28.32
+Tunisia,TUN,Eastern Mediterranean,2018,21.78,15.75,30.33
+Tunisia,TUN,Eastern Mediterranean,2019,21.26,15.48,29.54
+Tunisia,TUN,Eastern Mediterranean,2020,20.59,15.09,28.59
+Tunisia,TUN,Eastern Mediterranean,2021,22.7,16.41,31.79
+Tunisia,TUN,Eastern Mediterranean,2022,22.2,16.14,30.97
+Tunisia,TUN,Eastern Mediterranean,2023,21.62,15.87,30.14
+Turkmenistan,TKM,Europe,2010,27.78,19.13,39.59
+Turkmenistan,TKM,Europe,2011,29.58,19.75,43.27
+Turkmenistan,TKM,Europe,2012,27.73,19.57,41.19
+Turkmenistan,TKM,Europe,2013,24.82,16.66,36.28
+Turkmenistan,TKM,Europe,2014,22.41,15.35,31.93
+Turkmenistan,TKM,Europe,2015,25.06,17.08,34.32
+Turkmenistan,TKM,Europe,2016,21.92,15.15,29.51
+Turkmenistan,TKM,Europe,2017,20.46,14.28,27.93
+Turkmenistan,TKM,Europe,2018,20.14,13.35,28.15
+Turkmenistan,TKM,Europe,2019,21.52,15.31,30.2
+Turkmenistan,TKM,Europe,2020,18.71,12.4,26.49
+Turkmenistan,TKM,Europe,2021,19.74,13.37,26.97
+Turkmenistan,TKM,Europe,2022,18.04,12.58,24.58
+Turkmenistan,TKM,Europe,2023,15.96,11.01,22.37
+Turks and Caicos Islands,TCA,Americas,2010,19.49,11.67,31.15
+Turks and Caicos Islands,TCA,Americas,2011,18.19,10.27,29.07
+Turks and Caicos Islands,TCA,Americas,2012,20.04,11.69,31.85
+Turks and Caicos Islands,TCA,Americas,2013,18.13,10.56,29.81
+Turks and Caicos Islands,TCA,Americas,2014,18.23,10.24,29.02
+Turks and Caicos Islands,TCA,Americas,2015,19.2,10.95,30.46
+Turks and Caicos Islands,TCA,Americas,2016,16.81,9.52,26.96
+Turks and Caicos Islands,TCA,Americas,2017,18.0,10.22,30.3
+Turks and Caicos Islands,TCA,Americas,2018,17.58,10.17,29.17
+Turks and Caicos Islands,TCA,Americas,2019,16.63,9.35,26.29
+Turks and Caicos Islands,TCA,Americas,2020,17.06,9.47,27.15
+Turks and Caicos Islands,TCA,Americas,2021,17.55,9.92,28.69
+Turks and Caicos Islands,TCA,Americas,2022,14.32,7.92,22.72
+Turks and Caicos Islands,TCA,Americas,2023,13.94,8.06,22.35
+Tuvalu,TUV,Western Pacific,2010,6.53,3.05,18.91
+Tuvalu,TUV,Western Pacific,2011,7.07,3.18,18.14
+Tuvalu,TUV,Western Pacific,2012,6.68,3.08,17.2
+Tuvalu,TUV,Western Pacific,2013,6.33,3.13,16.42
+Tuvalu,TUV,Western Pacific,2014,6.11,2.98,17.12
+Tuvalu,TUV,Western Pacific,2015,6.35,3.12,17.7
+Tuvalu,TUV,Western Pacific,2016,5.86,2.71,15.6
+Tuvalu,TUV,Western Pacific,2017,6.27,2.92,16.17
+Tuvalu,TUV,Western Pacific,2018,5.93,2.84,14.96
+Tuvalu,TUV,Western Pacific,2019,5.92,2.67,15.47
+Tuvalu,TUV,Western Pacific,2020,6.14,2.79,16.62
+Tuvalu,TUV,Western Pacific,2021,6.47,3.01,16.61
+Tuvalu,TUV,Western Pacific,2022,6.63,3.1,17.58
+Tuvalu,TUV,Western Pacific,2023,5.75,2.7,15.21
+Türkiye,TUR,Europe,2010,20.84,20.11,21.76
+Türkiye,TUR,Europe,2011,19.83,19.12,20.69
+Türkiye,TUR,Europe,2012,19.5,18.82,20.32
+Türkiye,TUR,Europe,2013,19.54,18.8,20.35
+Türkiye,TUR,Europe,2014,19.84,19.14,20.65
+Türkiye,TUR,Europe,2015,19.71,19.08,20.59
+Türkiye,TUR,Europe,2016,19.11,18.39,19.88
+Türkiye,TUR,Europe,2017,19.55,18.85,20.39
+Türkiye,TUR,Europe,2018,20.53,19.75,21.4
+Türkiye,TUR,Europe,2019,20.3,19.65,21.28
+Türkiye,TUR,Europe,2020,19.34,18.58,20.22
+Türkiye,TUR,Europe,2021,19.55,18.84,20.45
+Türkiye,TUR,Europe,2022,19.33,18.59,20.3
+Türkiye,TUR,Europe,2023,20.58,19.85,21.54
+Uganda,UGA,Africa,2010,29.05,18.34,42.29
+Uganda,UGA,Africa,2011,29.83,18.83,43.64
+Uganda,UGA,Africa,2012,30.6,19.25,44.77
+Uganda,UGA,Africa,2013,29.92,18.78,43.59
+Uganda,UGA,Africa,2014,29.06,18.39,42.12
+Uganda,UGA,Africa,2015,29.69,18.72,43.24
+Uganda,UGA,Africa,2016,29.83,18.82,43.38
+Uganda,UGA,Africa,2017,28.99,18.41,41.88
+Uganda,UGA,Africa,2018,29.52,18.62,42.86
+Uganda,UGA,Africa,2019,28.82,18.46,40.68
+Uganda,UGA,Africa,2020,30.09,18.97,43.92
+Uganda,UGA,Africa,2021,30.66,19.2,44.92
+Uganda,UGA,Africa,2022,30.27,19.05,43.88
+Uganda,UGA,Africa,2023,29.55,18.64,42.65
+Ukraine,UKR,Europe,2010,14.9,9.84,19.35
+Ukraine,UKR,Europe,2011,13.81,9.21,18.38
+Ukraine,UKR,Europe,2012,13.32,9.26,17.49
+Ukraine,UKR,Europe,2013,13.85,9.72,17.89
+Ukraine,UKR,Europe,2014,14.45,9.93,19.45
+Ukraine,UKR,Europe,2015,12.37,8.68,16.76
+Ukraine,UKR,Europe,2016,10.81,7.38,14.21
+Ukraine,UKR,Europe,2017,10.96,7.51,14.43
+Ukraine,UKR,Europe,2018,12.07,8.27,16.05
+Ukraine,UKR,Europe,2019,11.48,7.99,15.19
+Ukraine,UKR,Europe,2020,10.84,7.57,14.6
+Ukraine,UKR,Europe,2021,10.47,7.47,13.92
+Ukraine,UKR,Europe,2022,9.32,6.65,12.6
+Ukraine,UKR,Europe,2023,9.3,6.4,12.55
+United Arab Emirates,ARE,Eastern Mediterranean,2010,35.11,32.6,38.37
+United Arab Emirates,ARE,Eastern Mediterranean,2011,35.26,32.66,38.34
+United Arab Emirates,ARE,Eastern Mediterranean,2012,36.82,34.05,40.88
+United Arab Emirates,ARE,Eastern Mediterranean,2013,33.78,31.4,36.81
+United Arab Emirates,ARE,Eastern Mediterranean,2014,32.42,29.47,35.34
+United Arab Emirates,ARE,Eastern Mediterranean,2015,36.65,33.19,40.75
+United Arab Emirates,ARE,Eastern Mediterranean,2016,33.52,30.37,36.49
+United Arab Emirates,ARE,Eastern Mediterranean,2017,34.84,31.63,39.12
+United Arab Emirates,ARE,Eastern Mediterranean,2018,36.21,32.42,40.1
+United Arab Emirates,ARE,Eastern Mediterranean,2019,34.28,31.19,38.63
+United Arab Emirates,ARE,Eastern Mediterranean,2020,32.29,29.39,35.43
+United Arab Emirates,ARE,Eastern Mediterranean,2021,33.66,30.57,36.74
+United Arab Emirates,ARE,Eastern Mediterranean,2022,35.53,31.92,39.82
+United Arab Emirates,ARE,Eastern Mediterranean,2023,34.01,30.87,37.5
+United Kingdom of Great Britain and Northern Ireland,GBR,Europe,2010,12.46,11.89,12.92
+United Kingdom of Great Britain and Northern Ireland,GBR,Europe,2011,13.05,12.43,13.5
+United Kingdom of Great Britain and Northern Ireland,GBR,Europe,2012,11.78,11.17,12.25
+United Kingdom of Great Britain and Northern Ireland,GBR,Europe,2013,11.73,11.2,12.16
+United Kingdom of Great Britain and Northern Ireland,GBR,Europe,2014,11.03,10.54,11.47
+United Kingdom of Great Britain and Northern Ireland,GBR,Europe,2015,10.89,10.42,11.32
+United Kingdom of Great Britain and Northern Ireland,GBR,Europe,2016,9.99,9.48,10.36
+United Kingdom of Great Britain and Northern Ireland,GBR,Europe,2017,9.67,9.27,10.06
+United Kingdom of Great Britain and Northern Ireland,GBR,Europe,2018,9.91,9.46,10.31
+United Kingdom of Great Britain and Northern Ireland,GBR,Europe,2019,9.41,9.01,9.76
+United Kingdom of Great Britain and Northern Ireland,GBR,Europe,2020,8.67,8.26,9.04
+United Kingdom of Great Britain and Northern Ireland,GBR,Europe,2021,8.43,8.04,8.77
+United Kingdom of Great Britain and Northern Ireland,GBR,Europe,2022,8.76,8.33,9.09
+United Kingdom of Great Britain and Northern Ireland,GBR,Europe,2023,7.95,7.58,8.26
+United Republic of Tanzania,TZA,Africa,2010,14.65,9.93,21.11
+United Republic of Tanzania,TZA,Africa,2011,14.71,9.92,21.35
+United Republic of Tanzania,TZA,Africa,2012,15.2,10.22,22.25
+United Republic of Tanzania,TZA,Africa,2013,14.55,9.84,21.06
+United Republic of Tanzania,TZA,Africa,2014,14.44,9.8,20.82
+United Republic of Tanzania,TZA,Africa,2015,14.99,10.11,21.59
+United Republic of Tanzania,TZA,Africa,2016,14.86,10.03,21.5
+United Republic of Tanzania,TZA,Africa,2017,14.46,9.83,20.74
+United Republic of Tanzania,TZA,Africa,2018,14.56,9.88,20.99
+United Republic of Tanzania,TZA,Africa,2019,14.52,9.85,20.85
+United Republic of Tanzania,TZA,Africa,2020,15.06,10.17,21.8
+United Republic of Tanzania,TZA,Africa,2021,15.28,10.28,21.96
+United Republic of Tanzania,TZA,Africa,2022,15.23,10.25,22.11
+United Republic of Tanzania,TZA,Africa,2023,14.31,9.72,20.23
+United States of America,USA,Americas,2010,9.31,9.11,9.5
+United States of America,USA,Americas,2011,9.21,9.03,9.38
+United States of America,USA,Americas,2012,8.96,8.78,9.15
+United States of America,USA,Americas,2013,8.78,8.61,9.0
+United States of America,USA,Americas,2014,8.76,8.58,8.91
+United States of America,USA,Americas,2015,8.43,8.26,8.58
+United States of America,USA,Americas,2016,7.68,7.54,7.83
+United States of America,USA,Americas,2017,8.02,7.87,8.17
+United States of America,USA,Americas,2018,8.29,8.14,8.46
+United States of America,USA,Americas,2019,7.47,7.32,7.66
+United States of America,USA,Americas,2020,7.82,7.69,8.01
+United States of America,USA,Americas,2021,8.25,8.09,8.42
+United States of America,USA,Americas,2022,7.96,7.75,8.21
+United States of America,USA,Americas,2023,9.83,9.59,10.14
+Uruguay,URY,Americas,2010,13.36,11.25,15.8
+Uruguay,URY,Americas,2011,13.79,11.4,16.34
+Uruguay,URY,Americas,2012,13.43,10.91,16.21
+Uruguay,URY,Americas,2013,14.4,12.18,17.38
+Uruguay,URY,Americas,2014,14.01,11.81,16.53
+Uruguay,URY,Americas,2015,14.59,12.16,17.2
+Uruguay,URY,Americas,2016,14.53,12.05,16.98
+Uruguay,URY,Americas,2017,13.71,11.38,16.5
+Uruguay,URY,Americas,2018,12.57,10.54,15.03
+Uruguay,URY,Americas,2019,12.19,9.99,14.95
+Uruguay,URY,Americas,2020,12.5,10.21,15.42
+Uruguay,URY,Americas,2021,11.74,9.62,14.62
+Uruguay,URY,Americas,2022,11.86,9.21,15.68
+Uruguay,URY,Americas,2023,11.54,8.74,15.57
+Uzbekistan,UZB,Europe,2010,42.62,29.75,61.92
+Uzbekistan,UZB,Europe,2011,45.14,31.85,65.62
+Uzbekistan,UZB,Europe,2012,42.19,30.15,62.98
+Uzbekistan,UZB,Europe,2013,37.76,27.04,52.63
+Uzbekistan,UZB,Europe,2014,34.54,25.13,47.02
+Uzbekistan,UZB,Europe,2015,38.18,28.05,51.53
+Uzbekistan,UZB,Europe,2016,33.42,24.38,44.81
+Uzbekistan,UZB,Europe,2017,31.24,22.57,42.66
+Uzbekistan,UZB,Europe,2018,30.74,22.49,41.68
+Uzbekistan,UZB,Europe,2019,32.55,23.99,43.93
+Uzbekistan,UZB,Europe,2020,28.33,20.83,38.26
+Uzbekistan,UZB,Europe,2021,30.04,22.18,41.15
+Uzbekistan,UZB,Europe,2022,27.46,20.53,36.56
+Uzbekistan,UZB,Europe,2023,24.14,17.69,32.6
+Vanuatu,VUT,Western Pacific,2010,6.38,2.76,15.92
+Vanuatu,VUT,Western Pacific,2011,6.48,3.03,15.05
+Vanuatu,VUT,Western Pacific,2012,6.41,2.76,14.83
+Vanuatu,VUT,Western Pacific,2013,6.45,2.74,14.01
+Vanuatu,VUT,Western Pacific,2014,6.58,2.77,14.83
+Vanuatu,VUT,Western Pacific,2015,7.01,2.93,16.32
+Vanuatu,VUT,Western Pacific,2016,6.36,2.89,15.8
+Vanuatu,VUT,Western Pacific,2017,6.69,3.0,16.05
+Vanuatu,VUT,Western Pacific,2018,6.67,3.01,17.16
+Vanuatu,VUT,Western Pacific,2019,6.56,2.88,17.27
+Vanuatu,VUT,Western Pacific,2020,6.4,2.77,16.61
+Vanuatu,VUT,Western Pacific,2021,6.07,2.63,15.09
+Vanuatu,VUT,Western Pacific,2022,6.18,2.64,15.54
+Vanuatu,VUT,Western Pacific,2023,6.15,2.62,15.86
+Venezuela (Bolivarian Republic of),VEN,Americas,2010,22.56,17.65,29.29
+Venezuela (Bolivarian Republic of),VEN,Americas,2011,20.68,15.85,27.65
+Venezuela (Bolivarian Republic of),VEN,Americas,2012,20.8,15.87,28.01
+Venezuela (Bolivarian Republic of),VEN,Americas,2013,22.02,17.21,29.14
+Venezuela (Bolivarian Republic of),VEN,Americas,2014,21.66,17.29,28.88
+Venezuela (Bolivarian Republic of),VEN,Americas,2015,21.75,17.23,28.78
+Venezuela (Bolivarian Republic of),VEN,Americas,2016,21.09,16.17,27.91
+Venezuela (Bolivarian Republic of),VEN,Americas,2017,19.9,15.57,26.56
+Venezuela (Bolivarian Republic of),VEN,Americas,2018,17.96,13.96,24.31
+Venezuela (Bolivarian Republic of),VEN,Americas,2019,18.32,14.47,24.31
+Venezuela (Bolivarian Republic of),VEN,Americas,2020,18.16,14.1,24.23
+Venezuela (Bolivarian Republic of),VEN,Americas,2021,16.45,12.79,22.19
+Venezuela (Bolivarian Republic of),VEN,Americas,2022,17.25,13.4,22.79
+Venezuela (Bolivarian Republic of),VEN,Americas,2023,17.16,13.1,22.75
+Viet Nam,VNM,Western Pacific,2010,28.51,24.16,36.94
+Viet Nam,VNM,Western Pacific,2011,26.47,22.4,33.19
+Viet Nam,VNM,Western Pacific,2012,25.86,22.43,33.06
+Viet Nam,VNM,Western Pacific,2013,26.17,22.31,32.78
+Viet Nam,VNM,Western Pacific,2014,23.18,19.87,28.85
+Viet Nam,VNM,Western Pacific,2015,24.78,21.0,30.12
+Viet Nam,VNM,Western Pacific,2016,22.93,19.52,29.19
+Viet Nam,VNM,Western Pacific,2017,23.27,20.04,28.74
+Viet Nam,VNM,Western Pacific,2018,22.01,18.7,27.23
+Viet Nam,VNM,Western Pacific,2019,21.97,18.88,27.33
+Viet Nam,VNM,Western Pacific,2020,17.56,14.9,21.75
+Viet Nam,VNM,Western Pacific,2021,18.64,16.0,23.37
+Viet Nam,VNM,Western Pacific,2022,18.61,16.06,22.68
+Viet Nam,VNM,Western Pacific,2023,22.76,19.36,29.18
+Virgin Islands (USA),VIR,Americas,2010,11.78,7.77,15.44
+Virgin Islands (USA),VIR,Americas,2011,10.79,7.55,14.7
+Virgin Islands (USA),VIR,Americas,2012,11.15,7.63,15.22
+Virgin Islands (USA),VIR,Americas,2013,10.6,7.34,14.29
+Virgin Islands (USA),VIR,Americas,2014,10.3,7.32,13.67
+Virgin Islands (USA),VIR,Americas,2015,11.33,7.89,14.47
+Virgin Islands (USA),VIR,Americas,2016,9.86,6.98,13.05
+Virgin Islands (USA),VIR,Americas,2017,10.24,7.15,13.56
+Virgin Islands (USA),VIR,Americas,2018,9.91,6.61,13.17
+Virgin Islands (USA),VIR,Americas,2019,9.34,6.41,12.49
+Virgin Islands (USA),VIR,Americas,2020,9.9,6.71,13.33
+Virgin Islands (USA),VIR,Americas,2021,10.08,6.8,13.19
+Virgin Islands (USA),VIR,Americas,2022,8.17,5.63,10.99
+Virgin Islands (USA),VIR,Americas,2023,8.22,5.6,10.62
+Wallis and Futuna Islands,WLF,Western Pacific,2010,6.4,2.03,15.92
+Wallis and Futuna Islands,WLF,Western Pacific,2011,6.13,2.09,16.56
+Wallis and Futuna Islands,WLF,Western Pacific,2012,6.38,2.06,16.19
+Wallis and Futuna Islands,WLF,Western Pacific,2013,6.33,2.02,16.74
+Wallis and Futuna Islands,WLF,Western Pacific,2014,6.61,1.9,18.3
+Wallis and Futuna Islands,WLF,Western Pacific,2015,6.81,1.87,18.08
+Wallis and Futuna Islands,WLF,Western Pacific,2016,6.23,1.77,15.98
+Wallis and Futuna Islands,WLF,Western Pacific,2017,6.12,1.83,16.61
+Wallis and Futuna Islands,WLF,Western Pacific,2018,6.23,1.86,17.83
+Wallis and Futuna Islands,WLF,Western Pacific,2019,6.24,1.96,17.25
+Wallis and Futuna Islands,WLF,Western Pacific,2020,6.33,1.88,18.27
+Wallis and Futuna Islands,WLF,Western Pacific,2021,6.23,1.94,17.05
+Wallis and Futuna Islands,WLF,Western Pacific,2022,6.39,2.01,17.83
+Wallis and Futuna Islands,WLF,Western Pacific,2023,5.63,1.81,16.48
+Yemen,YEM,Eastern Mediterranean,2010,34.17,19.32,60.35
+Yemen,YEM,Eastern Mediterranean,2011,36.38,20.51,65.29
+Yemen,YEM,Eastern Mediterranean,2012,38.88,21.8,69.57
+Yemen,YEM,Eastern Mediterranean,2013,36.61,20.71,65.58
+Yemen,YEM,Eastern Mediterranean,2014,34.17,19.35,59.68
+Yemen,YEM,Eastern Mediterranean,2015,37.2,20.99,65.11
+Yemen,YEM,Eastern Mediterranean,2016,35.83,20.37,62.75
+Yemen,YEM,Eastern Mediterranean,2017,37.25,21.11,65.64
+Yemen,YEM,Eastern Mediterranean,2018,36.71,20.87,64.69
+Yemen,YEM,Eastern Mediterranean,2019,36.09,20.26,63.7
+Yemen,YEM,Eastern Mediterranean,2020,34.48,19.51,61.1
+Yemen,YEM,Eastern Mediterranean,2021,35.33,19.99,62.56
+Yemen,YEM,Eastern Mediterranean,2022,37.56,21.03,66.13
+Yemen,YEM,Eastern Mediterranean,2023,34.04,19.19,59.99
+Zambia,ZMB,Africa,2010,14.08,8.42,23.36
+Zambia,ZMB,Africa,2011,14.31,8.51,23.85
+Zambia,ZMB,Africa,2012,14.62,8.65,24.38
+Zambia,ZMB,Africa,2013,14.15,8.43,23.31
+Zambia,ZMB,Africa,2014,14.13,8.42,23.28
+Zambia,ZMB,Africa,2015,14.55,8.58,24.0
+Zambia,ZMB,Africa,2016,14.35,8.55,23.76
+Zambia,ZMB,Africa,2017,14.12,8.42,23.31
+Zambia,ZMB,Africa,2018,14.18,8.44,23.46
+Zambia,ZMB,Africa,2019,14.14,8.42,23.25
+Zambia,ZMB,Africa,2020,14.28,8.53,23.49
+Zambia,ZMB,Africa,2021,14.55,8.62,24.35
+Zambia,ZMB,Africa,2022,14.82,8.73,25.32
+Zambia,ZMB,Africa,2023,14.81,8.73,25.45
+Zimbabwe,ZWE,Africa,2010,13.12,7.4,22.61
+Zimbabwe,ZWE,Africa,2011,13.08,7.4,22.6
+Zimbabwe,ZWE,Africa,2012,12.99,7.39,22.43
+Zimbabwe,ZWE,Africa,2013,12.6,7.1,21.75
+Zimbabwe,ZWE,Africa,2014,12.52,7.01,21.51
+Zimbabwe,ZWE,Africa,2015,13.14,7.35,22.61
+Zimbabwe,ZWE,Africa,2016,12.69,7.11,21.78
+Zimbabwe,ZWE,Africa,2017,12.53,7.07,21.31
+Zimbabwe,ZWE,Africa,2018,12.59,7.03,21.47
+Zimbabwe,ZWE,Africa,2019,12.42,6.97,21.15
+Zimbabwe,ZWE,Africa,2020,12.09,6.78,20.66
+Zimbabwe,ZWE,Africa,2021,12.88,7.22,21.92
+Zimbabwe,ZWE,Africa,2022,12.92,7.25,22.18
+Zimbabwe,ZWE,Africa,2023,13.49,7.62,23.21
+"occupied Palestinian territory, including east Jerusalem",PSE,Eastern Mediterranean,2010,19.2,15.92,22.74
+"occupied Palestinian territory, including east Jerusalem",PSE,Eastern Mediterranean,2011,18.02,14.79,21.4
+"occupied Palestinian territory, including east Jerusalem",PSE,Eastern Mediterranean,2012,18.65,15.42,22.17
+"occupied Palestinian territory, including east Jerusalem",PSE,Eastern Mediterranean,2013,19.11,15.67,22.62
+"occupied Palestinian territory, including east Jerusalem",PSE,Eastern Mediterranean,2014,18.95,15.57,22.42
+"occupied Palestinian territory, including east Jerusalem",PSE,Eastern Mediterranean,2015,19.63,16.23,23.31
+"occupied Palestinian territory, including east Jerusalem",PSE,Eastern Mediterranean,2016,18.92,15.56,22.47
+"occupied Palestinian territory, including east Jerusalem",PSE,Eastern Mediterranean,2017,18.53,14.79,21.97
+"occupied Palestinian territory, including east Jerusalem",PSE,Eastern Mediterranean,2018,19.96,16.14,23.68
+"occupied Palestinian territory, including east Jerusalem",PSE,Eastern Mediterranean,2019,20.39,16.69,24.22
+"occupied Palestinian territory, including east Jerusalem",PSE,Eastern Mediterranean,2020,19.16,15.31,22.8
+"occupied Palestinian territory, including east Jerusalem",PSE,Eastern Mediterranean,2021,19.9,15.95,23.67
+"occupied Palestinian territory, including east Jerusalem",PSE,Eastern Mediterranean,2022,19.37,15.49,23.31
+"occupied Palestinian territory, including east Jerusalem",PSE,Eastern Mediterranean,2023,20.39,16.53,24.4

@@ -1,0 +1,183 @@
+region,code,group,year,pm25,pm25_low,pm25_high
+World,GLOBAL,World,2010,34.39,32.61,36.93
+World,GLOBAL,World,2011,33.78,32.25,35.49
+World,GLOBAL,World,2012,33.76,32.27,35.28
+World,GLOBAL,World,2013,33.85,32.33,35.4
+World,GLOBAL,World,2014,32.41,31.2,33.85
+World,GLOBAL,World,2015,32.61,31.37,33.91
+World,GLOBAL,World,2016,31.69,30.38,33.24
+World,GLOBAL,World,2017,30.74,29.67,32.19
+World,GLOBAL,World,2018,29.17,28.12,30.59
+World,GLOBAL,World,2019,27.67,26.63,28.88
+World,GLOBAL,World,2020,25.36,24.4,26.54
+World,GLOBAL,World,2021,25.69,24.74,26.81
+World,GLOBAL,World,2022,24.89,23.93,25.96
+World,GLOBAL,World,2023,26.06,25.06,27.12
+Africa,AFR,WHO region,2010,25.37,20.95,31.46
+Africa,AFR,WHO region,2011,26.49,21.61,33.06
+Africa,AFR,WHO region,2012,26.7,21.84,33.23
+Africa,AFR,WHO region,2013,25.41,20.97,31.5
+Africa,AFR,WHO region,2014,25.24,20.81,31.4
+Africa,AFR,WHO region,2015,27.8,22.14,35.14
+Africa,AFR,WHO region,2016,27.32,21.9,34.37
+Africa,AFR,WHO region,2017,26.88,21.64,33.76
+Africa,AFR,WHO region,2018,26.76,21.57,33.51
+Africa,AFR,WHO region,2019,25.79,21.2,32.2
+Africa,AFR,WHO region,2020,27.26,21.88,34.28
+Africa,AFR,WHO region,2021,27.46,22.2,34.55
+Africa,AFR,WHO region,2022,27.72,22.37,34.98
+Africa,AFR,WHO region,2023,27.32,21.94,34.55
+Americas,AMR,WHO region,2010,14.98,14.18,15.95
+Americas,AMR,WHO region,2011,15.28,14.5,16.22
+Americas,AMR,WHO region,2012,15.1,14.35,15.98
+Americas,AMR,WHO region,2013,15.42,14.67,16.27
+Americas,AMR,WHO region,2014,14.89,14.13,15.73
+Americas,AMR,WHO region,2015,15.06,14.44,15.86
+Americas,AMR,WHO region,2016,14.69,13.96,15.48
+Americas,AMR,WHO region,2017,14.24,13.48,15.16
+Americas,AMR,WHO region,2018,13.3,12.67,14.11
+Americas,AMR,WHO region,2019,13.03,12.37,13.8
+Americas,AMR,WHO region,2020,12.91,12.29,13.66
+Americas,AMR,WHO region,2021,12.5,11.88,13.31
+Americas,AMR,WHO region,2022,12.42,11.82,13.38
+Americas,AMR,WHO region,2023,12.88,12.29,13.7
+Eastern Mediterranean,EMR,WHO region,2010,44.06,39.32,51.09
+Eastern Mediterranean,EMR,WHO region,2011,42.08,37.49,48.17
+Eastern Mediterranean,EMR,WHO region,2012,43.03,38.42,49.69
+Eastern Mediterranean,EMR,WHO region,2013,43.42,38.78,50.04
+Eastern Mediterranean,EMR,WHO region,2014,42.87,38.27,49.32
+Eastern Mediterranean,EMR,WHO region,2015,44.95,40.03,51.83
+Eastern Mediterranean,EMR,WHO region,2016,44.73,39.8,51.6
+Eastern Mediterranean,EMR,WHO region,2017,43.56,39.19,50.51
+Eastern Mediterranean,EMR,WHO region,2018,44.02,39.38,50.21
+Eastern Mediterranean,EMR,WHO region,2019,40.56,36.66,46.59
+Eastern Mediterranean,EMR,WHO region,2020,37.63,33.95,42.52
+Eastern Mediterranean,EMR,WHO region,2021,40.0,35.75,45.09
+Eastern Mediterranean,EMR,WHO region,2022,39.24,35.28,44.29
+Eastern Mediterranean,EMR,WHO region,2023,38.06,34.43,42.94
+Europe,EUR,WHO region,2010,15.52,14.99,16.25
+Europe,EUR,WHO region,2011,15.37,14.89,16.04
+Europe,EUR,WHO region,2012,14.12,13.7,14.76
+Europe,EUR,WHO region,2013,13.91,13.36,14.48
+Europe,EUR,WHO region,2014,13.52,12.97,14.19
+Europe,EUR,WHO region,2015,13.01,12.59,13.62
+Europe,EUR,WHO region,2016,11.99,11.59,12.64
+Europe,EUR,WHO region,2017,12.03,11.68,12.65
+Europe,EUR,WHO region,2018,12.38,11.93,13.04
+Europe,EUR,WHO region,2019,11.47,11.07,11.98
+Europe,EUR,WHO region,2020,10.57,10.2,11.15
+Europe,EUR,WHO region,2021,10.88,10.51,11.47
+Europe,EUR,WHO region,2022,10.75,10.43,11.22
+Europe,EUR,WHO region,2023,9.82,9.51,10.32
+South-East Asia,SEAR,WHO region,2010,53.8,50.27,57.91
+South-East Asia,SEAR,WHO region,2011,51.0,49.02,53.45
+South-East Asia,SEAR,WHO region,2012,52.41,50.4,54.9
+South-East Asia,SEAR,WHO region,2013,53.95,52.19,56.29
+South-East Asia,SEAR,WHO region,2014,52.78,50.75,54.72
+South-East Asia,SEAR,WHO region,2015,52.7,50.71,55.08
+South-East Asia,SEAR,WHO region,2016,55.17,53.03,57.36
+South-East Asia,SEAR,WHO region,2017,50.49,48.66,52.85
+South-East Asia,SEAR,WHO region,2018,49.88,47.62,52.39
+South-East Asia,SEAR,WHO region,2019,43.77,42.14,46.09
+South-East Asia,SEAR,WHO region,2020,39.49,38.03,41.2
+South-East Asia,SEAR,WHO region,2021,42.08,40.53,43.52
+South-East Asia,SEAR,WHO region,2022,40.14,38.67,41.9
+South-East Asia,SEAR,WHO region,2023,40.34,38.94,41.76
+Western Pacific,WPR,WHO region,2010,46.11,38.88,56.75
+Western Pacific,WPR,WHO region,2011,46.57,41.46,54.43
+Western Pacific,WPR,WHO region,2012,44.3,40.22,48.86
+Western Pacific,WPR,WHO region,2013,48.33,46.74,50.06
+Western Pacific,WPR,WHO region,2014,41.5,40.63,42.29
+Western Pacific,WPR,WHO region,2015,38.6,37.77,39.49
+Western Pacific,WPR,WHO region,2016,35.22,34.5,36.38
+Western Pacific,WPR,WHO region,2017,34.76,34.04,35.62
+Western Pacific,WPR,WHO region,2018,30.53,29.78,31.37
+Western Pacific,WPR,WHO region,2019,29.24,28.53,29.98
+Western Pacific,WPR,WHO region,2020,25.36,24.83,25.98
+Western Pacific,WPR,WHO region,2021,24.71,24.05,25.37
+Western Pacific,WPR,WHO region,2022,23.43,22.77,24.04
+Western Pacific,WPR,WHO region,2023,26.09,25.4,26.81
+High-income,WB_HI,World Bank income group,2010,12.88,12.57,13.29
+High-income,WB_HI,World Bank income group,2011,12.74,12.48,13.16
+High-income,WB_HI,World Bank income group,2012,11.81,11.56,12.13
+High-income,WB_HI,World Bank income group,2013,11.72,11.46,12.05
+High-income,WB_HI,World Bank income group,2014,11.35,11.11,11.69
+High-income,WB_HI,World Bank income group,2015,11.06,10.85,11.37
+High-income,WB_HI,World Bank income group,2016,10.21,10.0,10.56
+High-income,WB_HI,World Bank income group,2017,10.27,10.07,10.55
+High-income,WB_HI,World Bank income group,2018,10.39,10.18,10.63
+High-income,WB_HI,World Bank income group,2019,9.64,9.4,9.89
+High-income,WB_HI,World Bank income group,2020,9.14,8.97,9.4
+High-income,WB_HI,World Bank income group,2021,9.26,9.11,9.48
+High-income,WB_HI,World Bank income group,2022,9.16,9.0,9.37
+High-income,WB_HI,World Bank income group,2023,9.4,9.26,9.63
+Low- and middle-income,WB_LIMI,World Bank income group,2010,42.33,39.15,46.18
+Low- and middle-income,WB_LIMI,World Bank income group,2011,41.59,39.51,44.32
+Low- and middle-income,WB_LIMI,World Bank income group,2012,41.32,39.32,43.36
+Low- and middle-income,WB_LIMI,World Bank income group,2013,42.09,40.2,43.9
+Low- and middle-income,WB_LIMI,World Bank income group,2014,39.74,38.26,41.05
+Low- and middle-income,WB_LIMI,World Bank income group,2015,39.51,38.09,40.72
+Low- and middle-income,WB_LIMI,World Bank income group,2016,38.31,36.92,39.62
+Low- and middle-income,WB_LIMI,World Bank income group,2017,37.04,35.88,38.37
+Low- and middle-income,WB_LIMI,World Bank income group,2018,34.71,33.49,35.88
+Low- and middle-income,WB_LIMI,World Bank income group,2019,32.47,31.37,33.48
+Low- and middle-income,WB_LIMI,World Bank income group,2020,29.94,28.86,31.06
+Low- and middle-income,WB_LIMI,World Bank income group,2021,30.23,29.21,31.32
+Low- and middle-income,WB_LIMI,World Bank income group,2022,29.03,28.04,30.03
+Low- and middle-income,WB_LIMI,World Bank income group,2023,30.22,29.24,31.31
+Low-income,WB_LI,World Bank income group,2010,28.91,22.76,37.02
+Low-income,WB_LI,World Bank income group,2011,29.59,23.05,38.14
+Low-income,WB_LI,World Bank income group,2012,30.02,23.38,38.59
+Low-income,WB_LI,World Bank income group,2013,28.78,22.57,37.17
+Low-income,WB_LI,World Bank income group,2014,28.31,22.27,36.5
+Low-income,WB_LI,World Bank income group,2015,30.52,23.35,39.74
+Low-income,WB_LI,World Bank income group,2016,29.79,22.75,38.89
+Low-income,WB_LI,World Bank income group,2017,29.6,22.79,38.21
+Low-income,WB_LI,World Bank income group,2018,28.78,22.55,37.11
+Low-income,WB_LI,World Bank income group,2019,27.98,21.87,36.24
+Low-income,WB_LI,World Bank income group,2020,28.06,21.97,37.18
+Low-income,WB_LI,World Bank income group,2021,28.31,22.08,37.76
+Low-income,WB_LI,World Bank income group,2022,28.54,22.16,38.03
+Low-income,WB_LI,World Bank income group,2023,27.8,21.7,36.61
+Lower-middle-income,WB_LMI,World Bank income group,2010,47.23,44.24,50.79
+Lower-middle-income,WB_LMI,World Bank income group,2011,45.22,42.58,47.95
+Lower-middle-income,WB_LMI,World Bank income group,2012,46.29,43.31,48.88
+Lower-middle-income,WB_LMI,World Bank income group,2013,46.55,43.56,49.69
+Lower-middle-income,WB_LMI,World Bank income group,2014,45.86,43.02,48.24
+Lower-middle-income,WB_LMI,World Bank income group,2015,47.55,44.16,50.22
+Lower-middle-income,WB_LMI,World Bank income group,2016,48.76,45.81,51.68
+Lower-middle-income,WB_LMI,World Bank income group,2017,45.31,42.6,47.95
+Lower-middle-income,WB_LMI,World Bank income group,2018,44.72,41.76,47.26
+Lower-middle-income,WB_LMI,World Bank income group,2019,39.96,37.65,42.33
+Lower-middle-income,WB_LMI,World Bank income group,2020,37.03,34.89,39.07
+Lower-middle-income,WB_LMI,World Bank income group,2021,39.15,36.8,41.33
+Lower-middle-income,WB_LMI,World Bank income group,2022,37.55,35.34,39.82
+Lower-middle-income,WB_LMI,World Bank income group,2023,37.57,35.26,39.61
+Middle-income,WB_MI,World Bank income group,2010,43.69,40.36,47.91
+Middle-income,WB_MI,World Bank income group,2011,42.82,40.81,45.55
+Middle-income,WB_MI,World Bank income group,2012,42.5,40.54,44.44
+Middle-income,WB_MI,World Bank income group,2013,43.58,41.93,45.04
+Middle-income,WB_MI,World Bank income group,2014,41.01,39.64,42.22
+Middle-income,WB_MI,World Bank income group,2015,40.46,39.15,41.54
+Middle-income,WB_MI,World Bank income group,2016,39.21,38.25,40.18
+Middle-income,WB_MI,World Bank income group,2017,37.83,36.8,38.87
+Middle-income,WB_MI,World Bank income group,2018,35.35,34.34,36.26
+Middle-income,WB_MI,World Bank income group,2019,32.91,32.02,33.69
+Middle-income,WB_MI,World Bank income group,2020,30.14,29.31,30.84
+Middle-income,WB_MI,World Bank income group,2021,30.43,29.6,31.17
+Middle-income,WB_MI,World Bank income group,2022,29.08,28.31,29.78
+Middle-income,WB_MI,World Bank income group,2023,30.47,29.73,31.23
+Upper-middle-income,WB_UMI,World Bank income group,2010,39.84,35.45,46.45
+Upper-middle-income,WB_UMI,World Bank income group,2011,39.94,36.64,44.76
+Upper-middle-income,WB_UMI,World Bank income group,2012,38.57,36.19,41.78
+Upper-middle-income,WB_UMI,World Bank income group,2013,39.97,38.87,41.17
+Upper-middle-income,WB_UMI,World Bank income group,2014,36.12,35.35,37.0
+Upper-middle-income,WB_UMI,World Bank income group,2015,34.58,33.87,35.45
+Upper-middle-income,WB_UMI,World Bank income group,2016,32.05,31.26,32.81
+Upper-middle-income,WB_UMI,World Bank income group,2017,31.49,30.86,32.2
+Upper-middle-income,WB_UMI,World Bank income group,2018,28.82,28.1,29.56
+Upper-middle-income,WB_UMI,World Bank income group,2019,27.89,27.21,28.47
+Upper-middle-income,WB_UMI,World Bank income group,2020,24.99,24.43,25.61
+Upper-middle-income,WB_UMI,World Bank income group,2021,24.62,24.1,25.23
+Upper-middle-income,WB_UMI,World Bank income group,2022,23.48,22.98,24.06
+Upper-middle-income,WB_UMI,World Bank income group,2023,25.28,24.74,25.84

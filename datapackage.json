@@ -1,0 +1,331 @@
+{
+  "name": "air-pollution-pm25",
+  "title": "Fine Particle Air Pollution (PM2.5) by Country since 2010 (WHO)",
+  "description": "China's fine particle air pollution halved in a decade, from 63 micrograms per cubic metre in 2013 to 32 in 2023, yet that is still six times WHO's guideline of 5; only five of 227 countries met the guideline in 2023. Annual mean PM2.5 concentrations for 227 countries and territories, 2010 to 2023, with WHO's uncertainty range, split by urban and rural areas, and averages for WHO regions, World Bank income groups and the world, from the WHO Global Health Observatory (SDG indicator 11.6.2). Updated annually.",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Package licence chosen by the publisher; WHO's terms govern the data: WHO provides data \"in accordance with the WHO data policy\" and their use is subject to WHO's terms and conditions (https://www.who.int/about/policies/publishing/data-policy/terms-and-conditions), which grant a royalty-free licence to use, reproduce and extract the data with attribution and forbid sale and commercial promotion. Credit: World Health Organization, Global Health Observatory, Concentrations of fine particulate matter (PM2.5).",
+      "path": "https://www.who.int/about/policies/publishing/data-policy/terms-and-conditions"
+    }
+  ],
+  "sources": [
+    {
+      "title": "World Health Organization, Global Health Observatory OData API, indicator SDGPM25 (concentrations of fine particulate matter, PM2.5)",
+      "path": "https://ghoapi.azureedge.net/api/SDGPM25"
+    },
+    {
+      "title": "WHO Global Health Observatory indicator page: Concentrations of fine particulate matter (PM2.5)",
+      "path": "https://www.who.int/data/gho/data/indicators/indicator-details/GHO/concentrations-of-fine-particulate-matter-(pm2-5)"
+    }
+  ],
+  "upkeep": {
+    "mode": "living",
+    "refresh": "annual",
+    "workflow": ".github/workflows/update.yml"
+  },
+  "status": "monitored",
+  "resources": [
+    {
+      "name": "pm25-by-country",
+      "path": "data/pm25-by-country.csv",
+      "title": "Annual mean PM2.5 by country, 2010-2023",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "iso3",
+          "year"
+        ],
+        "fields": [
+          {
+            "name": "country",
+            "type": "string",
+            "description": "Country or territory, as named by WHO."
+          },
+          {
+            "name": "iso3",
+            "type": "string",
+            "description": "ISO 3166-1 alpha-3 code."
+          },
+          {
+            "name": "who_region",
+            "type": "string",
+            "description": "WHO region the country belongs to."
+          },
+          {
+            "name": "year",
+            "type": "year",
+            "description": "Year."
+          },
+          {
+            "name": "pm25",
+            "type": "number",
+            "description": "Annual mean concentration of fine particulate matter (PM2.5), micrograms per cubic metre: WHO's modelled central estimate."
+          },
+          {
+            "name": "pm25_low",
+            "type": "number",
+            "description": "Lower bound of WHO's uncertainty interval for the estimate, micrograms per cubic metre."
+          },
+          {
+            "name": "pm25_high",
+            "type": "number",
+            "description": "Upper bound of WHO's uncertainty interval for the estimate, micrograms per cubic metre."
+          }
+        ]
+      }
+    },
+    {
+      "name": "pm25-by-area",
+      "path": "data/pm25-by-area.csv",
+      "title": "Annual mean PM2.5 by country and type of area (urban, rural, cities, towns), 2010-2023",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "iso3",
+          "year",
+          "area"
+        ],
+        "fields": [
+          {
+            "name": "country",
+            "type": "string",
+            "description": "Country or territory, as named by WHO."
+          },
+          {
+            "name": "iso3",
+            "type": "string",
+            "description": "ISO 3166-1 alpha-3 code."
+          },
+          {
+            "name": "year",
+            "type": "year",
+            "description": "Year."
+          },
+          {
+            "name": "area",
+            "type": "string",
+            "description": "Type of area: Urban or Rural, or the finer split Cities or Towns (WHO's residence area types; cities and towns are subsets of urban areas, and some countries have no cities row).",
+            "constraints": {
+              "enum": [
+                "Urban",
+                "Rural",
+                "Cities",
+                "Towns"
+              ]
+            }
+          },
+          {
+            "name": "pm25",
+            "type": "number",
+            "description": "Annual mean concentration of fine particulate matter (PM2.5), micrograms per cubic metre: WHO's modelled central estimate."
+          },
+          {
+            "name": "pm25_low",
+            "type": "number",
+            "description": "Lower bound of WHO's uncertainty interval for the estimate, micrograms per cubic metre."
+          },
+          {
+            "name": "pm25_high",
+            "type": "number",
+            "description": "Upper bound of WHO's uncertainty interval for the estimate, micrograms per cubic metre."
+          }
+        ]
+      }
+    },
+    {
+      "name": "pm25-regions",
+      "path": "data/pm25-regions.csv",
+      "title": "Annual mean PM2.5 by WHO region, World Bank income group and world, 2010-2023",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "code",
+          "year"
+        ],
+        "fields": [
+          {
+            "name": "region",
+            "type": "string",
+            "description": "WHO region, World Bank income group, or World."
+          },
+          {
+            "name": "code",
+            "type": "string",
+            "description": "WHO code for the region or income group (GLOBAL for the world)."
+          },
+          {
+            "name": "group",
+            "type": "string",
+            "description": "Kind of grouping: World, WHO region or World Bank income group."
+          },
+          {
+            "name": "year",
+            "type": "year",
+            "description": "Year."
+          },
+          {
+            "name": "pm25",
+            "type": "number",
+            "description": "Annual mean concentration of fine particulate matter (PM2.5), micrograms per cubic metre: WHO's modelled central estimate."
+          },
+          {
+            "name": "pm25_low",
+            "type": "number",
+            "description": "Lower bound of WHO's uncertainty interval for the estimate, micrograms per cubic metre."
+          },
+          {
+            "name": "pm25_high",
+            "type": "number",
+            "description": "Upper bound of WHO's uncertainty interval for the estimate, micrograms per cubic metre."
+          }
+        ]
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "china-india-us",
+      "title": "China's air pollution halved in a decade but is still six times WHO's guideline",
+      "description": "Annual mean fine particle (PM2.5) pollution, micrograms per cubic metre, 2010 to 2023, with WHO's guideline of 5 as a dashed line (WHO Global Health Observatory, 2026 release).",
+      "resources": [
+        "pm25-by-country"
+      ],
+      "specType": "vega-lite",
+      "spec": {
+        "width": "container",
+        "height": 320,
+        "transform": [
+          {
+            "filter": {
+              "field": "iso3",
+              "oneOf": [
+                "CHN",
+                "IND",
+                "USA"
+              ]
+            }
+          },
+          {
+            "calculate": "isDate(datum.year) ? utcyear(datum.year) : toNumber(datum.year)",
+            "as": "yr"
+          },
+          {
+            "calculate": "toNumber(datum.pm25)",
+            "as": "v"
+          },
+          {
+            "calculate": "datum.iso3 == 'USA' ? 'United States' : datum.country",
+            "as": "label"
+          }
+        ],
+        "layer": [
+          {
+            "mark": {
+              "type": "line",
+              "point": true,
+              "strokeWidth": 2.5
+            },
+            "encoding": {
+              "x": {
+                "field": "yr",
+                "type": "quantitative",
+                "axis": {
+                  "title": "Year",
+                  "format": "d",
+                  "tickCount": 7
+                },
+                "scale": {
+                  "domainMin": 2010,
+                  "nice": false
+                }
+              },
+              "y": {
+                "field": "v",
+                "type": "quantitative",
+                "axis": {
+                  "title": "Fine particles (PM2.5), micrograms per cubic metre"
+                },
+                "scale": {
+                  "domainMin": 0
+                }
+              },
+              "color": {
+                "field": "label",
+                "type": "nominal",
+                "title": null,
+                "scale": {
+                  "domain": [
+                    "India",
+                    "China",
+                    "United States"
+                  ],
+                  "range": [
+                    "#b45309",
+                    "#111827",
+                    "#2563eb"
+                  ]
+                },
+                "legend": {
+                  "orient": "top"
+                }
+              },
+              "tooltip": [
+                {
+                  "field": "label",
+                  "title": "Country"
+                },
+                {
+                  "field": "yr",
+                  "title": "Year",
+                  "format": "d"
+                },
+                {
+                  "field": "v",
+                  "title": "PM2.5 (µg/m³)",
+                  "format": ".1f"
+                }
+              ]
+            }
+          },
+          {
+            "mark": {
+              "type": "rule",
+              "strokeDash": [
+                6,
+                4
+              ],
+              "color": "#6b7280"
+            },
+            "encoding": {
+              "y": {
+                "datum": 5
+              }
+            }
+          },
+          {
+            "mark": {
+              "type": "text",
+              "align": "left",
+              "dx": 4,
+              "dy": -8,
+              "color": "#6b7280",
+              "text": "WHO guideline: 5"
+            },
+            "encoding": {
+              "y": {
+                "datum": 5
+              },
+              "x": {
+                "datum": 2010
+              }
+            }
+          }
+        ]
+      }
+    }
+  ]
+}
