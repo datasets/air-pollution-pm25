@@ -1,11 +1,11 @@
 {
   "name": "air-pollution-pm25",
   "title": "Fine Particle Air Pollution (PM2.5) by Country since 2010 (WHO)",
-  "description": "China's fine particle air pollution halved in a decade, from 63 micrograms per cubic metre in 2013 to 32 in 2023, yet that is still six times WHO's guideline of 5; only five of 227 countries met the guideline in 2023. Annual mean PM2.5 concentrations for 227 countries and territories, 2010 to 2023, with WHO's uncertainty range, split by urban and rural areas, and averages for WHO regions, World Bank income groups and the world, from the WHO Global Health Observatory (SDG indicator 11.6.2). Updated annually.",
+  "description": "China's fine particle air pollution halved in a decade, from 63 micrograms per cubic metre in 2013 to 32 in 2023, yet that is still six times WHO's guideline of 5; only five of 227 countries and territories had an estimated average within the guideline in 2023. WHO's estimates of annual mean PM2.5 for 227 countries and territories, 2010 to 2023, with an uncertainty range, split by urban and rural areas, and averages for WHO regions, World Bank income groups and the world, from the WHO Global Health Observatory (SDG indicator 11.6.2). Checked monthly; WHO publishes new estimates every two to three years.",
   "licenses": [
     {
       "name": "CC-BY-4.0",
-      "title": "Package licence chosen by the publisher; WHO's terms govern the data: WHO provides data \"in accordance with the WHO data policy\" and their use is subject to WHO's terms and conditions (https://www.who.int/about/policies/publishing/data-policy/terms-and-conditions), which grant a royalty-free licence to use, reproduce and extract the data with attribution and forbid sale and commercial promotion. Credit: World Health Organization, Global Health Observatory, Concentrations of fine particulate matter (PM2.5).",
+      "title": "Package licence chosen by the publisher; WHO's terms govern the data: WHO provides data \"in accordance with the WHO data policy\" and their use is subject to WHO's terms and conditions (https://www.who.int/about/policies/publishing/data-policy/terms-and-conditions), which grant a royalty-free licence to use, reproduce and extract the data for public health purposes with attribution, and forbid sale and commercial promotion. Credit: World Health Organization, Global Health Observatory, Concentrations of fine particulate matter (PM2.5).",
       "path": "https://www.who.int/about/policies/publishing/data-policy/terms-and-conditions"
     }
   ],
@@ -61,7 +61,7 @@
           {
             "name": "pm25",
             "type": "number",
-            "description": "Annual mean concentration of fine particulate matter (PM2.5), micrograms per cubic metre: WHO's modelled central estimate."
+            "description": "Annual mean concentration of fine particulate matter (PM2.5), micrograms per cubic metre, weighted by population: WHO's modelled central estimate."
           },
           {
             "name": "pm25_low",

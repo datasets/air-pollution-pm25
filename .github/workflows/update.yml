@@ -9,7 +9,7 @@
 name: update
 on:
   schedule:
-    - cron: "47 6 22 * *"   # monthly, 22nd 06:47 UTC; WHO updates the PM2.5 estimates about once a year
+    - cron: "47 6 22 * *"   # monthly, 22nd 06:47 UTC; WHO publishes new PM2.5 estimates every two to three years
   workflow_dispatch:
 permissions:
   contents: write
