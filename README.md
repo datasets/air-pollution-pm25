@@ -20,4 +20,4 @@ World Health Organization, [Global Health Observatory](https://www.who.int/data/
 
 ## Upkeep
 
-Updated when WHO publishes new estimates, every two to three years. A GitHub Actions job checks monthly, rebuilds the files with `python3 scripts/build.py`, runs a data check (no empty, much smaller or reshaped files) and commits to the main branch if it passes. The figures quoted above are from the data published in May 2026.
+Updated annually at most: WHO publishes new estimates every two to three years. A GitHub Actions job checks monthly, rebuilds the files with `python3 scripts/build.py`, runs a data check (no empty, much smaller or reshaped files) and commits to the main branch if it passes. The figures quoted above are from the data published in May 2026.
